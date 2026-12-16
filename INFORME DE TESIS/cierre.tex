@@ -3,6 +3,7 @@
 \addcontentsline{toc}{chapter}{Conclusiones}
 
 \begin{enumerate}
+  \item La evaluación técnica de ERP VS identificó evidencia de implementación de los 60 requisitos. Se aprobaron 27 de 33 casos funcionales y 280 de 294 decisiones de acceso coincidieron con la política definida. Las 23\,136 solicitudes de la prueba local se completaron sin error en dos segundos o menos. Estos resultados describen la versión evaluada, no el efecto de la intervención.
   \item Los cuatro indicadores principales de tiempo obtuvieron $p<0{,}001$, menor que $\alpha=0{,}0125$. Por ello se rechazaron las cuatro hipótesis nulas específicas y la hipótesis nula general en el escenario simulado.
   \item En pedidos, el tiempo promedio de registro y envío disminuyó de 144,36 s a 42,84 s, una reducción de 70,32\,\%. Los pedidos correctos aumentaron de 80,00\,\% a 96,00\,\%, aunque este indicador secundario no fue significativo ($p=0{,}189$).
   \item En inventarios, el tiempo promedio de consulta disminuyó de 154\,166,67 ms a 770,67 ms, una reducción de 99,50\,\%. El stock correcto aumentó de 75,00\,\% a 95,00\,\%, pero el indicador secundario no alcanzó significancia ($p=0{,}125$).
@@ -18,7 +19,7 @@
   \item Replicar la medición con datos reales y periodos más extensos para estimar la magnitud del efecto fuera del escenario simulado.
   \item Mantener el registro de las consultas en milisegundos para conservar diferencias pequeñas entre operaciones.
   \item Repetir la evaluación en jornadas equivalentes y, si es posible, incorporar un grupo o periodo de comparación adicional para reducir las limitaciones del diseño preexperimental.
-  \item Ejecutar y documentar por separado las pruebas de adecuación funcional, desempeño, fiabilidad y seguridad de ERP VS.
+  \item Revisar las 14 discrepancias de permisos y repetir los seis casos funcionales no aprobados tras corregir sus causas. Ampliar la evaluación a los 56 casos restantes y conservar el resultado de cada intento.
 \end{enumerate}
 
 \clearpage
@@ -59,7 +60,7 @@ Impacto de la plataforma web ERP VS en la gestión operativa de la empresa Fusi�
 \textbf{OG:} Determinar el impacto de la plataforma web ERP VS en la gestión operativa de la empresa Fusión San Roque, Andahuaylas, 2026.
 & \textbf{Hipótesis general}\par
 \textbf{HG:} La plataforma web ERP VS impacta significativamente en la gestión operativa de la empresa Fusión San Roque, Andahuaylas, en el año 2026.
-& \textbf{Variable independiente:} plataforma web ERP VS.\par\smallskip
+& \textbf{Variable independiente:} plataforma web ERP VS: adecuación funcional, eficiencia de desempeño, fiabilidad y seguridad.\par\smallskip
 \textbf{Variable dependiente:} gestión operativa.
 & \textbf{Enfoque:} cuantitativo.\par
 \textbf{Tipo:} aplicada.\par
@@ -92,8 +93,8 @@ Secundario: productos con stock correcto.
 & \textbf{Producción}\par
 Principal: tiempo promedio de consolidación.\par
 Secundario: requerimientos consolidados correctamente.
-& \textbf{Técnicas:} observación directa y revisión documental.\par
-\textbf{Instrumentos:} fichas VD-1, VD-2A, VD-2B, VD-3 y VD-4.\\
+& \textbf{Técnicas:} observación directa, revisión documental y pruebas de software.\par
+\textbf{Instrumentos:} matrices y registros VI-1 a VI-4 y fichas VD-1, VD-2A, VD-2B, VD-3 y VD-4.\\
 
 & \textbf{PE4:} ¿En qué medida impacta ERP VS en la gestión de cajas de Fusión San Roque?
 & \textbf{OE4:} Determinar el impacto de ERP VS en la gestión de cajas de Fusión San Roque.
@@ -106,10 +107,8 @@ Secundario: diferencia promedio absoluta de caja.
 \endgroup
 \end{landscape}
 
-\clearpage
-\phantomsection
-\section*{Anexo 2. Fichas de recolección de datos del pretest y postest}
-\addcontentsline{toc}{section}{Anexo 2. Fichas de recolección de datos del pretest y postest}
+\input{anexos-vi}
+\anexoVI{vd}{Fichas de recolección de datos del pretest y postest}
 
 Las fichas siguientes contienen los datos registrados en la preprueba y la posprueba para pedidos, inventarios, producción y cajas. Primero se presenta la ficha de recolección de datos del \textbf{pretest} (etapa Antes) y, a continuación, la del \textbf{postest} (etapa Después). Los registros corresponden al escenario simulado utilizado en esta práctica académica.
 

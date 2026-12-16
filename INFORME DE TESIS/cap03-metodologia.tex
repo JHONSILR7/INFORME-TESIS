@@ -25,6 +25,7 @@ La preprueba se realizó del 12 al 16 de agosto de 2026. La posprueba se aplicó
   \item Se registró la preprueba del 12 al 16 de agosto.
   \item Se implementó ERP VS y se conservaron separados los registros anteriores y posteriores.
   \item Se aplicó la posprueba del 8 al 12 de diciembre.
+  \item El 11 de diciembre de 2026 se evaluó la calidad técnica de ERP VS v1.0.0 en un entorno local con una copia restaurada de la base de datos. Esta medición describió la intervención $X$ y no se incorporó a las muestras de $O_1$ y $O_2$.
   \item Se revisaron códigos, fechas, horas, cantidades y montos. Después se preparó la base de datos y se realizaron los cálculos estadísticos.
 \end{enumerate}
 
@@ -63,23 +64,55 @@ Cierres de caja & 10 & 10 & Operaciones de cinco jornadas\\
 
 Se utilizó muestreo no probabilístico. Los pedidos y las consultas se registraron durante las jornadas previstas hasta completar la cantidad calculada. Los productos de stock se eligieron por cuotas, manteniendo los mismos elementos en las dos mediciones. En producción y cajas se tomaron las 10 operaciones disponibles en las cinco jornadas representadas para cada periodo.
 
+\subsection{Alcance de la evaluación técnica de ERP VS}
+
+Se revisaron los 60 requisitos de los 12 módulos del catálogo. Para las pruebas funcionales se seleccionaron 33 de 89 casos antes de la ejecución formal. La selección fue intencional: se incluyeron los casos para los que la preparación permitió completar la prueba o identificar una discrepancia verificable. Se excluyeron los que requerían datos especiales, automatización adicional o servicios externos, así como aquellos en que no se pudo distinguir un problema de preparación de un incumplimiento funcional. La selección no es representativa del catálogo completo.
+
+Las demás unidades de análisis fueron las solicitudes de seis operaciones bajo carga, los comprobantes de un lote de ensayo y las decisiones de acceso. Las pruebas de emisión y de seguridad se realizaron en series separadas de la prueba funcional.
+
 \section{Técnicas e instrumentos de recolección de datos}
 
 \subsection{Técnicas}
 
-Se aplicaron la observación directa y la revisión documental. La observación permitió registrar las horas de inicio y fin. La revisión documental permitió comparar pedidos, conteos, consolidados y cierres con sus valores de respaldo.
+Para ERP VS se combinaron la revisión documental y las pruebas de software. Se utilizó Playwright para ejecutar los casos funcionales en el navegador y k6 para generar carga durante cinco minutos con 20 usuarios virtuales. Los comprobantes se enviaron a SUNAT beta. Las decisiones de acceso se contrastaron con la política de permisos por perfil.
+
+Para la gestión operativa se aplicaron la observación directa y la revisión documental. La observación permitió registrar las horas de inicio y fin. La revisión documental permitió comparar pedidos, conteos, consolidados y cierres con sus valores de respaldo.
 
 \subsection{Instrumentos}
 
-Se utilizaron cuatro fichas para la gestión operativa: VD-1 para pedidos; VD-2A y VD-2B para stock y consultas; VD-3 para producción; y VD-4 para cierres de caja. Cada operación tuvo un código. Las fichas utilizadas se presentan en los anexos.
+Los instrumentos de la variable independiente relacionaron cada unidad evaluada con un criterio de cumplimiento. Los registros y las evidencias se presentan en los anexos previos a las fichas de gestión operativa.
+
+\begin{table}[H]
+\centering\small\singlespacing
+\caption{Instrumentos y criterios de medición de la calidad de ERP VS}\label{tab:instrumentos-vi}
+\begin{tabular}{@{}l>{\RaggedRight\arraybackslash}p{4.3cm}>{\RaggedRight\arraybackslash}p{8.3cm}@{}}
+\toprule
+\textbf{Código} & \textbf{Instrumento} & \textbf{Medición} \\ \midrule
+VI-1A & Matriz de requisitos (Anexo~\ref{anx:vi-requisitos}) & Requisitos con evidencia de implementación respecto del catálogo consolidado. \\ \addlinespace
+VI-1B & Matriz de pruebas (Anexos~\ref{anx:vi-casos} y~\ref{anx:vi-capturas}) & Casos que cumplieron el resultado esperado en el primer intento respecto de los ejecutados. \\ \addlinespace
+VI-2a y 2b & Registro de carga (Anexo~\ref{anx:vi-carga}) & Percentil 95 por operación y proporción de solicitudes con respuesta en dos segundos o menos. \\ \addlinespace
+VI-3A & Registro de carga (Anexo~\ref{anx:vi-carga}) & Solicitudes con respuesta HTTP satisfactoria y contenido esperado respecto del total de solicitudes. \\ \addlinespace
+VI-3B & Registro de emisión (Anexo~\ref{anx:vi-sunat}) & Comprobantes con estado final aceptado respecto de los enviados al entorno de pruebas. \\ \addlinespace
+VI-4A & Matriz de accesos (Anexo~\ref{anx:vi-seguridad}) & Decisiones coincidentes con la política de permisos respecto de las decisiones evaluadas. \\ \addlinespace
+VI-4B & Registro de rechazos (Anexo~\ref{anx:vi-seguridad}) & Intentos bloqueados respecto del total de intentos no autorizados de la segunda serie. \\ \bottomrule
+\end{tabular}
+\end{table}
+
+El Anexo~\ref{anx:vi-acta} contiene el formato de revisión empresarial. La medición documental no atribuye conformidad a la empresa ni emplea el formato sin firma como evidencia de aprobación.
+
+Para la gestión operativa se utilizaron las siguientes fichas: VD-1 para pedidos; VD-2A y VD-2B para stock y consultas; VD-3 para producción; y VD-4 para cierres de caja. Cada operación tuvo un código. Las fichas utilizadas se presentan en el Anexo~\ref{anx:vi-vd}.
 
 \subsection{Validez de los instrumentos}
 
-La correspondencia de las fichas se revisó con la matriz de operacionalización. Cada campo responde a uno de los ocho indicadores de la variable dependiente. El piloto permitió comprobar que las horas, cantidades, estados y montos podían registrarse con las mismas reglas en ambos periodos. No se calculó consistencia interna porque las fichas no forman una escala de opiniones: cada indicador se obtiene de una medida directa o de una comparación documental.
+En la evaluación técnica, cada caso funcional se vinculó con su requisito principal mediante un código y se contrastó con el resultado esperado. Para los accesos se distinguió la decisión prevista de la observada. La revisión documental del catálogo no constituye una validación externa de su exhaustividad.
+
+La correspondencia de las fichas de gestión operativa se revisó con la matriz de operacionalización. Cada campo responde a uno de los ocho indicadores de la variable dependiente. El piloto permitió comprobar que las horas, cantidades, estados y montos podían registrarse con las mismas reglas en ambos periodos. No se calculó consistencia interna porque las fichas no forman una escala de opiniones: cada indicador se obtiene de una medida directa o de una comparación documental.
 
 \section{Técnicas de procesamiento y análisis de datos}
 
-Para esta práctica académica se trabajó con datos simulados que representan operaciones de pedidos, inventarios, producción y cajas. La duración se calculó restando la hora inicial de la hora final. Las consultas se expresaron en milisegundos y los demás tiempos en segundos. Los porcentajes conservaron el número de casos favorables y el total evaluado.
+En la evaluación técnica, cada porcentaje se calculó dividiendo el número de casos que cumplieron el criterio entre las unidades evaluadas y multiplicando por 100. La cobertura funcional se calculó por separado sobre los 89 casos previstos. Se utilizó el percentil 95 informado por k6 para cada operación, sin promediar los percentiles. Los contrastes de hipótesis se reservaron para la gestión operativa.
+
+Para la gestión operativa se trabajó con datos simulados que representan operaciones de pedidos, inventarios, producción y cajas. La duración se calculó restando la hora inicial de la hora final. Las consultas se expresaron en milisegundos y los demás tiempos en segundos. Los porcentajes conservaron el número de casos favorables y el total evaluado.
 
 Para los tiempos y las diferencias monetarias se calcularon cantidad de casos, media, desviación estándar, mediana, mínimo y máximo. Para los resultados correctos se calcularon frecuencias y porcentajes. El cambio se expresó como valor de la posprueba menos el valor de la preprueba.
 

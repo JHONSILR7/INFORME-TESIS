@@ -2,6 +2,10 @@
 
 \section{Presentación e interpretación de datos}
 
+\input{resultados-vi}
+\subsection{Resultados de la variable dependiente: gestión operativa}
+\label{sec:resultados-vd}
+
 Se analizaron 25 pedidos, 20 productos de stock, 30 consultas de existencias, 10 consolidaciones de producción y 10 cierres de caja en cada periodo. Los datos corresponden al escenario simulado declarado en la metodología.
 
 \begingroup\footnotesize
@@ -29,7 +33,7 @@ Cajas & Tiempo promedio de cierre & 464,90 s & 121,30 s & $-$343,60 s\\
 \noindent\textit{Nota.} Un valor negativo en tiempo o diferencia de caja representa una reducción; pp = puntos porcentuales.
 \endgroup
 
-\subsection{Gestión de pedidos}
+\subsubsection*{Gestión de pedidos}
 
 El tiempo promedio para registrar y enviar un pedido pasó de 144,36 s a 42,84 s. La disminución fue de 101,52 s, equivalente al 70,32\,\%. Los pedidos correctos aumentaron de 20 a 24 casos, con una diferencia de 16 puntos porcentuales.
 
@@ -41,7 +45,7 @@ El tiempo promedio para registrar y enviar un pedido pasó de 144,36 s a 42,84 s
   \begin{minipage}{0.94\textwidth}\footnotesize\textit{Nota.} Los tiempos corresponden a la media de 25 pedidos por periodo.\end{minipage}
 \end{figure}
 
-\subsection{Gestión de inventarios}
+\subsubsection*{Gestión de inventarios}
 
 Los productos cuyo registro coincidió con el conteo físico aumentaron de 15 a 19. El tiempo promedio de consulta bajó de 154\,166,67 ms a 770,67 ms, una reducción de 153\,396,00 ms, equivalente al 99,50\,\%.
 
@@ -53,7 +57,7 @@ Los productos cuyo registro coincidió con el conteo físico aumentaron de 15 a 
   \begin{minipage}{0.94\textwidth}\footnotesize\textit{Nota.} El stock se calculó sobre 20 productos y el tiempo sobre 30 consultas por periodo.\end{minipage}
 \end{figure}
 
-\subsection{Gestión de producción}
+\subsubsection*{Gestión de producción}
 
 El tiempo promedio de consolidación pasó de 2596,40 s a 540,70 s. La reducción fue de 2055,70 s, equivalente al 79,17\,\%. En el consolidado verificado, las líneas correctas aumentaron de 13 de 15 a 15 de 15.
 
@@ -65,7 +69,7 @@ El tiempo promedio de consolidación pasó de 2596,40 s a 540,70 s. La reducció
   \begin{minipage}{0.94\textwidth}\footnotesize\textit{Nota.} El tiempo corresponde a 10 consolidaciones por periodo; la exactitud se verificó en 15 líneas de un consolidado representativo.\end{minipage}
 \end{figure}
 
-\subsection{Gestión de cajas}
+\subsubsection*{Gestión de cajas}
 
 El tiempo promedio de cierre disminuyó de 464,90 s a 121,30 s. La reducción fue de 343,60 s, equivalente al 73,91\,\%. La diferencia promedio entre el monto esperado y el contado pasó de S/ 15,00 a S/ 1,10.
 
@@ -209,9 +213,15 @@ Los cuatro indicadores principales obtuvieron $p<0,001$, menor que el umbral cor
 
 \section{Desarrollo de la plataforma ERP VS}
 
+ERP VS organiza las operaciones por sede y perfil. En el flujo de atención, el mesero registra el pedido y los artículos se distribuyen entre las áreas de preparación. El cajero consulta el consumo para registrar el pago. En el flujo de abastecimiento, la recepción de una compra actualiza las existencias y deja constancia del movimiento en el kárdex. El Anexo~\ref{anx:vi-capturas} ilustra estas operaciones con datos de ensayo.
+
 La intervención consistió en utilizar ERP VS para registrar y enviar pedidos, consultar existencias, consolidar requerimientos de producción y elaborar cierres de caja. La plataforma fue desarrollada con Go, PostgreSQL y Next.js, de acuerdo con la descripción técnica presentada en el marco teórico.
 
 \section{Discusión de resultados}
+
+La revisión documental identificó los 60 requisitos en la plataforma, pero solo 27 de las 33 pruebas ejecutadas cumplieron el resultado esperado. La distinción es relevante: disponer de una función no garantiza que todos los perfiles puedan completar la tarea. Por ejemplo, al editar una compra, el almacenero no pudo consultar los proveedores (CP-034). Esta observación coincide con una denegación indebida en la matriz de accesos (Anexo~\ref{anx:vi-seguridad}).
+
+La estabilidad de la aplicación, considerada por \textcite{joPark2023} en relación con la satisfacción de los usuarios, se examinó aquí mediante respuestas del sistema. Que las solicitudes se completaran sin error durante cinco minutos no demuestra satisfacción ni permite atribuir al tiempo de respuesta del servidor los cambios en la duración de las tareas simuladas. Estas últimas incluyen acciones humanas que el ensayo de carga no midió.
 
 Las reducciones de los cuatro tiempos concuerdan con el mecanismo esperado de una plataforma integrada: disminuyen la búsqueda manual, la transcripción y la consolidación de información. Este resultado coincide con \textcite{orozco2024}, \textcite{marroquinValverde2023} y \textcite{ultrerasEtAl2024}, quienes describen mejoras operativas asociadas con aplicaciones web e integración de datos.
 

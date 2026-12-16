@@ -35,11 +35,11 @@ La calidad de ERP VS se organizó en cuatro dimensiones, tomando ISO/IEC 25010:2
 \begin{itemize}
   \item \textbf{Adecuación funcional:} correspondencia entre las funciones requeridas y las funciones implementadas.
   \item \textbf{Eficiencia de desempeño:} tiempo de respuesta de las operaciones principales.
-  \item \textbf{Fiabilidad:} capacidad de completar transacciones sin pérdida ni duplicación de datos.
+  \item \textbf{Fiabilidad:} capacidad de completar las operaciones ensayadas sin error y obtener la aceptación de los comprobantes de prueba.
   \item \textbf{Seguridad:} aplicación de permisos y bloqueo de accesos no autorizados.
 \end{itemize}
 
-Se definieron ocho indicadores para estas dimensiones. No fueron calculados porque no se encontró una versión evaluada con resultados completos de pruebas funcionales, rendimiento, fiabilidad y seguridad.
+Cada dimensión se caracterizó mediante dos indicadores. La evaluación distinguió la existencia de una función de su comportamiento durante la prueba, así como el tiempo de respuesta de la corrección de la operación. La Tabla~\ref{tab:resultados-vi-resumen} reúne los ocho resultados de la versión evaluada.
 
 \subsection{Variable dependiente: gestión operativa}
 
@@ -106,8 +106,8 @@ Las variables se organizaron en ocho dimensiones y 16 indicadores: ocho para ERP
 \bottomrule
 \endfoot
 ERP VS & Adecuación funcional & Funciones requeridas implementadas; pruebas funcionales aprobadas.\\
-ERP VS & Eficiencia de desempeño & Tiempo de respuesta; solicitudes respondidas dentro del tiempo esperado.\\
-ERP VS & Fiabilidad & Transacciones sin errores; comprobantes aceptados por SUNAT.\\
+ERP VS & Eficiencia de desempeño & Percentil 95 del tiempo de respuesta (ms); porcentaje de solicitudes atendidas en dos segundos o menos.\\
+ERP VS & Fiabilidad & Solicitudes sin error; comprobantes aceptados por SUNAT beta.\\
 ERP VS & Seguridad & Permisos aplicados correctamente; accesos no autorizados bloqueados.\\
 Gestión operativa & Pedidos & Tiempo promedio de registro y envío; pedidos entregados correctamente.\\
 Gestión operativa & Inventarios & Productos con stock correcto; tiempo promedio de consulta de existencias.\\
