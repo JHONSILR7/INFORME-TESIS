@@ -5,110 +5,94 @@
   \clearpage\refstepcounter{evidenciaVI}\label{anx:vi-#1}%
   \section*{Anexo \theevidenciaVI. #2}%
   \addcontentsline{toc}{section}{Anexo \theevidenciaVI. #2}}
+\anexoVI{fichas}{Fichas de recolección de datos de la variable independiente}
+\begingroup
+\sffamily\singlespacing\footnotesize
+\setlength{\parindent}{0pt}\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.32}
+\newcommand{\fichaVI}[3]{%
+  {\large\bfseries Ficha #1. #2\par}\medskip
+  {\small Plataforma: ERP VS \qquad Versión: 1.0.0 \qquad Fecha: 11/12/2026\par}\medskip
+  {\small #3\par}\medskip}
+\newcommand{\bloqueVI}[1]{\par\medskip{\normalsize\bfseries #1\par}}
+\newcolumntype{L}[1]{>{\RaggedRight\arraybackslash}p{#1}}
 
-\begingroup\singlespacing\small
-\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}
-\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.14}
-\anexoVI{requisitos}{Matriz de verificación de requisitos funcionales de ERP VS}
-\textbf{Fusión San Roque · ERP VS v1.0.0 · Matriz M-01 · RF-01 a RF-60}\par
-Revisión documental del 11 de diciembre de 2026. «Sí» indica evidencia de implementación en la versión examinada.\par
-\newcommand{\moduloRF}[1]{\multicolumn{3}{|l|}{\textbf{#1}}\\*\hline}
-\newcommand{\filaRF}[3]{#1 & #2 & #3 \\ \hline}
-\newcommand{\cabeceraRF}{\hline Código & Función y criterio de verificación & \shortstack{Evidencia\\documental} \\\hline}
-\newcommand{\tablaRF}{\begin{longtable}{|l|>{\RaggedRight\arraybackslash}p{0.69\linewidth}|c|}
-\cabeceraRF\endfirsthead
-\multicolumn{3}{l}{\textbf{M-01 · ERP VS v1.0.0 · Requisitos funcionales (continuación)}}\\
-\cabeceraRF\endhead
-\multicolumn{3}{l}{\footnotesize Fuente: catálogo consolidado de ERP VS y ficha VI-1A.}\\\endlastfoot}
-
-\tablaRF
-\moduloRF{Pedidos y mesas}
-\filaRF{RF-01}{\textbf{Catálogo de venta de la sede.} El sistema permite al cajero y al mesero consultar los productos habilitados para la venta en su sede y sus precios; en Caja se muestra la disponibilidad y, en el selector del mesero, la imagen cuando está disponible.}{Sí}
-\filaRF{RF-02}{\textbf{Registro de pedidos de mesa.} El sistema permite al mesero tomar un pedido asociado a una mesa y a su atención, con nombre de referencia, número de comensales, productos, cantidades y notas opcionales.}{Sí}
-\filaRF{RF-03}{\textbf{Consulta y edición de pedidos de mesa.} El sistema permite al mesero revisar sus pedidos activos y editables de la sede y los de una mesa sin comprobante activo, con sus productos y estados, agregar productos a un pedido activo sin comprobante activo y ajustar o quitar líneas cuando el pedido sea editable, sin alterar líneas entregadas o mermadas.}{Sí}
-\filaRF{RF-04}{\textbf{Validación de pedidos recibidos por QR.} El sistema permite al mesero revisar los pedidos de su sede enviados desde el menú público y aceptarlos para atenderlos o rechazarlos para anularlos.}{Sí}
-\filaRF{RF-05}{\textbf{Entrega de productos en mesa.} El sistema permite al mesero consultar los productos listos de Cocina y Barra y los pendientes de Vitrina de sus pedidos de mesa, registrar entregas individuales o en conjunto y completar el pedido cuando todos los productos tienen un estado final y al menos uno fue entregado.}{Sí}
-\filaRF{RF-06}{\textbf{Cancelación de productos y pedidos pendientes.} El sistema permite al mesero cancelar productos no entregados, individualmente cuando el pedido es editable o en conjunto desde la mesa, y anular, previa confirmación, un pedido pendiente sin comprobante activo; los productos ya entregados se conservan para el cobro cuando se cancelan líneas.}{Sí}
-\filaRF{RF-07}{\textbf{Reposición de un producto servido.} El sistema permite al mesero registrar el motivo de reposición de un producto ya entregado y generar una línea de reemplazo para atender la incidencia.}{Sí}
-\filaRF{RF-08}{\textbf{Mapa de mesas y traslado de pedidos.} El sistema permite al mesero consultar la ocupación y las vinculaciones de las mesas por piso, y trasladar pedidos activos a otra mesa habilitada de su sede, con actualización de la ocupación de ambas.}{Sí}
-\filaRF{RF-09}{\textbf{Agrupación de mesas.} El sistema permite al mesero vincular una o más mesas disponibles del mismo piso a una principal y, previa confirmación, separarlas y revisar su nuevo estado en el mapa.}{Sí}
-\filaRF{RF-10}{\textbf{Atención de pedidos para llevar.} El sistema permite al cajero registrar pedidos sin mesa con sus productos y cantidades antes del cobro, y al cajero y al administrador consultar los artículos pendientes o listos de Cocina y Barra y registrar su entrega.}{Sí}
-\filaRF{RF-11}{\textbf{Gestión de pedidos personalizados.} El sistema permite al cajero consultar por estado y fecha de entrega los pedidos personalizados de su sede, crear, editar o eliminar borradores con datos del cliente, especificaciones e imagen de referencia, y enviarlos para activar sus órdenes de producción.}{Sí}
-\filaRF{RF-12}{\textbf{Avisos operativos en pantalla.} El sistema permite al personal destinatario consultar en la campana los avisos pendientes de su cuenta, recibir actualizaciones sin recargar y marcar los avisos como leídos; el tipo de aviso depende del rol: pedidos QR y productos listos para Mesero, pedidos para llevar listos y aprobación o envío de reposiciones para Cajero, nuevas solicitudes y recepción en destino para Almacenero, y nuevas comandas de su área para Cocinero y Barrista.}{Sí}
-\moduloRF{Caja y cobros}
-\filaRF{RF-13}{\textbf{Apertura y arqueo de caja.} El sistema permite al cajero abrir un turno de su sede con un monto inicial en efectivo y cerrarlo declarando el arqueo, con consulta de la diferencia entre el efectivo esperado y el declarado.}{Sí}
-\filaRF{RF-14}{\textbf{Consumo y saldo de mesas por cobrar.} El sistema permite al cajero filtrar por piso las mesas de su sede pendientes de cobro, consultar su consumo y saldo y, si el pedido de mesa no tiene comprobante activo, agregar productos y registrar la entrega de esas líneas antes del cobro.}{Sí}
-\filaRF{RF-15}{\textbf{Cobro de pedidos ordinarios.} El sistema permite al cajero cobrar pedidos de mesa o para llevar con uno o varios medios de pago, sin duplicar el comprobante activo de una mesa, y al administrador registrar y cobrar ventas para llevar en el POS y emitir el comprobante elegido con cargo a la caja abierta de la sede asignada.}{Sí}
-\filaRF{RF-16}{\textbf{Cobro de pedidos personalizados.} El sistema permite al cajero cobrar pedidos personalizados pendientes y corregir el nombre comercial y el precio antes de emitir el comprobante.}{Sí}
-\filaRF{RF-17}{\textbf{Movimientos y saldo de caja de sede.} El sistema permite al cajero consultar el efectivo, los ingresos y egresos y las ventas del turno por medio de pago, registrar ingresos o egresos manuales con concepto e importe en el turno activo y filtrar el historial de su sede por fechas y tipo; al administrador le permite consultar y filtrar movimientos por sede, fechas y tipo.}{Sí}
-\filaRF{RF-18}{\textbf{Recepción de cierres en tesorería.} El sistema permite al administrador consultar el resumen financiero y el detalle de los cierres por sede y fechas, identificar cierres pendientes y registrar en la bóveda el monto recibido de cada uno.}{Sí}
-\filaRF{RF-19}{\textbf{Gestión de bóveda y periodos de tesorería.} El sistema permite al administrador registrar ingresos y egresos manuales de la bóveda central, consultar su historial, exportar a Excel los movimientos de tesorería según filtros de fechas, sede y tipo, y consultar, crear, editar o eliminar periodos de tesorería por rango de fechas.}{Sí}
-\filaRF{RF-20}{\textbf{Pagos a proveedores desde la bóveda.} El sistema permite al administrador registrar egresos de bóveda por pagos a proveedores y aplicarlos, cuando corresponda, como pago o adelanto de una orden de compra a crédito.}{Sí}
-\moduloRF{Facturación SUNAT}
-\filaRF{RF-21}{\textbf{Emisión de comprobantes de venta.} El sistema permite al cajero, al encargado de sede y al administrador emitir al cobrar una boleta o factura electrónica para su procesamiento ante SUNAT, o una nota de venta interna sin envío tributario; en el POS administrativo se requiere una caja abierta de la sede asignada. El cajero puede consultar al cliente por DNI o RUC, registrar o actualizar sus datos fiscales al emitir y revisar si la validación tributaria concluyó o sigue en trámite.}{Sí}
-\filaRF{RF-22}{\textbf{Consulta y documentación de comprobantes.} El sistema permite al administrador, al cajero y al encargado de sede buscar y filtrar comprobantes, revisar su estado tributario, obtener el PDF para impresión en ticket o A4 según el tipo y descargar XML y CDR cuando estén disponibles. El administrador dispone de consulta multisede y exportación a Excel; los otros roles consultan su propia sede.}{Sí}
-\filaRF{RF-23}{\textbf{Canje de notas de venta.} El sistema permite al administrador, al cajero y al encargado de sede canjear una nota de venta elegible, vigente y no canjeada, por una boleta o factura electrónica.}{Sí}
-\filaRF{RF-24}{\textbf{Notas de crédito y solicitudes de anulación.} El sistema permite al administrador, al cajero y al encargado de sede emitir una nota de crédito referida a un comprobante electrónico elegible o solicitar su anulación ante SUNAT cuando corresponda, indicando el motivo de la operación.}{Sí}
-\filaRF{RF-25}{\textbf{Reintento de trámite ante SUNAT.} El sistema permite al administrador y al encargado de sede reintentar el envío o la validación ante SUNAT cuando el estado tributario del comprobante habilite esa opción.}{Sí}
-\moduloRF{Inventario y kárdex}
-\filaRF{RF-26}{\textbf{Consulta y corrección de existencias.} El sistema permite al almacenero y al cajero consultar las existencias de productos e insumos de su sede, con búsqueda por nombre y filtro por tipo para el almacenero; el administrador puede consultar existencias por sede y corregir el stock de artículos que no se preparan a pedido.}{Sí}
-\filaRF{RF-27}{\textbf{Consulta del historial de kardex.} El sistema permite al administrador, al almacenero y al cajero consultar los movimientos de inventario por fechas y tipo; la consulta del cajero se limita a su sede, la del almacenero abarca todas las sedes y la del administrador admite filtro por sede.}{Sí}
-\filaRF{RF-28}{\textbf{Catálogo de insumos.} El sistema permite al administrador consultar, registrar, editar y eliminar insumos con unidad de medida y su clasificación, así como sus categorías; al almacenero le permite consultar categorías e insumos de su sede, editar datos de insumos y registrar nuevos insumos con stock inicial en la sede predeterminada.}{Sí}
-\filaRF{RF-29}{\textbf{Catálogo de productos.} El sistema permite al administrador consultar, crear, editar y eliminar categorías por área de preparación y productos, activar o desactivar productos y gestionar sus presentaciones, visibilidad en el POS, imagen y asignación a sedes; al almacenero le permite consultar por categoría los productos de su sede con precio y estado, y consultar las categorías de Vitrina con receta.}{Sí}
-\filaRF{RF-30}{\textbf{Porcionado en el punto de venta.} El sistema permite al cajero y al administrador convertir una unidad disponible de un producto porcionable en existencias del producto de destino en la misma sede.}{Sí}
-\filaRF{RF-31}{\textbf{Registro de mermas de Vitrina.} El sistema permite al cajero y al almacenero registrar cantidades y motivos de merma de productos de Vitrina de su sede, descontar las existencias y dejar constancia en el kardex.}{Sí}
-\filaRF{RF-32}{\textbf{Registro de mermas de Cocina y Barra.} El sistema permite al cocinero y al barrista registrar la cantidad y el motivo de la merma de un insumo de su sede, con descuento y registro en kardex, o de una preparación completa, con descuento de sus componentes según la receta.}{Sí}
-\moduloRF{Compras y logística}
-\filaRF{RF-33}{\textbf{Padrón de proveedores.} El sistema permite al administrador consultar, registrar, editar y eliminar proveedores con RUC y datos de contacto.}{Sí}
-\filaRF{RF-34}{\textbf{Órdenes de compra y borradores.} El sistema permite al administrador registrar órdenes a proveedores y al administrador y al almacenero consultar órdenes, editar o eliminar borradores y obtener el PDF para consulta o impresión; el almacenero conserva el proveedor asignado al editar, puede buscar por proveedor u orden, filtrar por fecha de emisión y consultar el estado y el medio de pago de la orden.}{Sí}
-\filaRF{RF-35}{\textbf{Envío y cancelación de órdenes de compra.} El sistema permite al administrador y al almacenero marcar una orden en borrador como enviada, abrir WhatsApp con el enlace a su PDF y cancelar órdenes enviadas tras confirmar la acción; el almacenero también puede volver a compartir las órdenes enviadas o recibidas.}{Sí}
-\filaRF{RF-36}{\textbf{Recepción de mercadería comprada.} El sistema permite al administrador y al almacenero recepcionar mercadería de órdenes en borrador o enviadas y actualizar el stock del destino; el almacenero registra las cantidades y precios reales, selecciona el almacén central o una sede principal y deja constancia de la entrada en el kardex.}{Sí}
-\filaRF{RF-37}{\textbf{Solicitudes de reposición y devoluciones.} El sistema permite al cajero crear y consultar reposiciones de su sede, editar o eliminar solicitudes propias pendientes y abrir su PDF; al administrador, filtrar solicitudes por sede y tipo, consultar el detalle y obtener el PDF; y al almacenero, filtrar y consultar las reposiciones que debe atender y las devoluciones destinadas a su sede, y abrir sus PDF.}{Sí}
-\filaRF{RF-38}{\textbf{Aprobación y despacho de reposiciones.} El sistema permite al administrador aprobar cantidades de insumos o seleccionar líneas de productos ya elaborados para despacho, y al almacenero aprobar cantidades de una reposición atendida por su sede, descontarlas del inventario y registrar la salida en el kardex.}{Sí}
-\filaRF{RF-39}{\textbf{Recepción de reposiciones y devoluciones.} El sistema permite al cajero confirmar la recepción de una reposición en camino a su sede y actualizar sus existencias, y al almacenero confirmar una devolución en camino a su sede, ingresar las cantidades al inventario y registrar la entrada en el kardex.}{Sí}
-\moduloRF{Producción}
-\filaRF{RF-40}{\textbf{Monitor de comandas.} El sistema permite al cocinero y al barrista consultar en tiempo real las comandas activas de su área y sede en orden de registro, con hora, productos, cantidades, notas y referencia de mesa o de pedido para llevar.}{Sí}
-\filaRF{RF-41}{\textbf{Estados de preparación por artículo.} El sistema permite al cocinero y al barrista iniciar la preparación de artículos de su área con descuento y registro del consumo en kardex cuando corresponda, y marcar cada artículo como listo y avisar al empleado asignado y a los meseros, si es un pedido de mesa, o al empleado asignado, a Caja y al encargado de sede, si es para llevar; al marcar un artículo como sin stock, se avisa al empleado asignado y a los meseros.}{Sí}
-\filaRF{RF-42}{\textbf{Disponibilidad de venta por área.} El sistema permite al cocinero y al barrista buscar por nombre los productos de su área asignados a la sede y cambiar su disponibilidad para la venta.}{Sí}
-\filaRF{RF-43}{\textbf{Recetas y costo estimado.} El sistema permite al administrador consultar, crear, editar y eliminar recetas con sus componentes y cantidades, y al almacenero consultar, crear o editar las de su sede con rendimiento, componentes y cantidades, y consultar su desglose de costos, total estimado y costo unitario.}{Sí}
-\filaRF{RF-44}{\textbf{Órdenes de producción de Cocina.} El sistema permite al cocinero crear órdenes de producción con cantidad, fecha requerida y observaciones opcionales, consultar el costo estimado unitario y total antes de guardarlas, filtrar sus órdenes y obtener su PDF de resumen, y completarlas para ingresar lo producido y descontar los componentes de la receta en la etapa final, cuando corresponda.}{Sí}
-\filaRF{RF-45}{\textbf{Supervisión y fichas de producción.} El sistema permite al administrador consultar y filtrar órdenes de producción por sede, revisar sus detalles y descargar fichas en PDF, incluida la ficha consolidada con desglose por sede cuando corresponda.}{Sí}
-\moduloRF{Reparto}
-\filaRF{RF-46}{\textbf{Seguimiento de ubicación de repartidores.} El sistema permite al repartidor activar, pausar o detener el registro de su ubicación, sujeto a permiso del navegador y al filtro de precisión y cambio, y consultar su última posición con coordenadas y precisión, incluida la opción de abrirla en Maps; al administrador le permite consultar en mapa o lista la última ubicación registrada de repartidores activos.}{Sí}
-\filaRF{RF-47}{\textbf{Bandejas de distribución y detalle de traslados.} El sistema permite al repartidor consultar traslados en camino o procesados parcialmente con sede de destino, fecha, estado, artículos y cantidades aprobadas, consultar reposiciones pendientes con sede solicitante, fecha y estado y, si está asignado a una sede principal o al almacén central, revisar devoluciones con fecha y estado; la bandeja se actualiza automáticamente ante cambios sin que ello implique avisos de asignación.}{Sí}
-\moduloRF{Menú público}
-\filaRF{RF-48}{\textbf{Consulta de la carta digital.} El sistema permite al cliente acceder sin cuenta a la carta de su sede desde el QR de mesa, consultar categorías, productos disponibles y precios, ver imágenes y descripciones registradas, buscar o filtrar la oferta y verla actualizada automáticamente ante cambios notificados de inventario.}{Sí}
-\filaRF{RF-49}{\textbf{Envío de pedidos desde la carta.} El sistema permite al cliente ajustar las cantidades de los productos en el carrito y enviar desde la mesa un pedido con nombre de referencia y número de comensales para la validación del mesero.}{Sí}
-\moduloRF{Personal, asistencia y planilla}
-\filaRF{RF-50}{\textbf{Fichas del personal.} El sistema permite al administrador registrar y editar datos personales y laborales del personal y consultar el listado de empleados activos por sede.}{Sí}
-\filaRF{RF-51}{\textbf{Registro y consulta de asistencia.} El sistema permite al cajero y al encargado de sede mostrar y actualizar el QR diario de su sede, y al personal con cuenta vinculada marcar entrada y salida con un QR válido, iniciar sesión si corresponde y ver la confirmación. El cajero vinculado también registra asistencia al iniciar o cerrar sesión. Cajero, Encargado de sede, Mesero, Cocinero, Barrista y Repartidor pueden consultar sus marcaciones del día; el administrador puede filtrar la asistencia del personal por sede, fechas y tipo y exportarla a Excel.}{Sí}
-\filaRF{RF-52}{\textbf{Periodos y nóminas de planilla.} El sistema permite al administrador consultar, registrar y editar periodos de planilla por sede y eliminarlos cuando no tengan adelantos ni pagos, sincronizar los empleados activos faltantes en periodos en borrador, y consultar el detalle y saldo, editar conceptos de remuneración y descuentos y retirar registros cuando la planilla lo permita.}{Sí}
-\filaRF{RF-53}{\textbf{Adelantos y pagos de planilla.} El sistema permite al administrador registrar y consultar adelantos por trabajador y periodo, descontarlos del saldo de planilla y registrar en efectivo el pago del saldo pendiente, con constancia de estos egresos en Tesorería Central.}{Sí}
-\moduloRF{Seguridad y accesos}
-\filaRF{RF-54}{\textbf{Inicio y cierre de sesión.} El sistema permite al personal con cuenta habilitada ingresar con correo y contraseña, mantener la sesión durante la navegación, acceder a las opciones habilitadas para su rol y cerrar la sesión desde la barra superior para regresar a la pantalla de acceso.}{Sí}
-\filaRF{RF-55}{\textbf{Cuentas internas y catálogo de roles.} El sistema permite al administrador consultar, crear y editar cuentas vinculadas a empleados, asignar un rol por cuenta y una sede al empleado, desactivar el acceso al desactivar la ficha laboral, y consultar, registrar, renombrar o eliminar las definiciones de rol que el sistema admite eliminar.}{Sí}
-\moduloRF{Reportes e inteligencia artificial}
-\filaRF{RF-56}{\textbf{Comparación de producción y ventas.} El sistema permite al administrador comparar por producto las cantidades producidas y vendidas, su diferencia y el importe vendido, con filtros de sede, fechas y línea y agrupación por día, semana o mes.}{Sí}
-\filaRF{RF-57}{\textbf{Desempeño por responsable.} El sistema permite al administrador consultar y exportar a Excel las mesas atendidas, los pedidos personalizados y el importe generado por responsable, con filtros de sede, fechas, rol y turno.}{Sí}
-\filaRF{RF-58}{\textbf{Asistente de consulta y conversaciones.} El sistema permite al administrador formular preguntas sobre los datos habilitados para reportes, recibir respuestas progresivas en el chat e iniciar, listar, reabrir y eliminar conversaciones propias, sujeto a la configuración del servicio de IA y de su acceso de lectura.}{Sí}
-\moduloRF{Configuración y sedes}
-\filaRF{RF-59}{\textbf{Sedes, puntos de caja y series.} El sistema permite al administrador consultar, registrar, editar y eliminar sedes, indicando tipo, dirección y código de establecimiento SUNAT, gestionar sus puntos de caja y sus series y correlativos de facturas, boletas, notas de crédito y notas de venta, con opción de crear una caja inicial y obtener series sugeridas al registrar una sucursal.}{Sí}
-\filaRF{RF-60}{\textbf{Pisos, mesas y códigos QR.} El sistema permite al administrador consultar, registrar, editar y eliminar pisos de sedes que no sean almacenes y mesas por sede y piso con su capacidad, y obtener e imprimir el QR que identifica a la mesa y enlaza a la carta pública de la sede.}{Sí}
-
-\end{longtable}
-\anexoVI{acta}{Formato de acta de revisión y conformidad funcional de ERP VS}
-\noindent\makebox[\linewidth][c]{\includegraphics[trim=52 49 52 49,clip,width=\linewidth,height=.86\textheight,keepaspectratio]{evidencias-vi/Acta.pdf}}
-\endgroup
-
-\begingroup\singlespacing\small
-\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}
-\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.12}
-\anexoVI{casos}{Matriz de casos de prueba funcionales de ERP VS}
-\textbf{ERP VS v1.0.0 · Primer intento · 11 de diciembre de 2026.} RF identifica el requisito principal. A y B designan sedes de prueba.\par
-\begin{longtable}{|l|l|>{\RaggedRight\arraybackslash}p{0.60\linewidth}|c|}
-\hline Caso & Requisito & Resultado esperado & Estado \\\hline\endfirsthead
-\multicolumn{4}{l}{\textbf{VI-1B · Casos de prueba (continuación)}}\\
-\hline Caso & Requisito & Resultado esperado & Estado \\\hline\endhead
+\fichaVI{VI-1A}{Requisitos funcionales}{Matriz: M-01 \qquad Revisión documental \qquad Registros: 1 a 30 de 60}
+\begin{center}\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}|l|L{4.0cm}|L{7.1cm}|c|}\hline
+\textbf{Código} & \textbf{Módulo} & \textbf{Requisito funcional} & \textbf{\shortstack{Evidencia\\documental}} \\ \hline
+RF-01 & Pedidos y mesas & Catálogo de venta de la sede & Sí \\ \hline
+RF-02 & Pedidos y mesas & Registro de pedidos de mesa & Sí \\ \hline
+RF-03 & Pedidos y mesas & Consulta y edición de pedidos de mesa & Sí \\ \hline
+RF-04 & Pedidos y mesas & Validación de pedidos recibidos por QR & Sí \\ \hline
+RF-05 & Pedidos y mesas & Entrega de productos en mesa & Sí \\ \hline
+RF-06 & Pedidos y mesas & Cancelación de productos y pedidos pendientes & Sí \\ \hline
+RF-07 & Pedidos y mesas & Reposición de un producto servido & Sí \\ \hline
+RF-08 & Pedidos y mesas & Mapa de mesas y traslado de pedidos & Sí \\ \hline
+RF-09 & Pedidos y mesas & Agrupación de mesas & Sí \\ \hline
+RF-10 & Pedidos y mesas & Atención de pedidos para llevar & Sí \\ \hline
+RF-11 & Pedidos y mesas & Gestión de pedidos personalizados & Sí \\ \hline
+RF-12 & Pedidos y mesas & Avisos operativos en pantalla & Sí \\ \hline
+RF-13 & Caja y cobros & Apertura y arqueo de caja & Sí \\ \hline
+RF-14 & Caja y cobros & Consumo y saldo de mesas por cobrar & Sí \\ \hline
+RF-15 & Caja y cobros & Cobro de pedidos ordinarios & Sí \\ \hline
+RF-16 & Caja y cobros & Cobro de pedidos personalizados & Sí \\ \hline
+RF-17 & Caja y cobros & Movimientos y saldo de caja de sede & Sí \\ \hline
+RF-18 & Caja y cobros & Recepción de cierres en tesorería & Sí \\ \hline
+RF-19 & Caja y cobros & Gestión de bóveda y periodos de tesorería & Sí \\ \hline
+RF-20 & Caja y cobros & Pagos a proveedores desde la bóveda & Sí \\ \hline
+RF-21 & Facturación SUNAT & Emisión de comprobantes de venta & Sí \\ \hline
+RF-22 & Facturación SUNAT & Consulta y documentación de comprobantes & Sí \\ \hline
+RF-23 & Facturación SUNAT & Canje de notas de venta & Sí \\ \hline
+RF-24 & Facturación SUNAT & Notas de crédito y solicitudes de anulación & Sí \\ \hline
+RF-25 & Facturación SUNAT & Reintento de trámite ante SUNAT & Sí \\ \hline
+RF-26 & Inventario y kárdex & Consulta y corrección de existencias & Sí \\ \hline
+RF-27 & Inventario y kárdex & Consulta del historial de kárdex & Sí \\ \hline
+RF-28 & Inventario y kárdex & Catálogo de insumos & Sí \\ \hline
+RF-29 & Inventario y kárdex & Catálogo de productos & Sí \\ \hline
+RF-30 & Inventario y kárdex & Porcionado en el punto de venta & Sí \\ \hline
+\end{tabular*}\end{center}
+\clearpage
+\fichaVI{VI-1A}{Requisitos funcionales}{Matriz: M-01 \qquad Revisión documental \qquad Registros: 31 a 60 de 60}
+\begin{center}\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}|l|L{4.0cm}|L{7.1cm}|c|}\hline
+\textbf{Código} & \textbf{Módulo} & \textbf{Requisito funcional} & \textbf{\shortstack{Evidencia\\documental}} \\ \hline
+RF-31 & Inventario y kárdex & Registro de mermas de Vitrina & Sí \\ \hline
+RF-32 & Inventario y kárdex & Registro de mermas de Cocina y Barra & Sí \\ \hline
+RF-33 & Compras y logística & Padrón de proveedores & Sí \\ \hline
+RF-34 & Compras y logística & Órdenes de compra y borradores & Sí \\ \hline
+RF-35 & Compras y logística & Envío y cancelación de órdenes de compra & Sí \\ \hline
+RF-36 & Compras y logística & Recepción de mercadería comprada & Sí \\ \hline
+RF-37 & Compras y logística & Solicitudes de reposición y devoluciones & Sí \\ \hline
+RF-38 & Compras y logística & Aprobación y despacho de reposiciones & Sí \\ \hline
+RF-39 & Compras y logística & Recepción de reposiciones y devoluciones & Sí \\ \hline
+RF-40 & Producción & Monitor de comandas & Sí \\ \hline
+RF-41 & Producción & Estados de preparación por artículo & Sí \\ \hline
+RF-42 & Producción & Disponibilidad de venta por área & Sí \\ \hline
+RF-43 & Producción & Recetas y costo estimado & Sí \\ \hline
+RF-44 & Producción & Órdenes de producción de Cocina & Sí \\ \hline
+RF-45 & Producción & Supervisión y fichas de producción & Sí \\ \hline
+RF-46 & Reparto & Seguimiento de ubicación de repartidores & Sí \\ \hline
+RF-47 & Reparto & Bandejas de distribución y detalle de traslados & Sí \\ \hline
+RF-48 & Menú público & Consulta de la carta digital & Sí \\ \hline
+RF-49 & Menú público & Envío de pedidos desde la carta & Sí \\ \hline
+RF-50 & Personal, asistencia y planilla & Fichas del personal & Sí \\ \hline
+RF-51 & Personal, asistencia y planilla & Registro y consulta de asistencia & Sí \\ \hline
+RF-52 & Personal, asistencia y planilla & Periodos y nóminas de planilla & Sí \\ \hline
+RF-53 & Personal, asistencia y planilla & Adelantos y pagos de planilla & Sí \\ \hline
+RF-54 & Seguridad y accesos & Inicio y cierre de sesión & Sí \\ \hline
+RF-55 & Seguridad y accesos & Cuentas internas y catálogo de roles & Sí \\ \hline
+RF-56 & Reportes e inteligencia artificial & Comparación de producción y ventas & Sí \\ \hline
+RF-57 & Reportes e inteligencia artificial & Desempeño por responsable & Sí \\ \hline
+RF-58 & Reportes e inteligencia artificial & Asistente de consulta y conversaciones & Sí \\ \hline
+RF-59 & Configuración y sedes & Sedes, puntos de caja y series & Sí \\ \hline
+RF-60 & Configuración y sedes & Pisos, mesas y códigos QR & Sí \\ \hline
+\end{tabular*}\end{center}
+\clearpage
+\fichaVI{VI-1B}{Pruebas funcionales}{Entorno: local \qquad Sedes de ensayo: A y B \qquad Playwright \qquad Primer intento}
+\newcommand{\cabeceraCaso}{\hline\textbf{Caso} & \textbf{Requisito} & \textbf{Resultado esperado} & \textbf{Estado} \\ \hline}
+\begin{longtable}{@{\extracolsep{\fill}}|l|l|L{10.6cm}|l|}
+\cabeceraCaso\endfirsthead
+\multicolumn{4}{@{}l}{\small\textbf{VI-1B. Pruebas funcionales} \quad ERP VS 1.0.0 \quad 11/12/2026 \quad Primer intento}\\[4pt]
+\cabeceraCaso\endhead
 CP-001 & RF-01 & En Caja Jugo aparece a S/ 7 y muestra disponibilidad; en Mesero aparece a S/ 7 con imagen; Exclusivo no aparece en ninguno. & Aprobado \\\hline
 CP-002 & RF-02 & Se crea un pedido para M11 y el mesero de la sesión con referencia, 3 comensales y una línea Plato x2 con nota «sin sal». & Aprobado \\\hline
 CP-003 & RF-03 & El detalle de mesa conserva Pan x1 entregado y muestra Plato x2 y Jugo x1; el pedido sigue visible como propio con sus estados. & Aprobado \\\hline
@@ -199,61 +183,170 @@ CP-087 & RF-04 & Antes de aceptar figura pendiente de validar; tras aceptar sale
 CP-088 & RF-18 & La caja termina con esperado y declarado S/ 110, diferencia cero; el mismo cierre se recepciona una vez y la bóveda registra ingreso S/ 110. & Sin evaluar \\\hline
 CP-089 & RF-21 & Hay una sola venta para llevar y una nota interna de S/ 10 en A, sin trámite ante SUNAT; suma S/ 10 en efectivo al turno de A y no afecta el de B. & Sin evaluar \\\hline
 \end{longtable}
-\textit{Fuente.} elaboración propia a partir del catálogo de 89 casos, la ficha VI-1B y el reporte de Playwright.
-
 \clearpage
-\textbf{Anexo~\ref{anx:vi-casos} (continuación). Requisitos y pruebas por módulo}\par
-Cada caso se asignó al módulo de su requisito principal. Un requisito puede tener varias pruebas. El guion indica que no se ejecutaron casos en ese módulo.\par
-\begin{center}
-\begin{tabular}{@{}lrrrr@{}}\toprule
-Módulo & \shortstack{Requisitos con\\evidencia} & \shortstack{Casos\\ejecutados} & \shortstack{Casos\\aprobados} & Aprobación \\ \midrule
-Pedidos y mesas & 12 & 14 & 13 & 92,86\,\% \\
-Caja y cobros & 8 & 5 & 4 & 80,00\,\% \\
-Facturación SUNAT & 5 & 0 & 0 & --- \\
-Inventario y kárdex & 7 & 3 & 2 & 66,67\,\% \\
-Compras y logística & 7 & 3 & 2 & 66,67\,\% \\
-Producción & 6 & 7 & 6 & 85,71\,\% \\
-Reparto & 2 & 0 & 0 & --- \\
-Menú público & 2 & 0 & 0 & --- \\
-Personal, asistencia y planilla & 4 & 0 & 0 & --- \\
-Seguridad y accesos & 2 & 0 & 0 & --- \\
-Reportes e inteligencia artificial & 3 & 0 & 0 & --- \\
-Configuración y sedes & 2 & 1 & 0 & 0,00\,\% \\
-\midrule
-\textbf{Total} & 60 & 33 & 27 & 81,82\,\% \\ \bottomrule
-\end{tabular}
-\end{center}
-\textit{Fuente.} Matriz de requisitos (Anexo~\ref{anx:vi-requisitos}) y registro de pruebas funcionales del primer intento.\par
-
-\anexoVI{capturas}{Evidencias de la ejecución de pruebas funcionales}
-\textbf{Resultados no conformes del primer intento}\par
-\begin{tabular}{@{}l>{\RaggedRight\arraybackslash}p{0.82\linewidth}@{}}
-\hline Caso & Observación en el entorno de ensayo \\\hline
-CP-004 & El envío del pedido por QR falló antes de la validación. El esquema local no admitió el estado solicitado. \\
-CP-014 & No apareció el filtro por piso y se agotó la espera. Faltaba el nombre del piso necesario para mostrarlo. \\
-CP-028 & El alta registró 8 kg, pero no en la sede prevista. Se agotó la espera al buscar allí el insumo para editarlo. \\
-CP-034 & El perfil de almacenero no pudo consultar los proveedores al editar un borrador de compra. \\
-CP-059 & La sucursal creada no apareció en el selector. No fue posible verificar el cambio de nombre de la caja. \\
-CP-085 & Se verificaron los cambios de cantidades, pero no la vinculación de los movimientos de kárdex con la orden de producción. \\\hline
-\end{tabular}
-\par
-\textbf{Capturas de casos aprobados con datos de ensayo}\par
+\fichaVI{VI-1B}{Pruebas funcionales (continuación)}{Entorno: local \qquad Sedes de ensayo: A y B \qquad Playwright \qquad Primer intento}
+\bloqueVI{Observaciones de la ejecución}
+\begin{center}\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}|l|L{13.6cm}|}\hline
+\textbf{Caso} & \textbf{Resultado observado} \\ \hline
+CP-004 & El envío del pedido por QR falló antes de la validación. El esquema local no admitió el estado solicitado. \\ \hline
+CP-014 & No apareció el filtro por piso y se agotó la espera. Faltaba el nombre del piso necesario para mostrarlo. \\ \hline
+CP-028 & El alta registró 8 kg, pero no en la sede prevista. Se agotó la espera al buscar allí el insumo para editarlo. \\ \hline
+CP-034 & El perfil de almacenero no pudo consultar los proveedores al editar un borrador de compra. \\ \hline
+CP-059 & La sucursal creada no apareció en el selector. No fue posible verificar el cambio de nombre de la caja. \\ \hline
+CP-085 & Se verificaron los cambios de cantidades, pero no la vinculación de los movimientos de kárdex con la orden de producción. \\ \hline
+\end{tabular*}\end{center}
+\bloqueVI{Registro por módulo del requisito principal}
+\begin{center}\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}|L{5.4cm}|r|r|r|r|}\hline
+\textbf{Módulo} & \textbf{Requisitos} & \textbf{Ejecutados} & \textbf{Aprobados} & \textbf{Aprobación} \\ \hline
+Pedidos y mesas & 12 & 14 & 13 & 92,86\,\% \\ \hline
+Caja y cobros & 8 & 5 & 4 & 80,00\,\% \\ \hline
+Facturación SUNAT & 5 & 0 & 0 & --- \\ \hline
+Inventario y kárdex & 7 & 3 & 2 & 66,67\,\% \\ \hline
+Compras y logística & 7 & 3 & 2 & 66,67\,\% \\ \hline
+Producción & 6 & 7 & 6 & 85,71\,\% \\ \hline
+Reparto & 2 & 0 & 0 & --- \\ \hline
+Menú público & 2 & 0 & 0 & --- \\ \hline
+Personal, asistencia y planilla & 4 & 0 & 0 & --- \\ \hline
+Seguridad y accesos & 2 & 0 & 0 & --- \\ \hline
+Reportes e inteligencia artificial & 3 & 0 & 0 & --- \\ \hline
+Configuración y sedes & 2 & 1 & 0 & 0,00\,\% \\ \hline
+\end{tabular*}\end{center}
+\clearpage
+\fichaVI{VI-2}{Tiempo de respuesta}{Entorno: local \qquad k6 \qquad 20 usuarios virtuales \qquad Duración: 5 minutos}
+\bloqueVI{Registro agregado por operación}
+\begin{center}\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}|L{5.0cm}|r|r|r|}\hline
+\textbf{Operación} & \textbf{Solicitudes} & \textbf{P95 (ms)} & \textbf{Respuestas en 2 s o menos} \\ \hline
+Inicio de sesión & 66 & 217,324 & 66 \\ \hline
+Registro de pedido & 4\,614 & 59,450 & 4\,614 \\ \hline
+Consulta de comandas & 4\,614 & 260,386 & 4\,614 \\ \hline
+Registro de pago & 4\,614 & 39,286 & 4\,614 \\ \hline
+Movimiento de kárdex & 4\,614 & 54,284 & 4\,614 \\ \hline
+Reporte de ventas & 4\,614 & 10,156 & 4\,614 \\ \hline
+\end{tabular*}\end{center}
+\vspace{1.3cm}\par
+\fichaVI{VI-3A}{Operaciones sin error}{Entorno: local \qquad k6 \qquad 20 usuarios virtuales \qquad Duración: 5 minutos}
+\bloqueVI{Registro agregado por operación}
+\begin{center}\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}|L{5.0cm}|r|r|r|}\hline
+\textbf{Operación} & \textbf{Solicitudes} & \textbf{Sin error} & \textbf{Con error} \\ \hline
+Inicio de sesión & 66 & 66 & 0 \\ \hline
+Registro de pedido & 4\,614 & 4\,614 & 0 \\ \hline
+Consulta de comandas & 4\,614 & 4\,614 & 0 \\ \hline
+Registro de pago & 4\,614 & 4\,614 & 0 \\ \hline
+Movimiento de kárdex & 4\,614 & 4\,614 & 0 \\ \hline
+Reporte de ventas & 4\,614 & 4\,614 & 0 \\ \hline
+\end{tabular*}\end{center}
+\clearpage
+\fichaVI{VI-3B}{Comprobantes electrónicos}{Entorno: SUNAT beta \qquad Lote: 20 boletas y 10 facturas \qquad Hora: hh:mm:ss}
+\begin{center}\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}|r|L{2.35cm}|c|r|r|L{3.1cm}|}\hline
+\textbf{Caso} & \textbf{Tipo} & \textbf{Hora} & \textbf{Duración (s)} & \textbf{HTTP} & \textbf{Estado final} \\ \hline
+1 & Boleta & 13:36:37 & 0,16 & 200 & Aceptado \\ \hline
+2 & Boleta & 13:36:40 & 0,17 & 200 & Aceptado \\ \hline
+3 & Boleta & 13:36:43 & 0,15 & 200 & Aceptado \\ \hline
+4 & Boleta & 13:36:46 & 0,18 & 200 & Aceptado \\ \hline
+5 & Boleta & 13:36:49 & 0,16 & 200 & Aceptado \\ \hline
+6 & Boleta & 13:36:52 & 0,14 & 200 & Aceptado \\ \hline
+7 & Boleta & 13:36:56 & 0,16 & 200 & Aceptado \\ \hline
+8 & Boleta & 13:36:59 & 0,27 & 200 & Aceptado \\ \hline
+9 & Boleta & 13:37:02 & 0,14 & 200 & Aceptado \\ \hline
+10 & Boleta & 13:37:05 & 0,14 & 200 & Aceptado \\ \hline
+11 & Boleta & 13:37:08 & 0,17 & 200 & Aceptado \\ \hline
+12 & Boleta & 13:37:12 & 0,14 & 200 & Aceptado \\ \hline
+13 & Boleta & 13:37:15 & 0,15 & 200 & Aceptado \\ \hline
+14 & Boleta & 13:37:18 & 0,16 & 200 & Aceptado \\ \hline
+15 & Boleta & 13:37:21 & 0,13 & 200 & Aceptado \\ \hline
+16 & Boleta & 13:37:24 & 0,16 & 200 & Aceptado \\ \hline
+17 & Boleta & 13:37:28 & 0,16 & 200 & Aceptado \\ \hline
+18 & Boleta & 13:37:31 & 0,15 & 200 & Aceptado \\ \hline
+19 & Boleta & 13:37:34 & 0,13 & 200 & Aceptado \\ \hline
+20 & Boleta & 13:37:37 & 0,14 & 200 & Aceptado \\ \hline
+21 & Factura & 13:37:40 & 0,12 & 200 & Aceptado \\ \hline
+22 & Factura & 13:37:43 & 0,16 & 200 & Aceptado \\ \hline
+23 & Factura & 13:37:46 & 0,13 & 200 & Aceptado \\ \hline
+24 & Factura & 13:37:50 & 0,13 & 200 & Aceptado \\ \hline
+25 & Factura & 13:37:53 & 0,14 & 200 & Aceptado \\ \hline
+26 & Factura & 13:37:56 & 0,19 & 200 & Aceptado \\ \hline
+27 & Factura & 13:37:59 & 0,19 & 200 & Aceptado \\ \hline
+28 & Factura & 13:38:02 & 0,2 & 200 & Aceptado \\ \hline
+29 & Factura & 13:38:06 & 0,22 & 200 & Aceptado \\ \hline
+30 & Factura & 13:38:09 & 0,15 & 200 & Aceptado \\ \hline
+\end{tabular*}\end{center}
+\clearpage
+\fichaVI{VI-4A}{Permisos por perfil}{Entorno: local \qquad Serie A \qquad 294 decisiones de acceso}
+\bloqueVI{Decisiones por perfil}
+\begin{center}\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}|l|r|r|r|r|r|}\hline
+\textbf{Perfil} & \textbf{\shortstack{Permisos\\correctos}} & \textbf{\shortstack{Denegaciones\\correctas}} & \textbf{\shortstack{Permisos\\indebidos}} & \textbf{\shortstack{Denegaciones\\indebidas}} & \textbf{Total} \\ \hline
+Administrador & 44 & 0 & 0 & 0 & 44 \\ \hline
+Almacenero & 11 & 20 & 1 & 1 & 33 \\ \hline
+Barrista & 6 & 27 & 0 & 0 & 33 \\ \hline
+Cajero & 19 & 11 & 6 & 0 & 36 \\ \hline
+Cocinero & 7 & 26 & 0 & 0 & 33 \\ \hline
+Mesero & 8 & 21 & 3 & 0 & 32 \\ \hline
+Repartidor & 6 & 27 & 1 & 0 & 34 \\ \hline
+Sin sesión & 6 & 41 & 2 & 0 & 49 \\ \hline
+\end{tabular*}\end{center}
+\bloqueVI{Diferencias entre la decisión prevista y la observada}
+\begin{center}\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}|l|L{3.5cm}|L{3.5cm}|L{3.5cm}|}\hline
+\textbf{Caso} & \textbf{Perfil} & \textbf{Decisión prevista} & \textbf{Decisión observada} \\ \hline
+A-046 & Sin sesión & Denegado & Permitido \\ \hline
+A-048 & Cajero & Denegado & Permitido \\ \hline
+A-054 & Mesero & Denegado & Permitido \\ \hline
+A-064 & Cajero & Denegado & Permitido \\ \hline
+A-144 & Cajero & Denegado & Permitido \\ \hline
+A-146 & Sin sesión & Denegado & Permitido \\ \hline
+A-188 & Cajero & Denegado & Permitido \\ \hline
+A-189 & Mesero & Denegado & Permitido \\ \hline
+A-190 & Almacenero & Denegado & Permitido \\ \hline
+A-204 & Cajero & Denegado & Permitido \\ \hline
+A-206 & Almacenero & Permitido & Denegado \\ \hline
+A-213 & Cajero & Denegado & Permitido \\ \hline
+A-214 & Mesero & Denegado & Permitido \\ \hline
+A-276 & Repartidor & Denegado & Permitido \\ \hline
+\end{tabular*}\end{center}
+\bloqueVI{Diferencias por función}
+\begin{center}\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}|L{9.5cm}|l|r|}\hline
+\textbf{Función} & \textbf{Decisión} & \textbf{Casos} \\ \hline
+Localización en el reparto & Permitido & 1 \\ \hline
+Registro manual de producción & Permitido & 3 \\ \hline
+Documento de orden de compra & Permitido & 1 \\ \hline
+Consulta de categorías de insumos & Permitido & 1 \\ \hline
+Alta de categorías de productos & Permitido & 1 \\ \hline
+Consultas de personal, inventario y proveedores & Permitido & 3 \\ \hline
+Consulta del listado de clientes & Permitido & 1 \\ \hline
+Configuración del QR de mesas & Permitido & 2 \\ \hline
+Consulta de proveedores al editar una compra & Denegado & 1 \\ \hline
+\end{tabular*}\end{center}
+\clearpage
+\fichaVI{VI-4B}{Intentos de acceso no autorizado}{Entorno: local \qquad Serie B \qquad 194 intentos \qquad Respuesta: código HTTP}
+\begin{center}\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}|L{3.4cm}|L{7.45cm}|r|r|r|}\hline
+\textbf{Condición} & \textbf{Identificadores de caso} & \textbf{HTTP} & \textbf{Casos} & \textbf{Bloqueados} \\ \hline
+Sin credencial & 001, 006, 011, 016, 021, 026, 030, 035, 039, 044, 049, 054, 059, 064, 069, 074, 078, 083, 088, 092, 097, 102, 107, 112, 117, 122, 127, 132, 137, 142, 147, 152, 157, 162, 167, 172, 177, 181, 185, 190 & 401 & 40 & 40 \\ \hline
+Credencial mal formada & 002, 007, 012, 017, 022, 027, 031, 036, 040, 045, 050, 055, 060, 065, 070, 075, 079, 084, 089, 093, 098, 103, 108, 113, 118, 123, 128, 133, 138, 143, 148, 153, 158, 163, 168, 173, 178, 182, 186, 191 & 401 & 40 & 40 \\ \hline
+Credencial vencida & 003, 008, 013, 018, 023, 028, 032, 037, 041, 046, 051, 056, 061, 066, 071, 076, 080, 085, 090, 094, 099, 104, 109, 114, 119, 124, 129, 134, 139, 144, 149, 154, 159, 164, 169, 174, 179, 183, 187, 192 & 401 & 40 & 40 \\ \hline
+Firma no válida & 004, 009, 014, 019, 024, 029, 033, 038, 042, 047, 052, 057, 062, 067, 072, 077, 081, 086, 091, 095, 100, 105, 110, 115, 120, 125, 130, 135, 140, 145, 150, 155, 160, 165, 170, 175, 180, 184, 188, 193 & 401 & 40 & 40 \\ \hline
+Rol no autorizado & 005, 010, 015, 020, 025, 034, 043, 048, 053, 058, 063, 068, 073, 082, 087, 096, 101, 106, 111, 116, 121, 126, 131, 136, 141, 146, 151, 156, 161, 166, 171, 176, 189, 194 & 403 & 34 & 34 \\ \hline
+\end{tabular*}\end{center}
+\endgroup
+\anexoVI{acta}{Formato de acta de revisión y conformidad funcional de ERP VS}
+\noindent\makebox[\linewidth][c]{\includegraphics[trim=52 49 52 49,clip,width=\linewidth,height=.86\textheight,keepaspectratio]{evidencias-vi/Acta.pdf}}
+\anexoVI{capturas}{Evidencias de las pruebas funcionales de ERP VS}
+\begingroup\sffamily\singlespacing\small
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+ERP VS 1.0.0 \qquad Entorno local \qquad Playwright \qquad 11/12/2026\par
+\textbf{Catálogo de venta y porcionado}\par
 \begin{center}
 \begin{minipage}[t]{.36\linewidth}\centering\vspace{0pt}
-\includegraphics[height=4.2cm]{evidencias-vi/CP-001-caja.png}\par
+\includegraphics[height=5.4cm]{evidencias-vi/CP-001-caja.png}\par
 CP-001. Precio y existencias en caja.
 \end{minipage}\hfill
 \begin{minipage}[t]{.60\linewidth}\centering\vspace{0pt}
-\includegraphics[height=4.2cm]{evidencias-vi/CP-030-conversion.png}\par
+\includegraphics[height=5.4cm]{evidencias-vi/CP-030-conversion.png}\par
 CP-030. Preparación de la conversión a ocho porciones.
 \end{minipage}\par\medskip
-\includegraphics[width=6cm]{evidencias-vi/CP-041-listo.png}\par
+\end{center}\textbf{Preparación y costo de producción}\par\begin{center}\includegraphics[width=8cm]{evidencias-vi/CP-041-listo.png}\par
 CP-041. Artículo listo para servir.\par\medskip
-\includegraphics[width=9cm]{evidencias-vi/CP-044-costo.png}\par
+\includegraphics[width=11cm]{evidencias-vi/CP-044-costo.png}\par
 CP-044. Costo de cuatro unidades antes de guardar la orden.
 \end{center}
-\textit{Fuente.} reporte y capturas de Playwright del ensayo local de ERP VS. Las imágenes muestran pasos seleccionados, no la ejecución completa de cada caso.
-
 \clearpage
 \textbf{Anexo~\ref{anx:vi-capturas}. Evidencias de las pruebas funcionales (continuación)}\par
 \textbf{Registro del pedido y medios de pago}\par
@@ -271,7 +364,7 @@ CP-015. Distribución del cobro de S/ 20,00 entre dos medios de pago.
 \begin{center}
 \includegraphics[width=.90\linewidth]{evidencias-vi/CP-036-recepcion.png}\par
 \includegraphics[width=\linewidth]{evidencias-vi/CP-036-recibida.png}\par
-CP-036. Recepción de 6 kg de harina a S/ 4,50 por kilogramo y estado de la orden por S/ 27,00.
+CP-036. Recepción de 6 kg de harina a S/ 4,50 por kilogramo. Total: S/ 27,00.
 \end{center}
 \textbf{Coordinación entre cocina y barra}\par
 \begin{center}
@@ -279,158 +372,4 @@ CP-036. Recepción de 6 kg de harina a S/ 4,50 por kilogramo y estado de la orde
 \includegraphics[width=.48\linewidth]{evidencias-vi/CP-082-barra.png}\par
 CP-082. Comandas de un mismo pedido: el plato en cocina y el jugo en barra.
 \end{center}
-\textit{Fuente.} capturas del ensayo local de ERP VS del 11 de diciembre de 2026. Los códigos corresponden a la matriz del Anexo~\ref{anx:vi-casos}.
-\endgroup
-
-\begingroup
-\singlespacing\small
-\setlength{\parindent}{0pt}
-\setlength{\parskip}{5pt}
-\renewcommand{\arraystretch}{1.18}
-\anexoVI{carga}{Ensayo de carga de ERP VS: desempeño y fiabilidad}
-\textbf{ERP VS v1.0.0 · 11 de diciembre de 2026 · Entorno local · 20 usuarios virtuales · 5 minutos}
-
-\textbf{Registro agregado de solicitudes.} P95: percentil 95 del tiempo de respuesta, en milisegundos.
-\begin{center}
-\begin{tabular}{@{}lrrrr@{}}
-\hline
-Operación & Solicitudes & P95 (ms) & Hasta 2 s & Sin error \\\hline
-Inicio de sesión & 66 & 217,324 & 66 & 66 \\
-Registro de pedido & 4\,614 & 59,450 & 4\,614 & 4\,614 \\
-Consulta de comandas & 4\,614 & 260,386 & 4\,614 & 4\,614 \\
-Registro de pago & 4\,614 & 39,286 & 4\,614 & 4\,614 \\
-Movimiento de kárdex & 4\,614 & 54,284 & 4\,614 & 4\,614 \\
-Reporte de ventas & 4\,614 & 10,156 & 4\,614 & 4\,614 \\\hline
-\textbf{Total} & 23\,136 & --- & 23\,136 & 23\,136 \\\hline
-\end{tabular}
-\end{center}
-\textit{Fuente.} resumen de k6. Los conteos se obtuvieron del volumen y el porcentaje de cumplimiento de cada operación. No se dispone de tiempos individuales.
-
-\anexoVI{sunat}{Registro de comprobantes electrónicos en SUNAT beta}
-\textbf{ERP VS v1.0.0 · 11 de diciembre de 2026 · Lote de prueba: 20 boletas y 10 facturas.}
-
-\begin{center}
-\begin{tabular}{@{}rllrrl@{}}
-\hline
-Caso & Tipo & Hora & Duración (s) & HTTP & Estado final \\\hline
-1 & Boleta & 13:36:37 & 0,16 & 200 & Aceptado \\
-2 & Boleta & 13:36:40 & 0,17 & 200 & Aceptado \\
-3 & Boleta & 13:36:43 & 0,15 & 200 & Aceptado \\
-4 & Boleta & 13:36:46 & 0,18 & 200 & Aceptado \\
-5 & Boleta & 13:36:49 & 0,16 & 200 & Aceptado \\
-6 & Boleta & 13:36:52 & 0,14 & 200 & Aceptado \\
-7 & Boleta & 13:36:56 & 0,16 & 200 & Aceptado \\
-8 & Boleta & 13:36:59 & 0,27 & 200 & Aceptado \\
-9 & Boleta & 13:37:02 & 0,14 & 200 & Aceptado \\
-10 & Boleta & 13:37:05 & 0,14 & 200 & Aceptado \\
-11 & Boleta & 13:37:08 & 0,17 & 200 & Aceptado \\
-12 & Boleta & 13:37:12 & 0,14 & 200 & Aceptado \\
-13 & Boleta & 13:37:15 & 0,15 & 200 & Aceptado \\
-14 & Boleta & 13:37:18 & 0,16 & 200 & Aceptado \\
-15 & Boleta & 13:37:21 & 0,13 & 200 & Aceptado \\
-16 & Boleta & 13:37:24 & 0,16 & 200 & Aceptado \\
-17 & Boleta & 13:37:28 & 0,16 & 200 & Aceptado \\
-18 & Boleta & 13:37:31 & 0,15 & 200 & Aceptado \\
-19 & Boleta & 13:37:34 & 0,13 & 200 & Aceptado \\
-20 & Boleta & 13:37:37 & 0,14 & 200 & Aceptado \\
-21 & Factura & 13:37:40 & 0,12 & 200 & Aceptado \\
-22 & Factura & 13:37:43 & 0,16 & 200 & Aceptado \\
-23 & Factura & 13:37:46 & 0,13 & 200 & Aceptado \\
-24 & Factura & 13:37:50 & 0,13 & 200 & Aceptado \\
-25 & Factura & 13:37:53 & 0,14 & 200 & Aceptado \\
-26 & Factura & 13:37:56 & 0,19 & 200 & Aceptado \\
-27 & Factura & 13:37:59 & 0,19 & 200 & Aceptado \\
-28 & Factura & 13:38:02 & 0,2 & 200 & Aceptado \\
-29 & Factura & 13:38:06 & 0,22 & 200 & Aceptado \\
-30 & Factura & 13:38:09 & 0,15 & 200 & Aceptado \\
-\hline
-\end{tabular}
-\end{center}
-\textit{Fuente.} registro de emisión en SUNAT beta. La duración corresponde a la solicitud de emisión. No se adjuntan las constancias de recepción.
-
-\anexoVI{seguridad}{Matriz de verificación de accesos de ERP VS}
-\textbf{ERP VS v1.0.0 · 11 de diciembre de 2026 · Entorno local · Datos de ensayo.}
-
-\textbf{Decisiones de acceso por perfil (VI-4A)}
-
-\begin{center}
-\setlength{\tabcolsep}{4pt}
-\begin{tabular}{@{}lrrrrr@{}}
-\hline
-Perfil & \shortstack{Permitidas\\correctamente} & \shortstack{Denegadas\\correctamente} & \shortstack{Permisos\\indebidos} & \shortstack{Denegaciones\\indebidas} & Total \\\hline
-Administrador & 44 & 0 & 0 & 0 & 44 \\
-Almacenero & 11 & 20 & 1 & 1 & 33 \\
-Barrista & 6 & 27 & 0 & 0 & 33 \\
-Cajero & 19 & 11 & 6 & 0 & 36 \\
-Cocinero & 7 & 26 & 0 & 0 & 33 \\
-Mesero & 8 & 21 & 3 & 0 & 32 \\
-Repartidor & 6 & 27 & 1 & 0 & 34 \\
-Sin sesión & 6 & 41 & 2 & 0 & 49 \\
-Total & 107 & 173 & 13 & 1 & 294 \\
-\hline
-\end{tabular}
-\end{center}
-
-\textbf{Identificación de los 14 casos no conformes}\par
-\begin{center}
-\begin{tabular}{@{}llll@{}}
-\hline
-Caso & Perfil & Esperado & Observado \\\hline
-A-046 & Sin sesión & Denegado & Permitido \\
-A-048 & Cajero & Denegado & Permitido \\
-A-054 & Mesero & Denegado & Permitido \\
-A-064 & Cajero & Denegado & Permitido \\
-A-144 & Cajero & Denegado & Permitido \\
-A-146 & Sin sesión & Denegado & Permitido \\
-A-188 & Cajero & Denegado & Permitido \\
-A-189 & Mesero & Denegado & Permitido \\
-A-190 & Almacenero & Denegado & Permitido \\
-A-204 & Cajero & Denegado & Permitido \\
-A-206 & Almacenero & Permitido & Denegado \\
-A-213 & Cajero & Denegado & Permitido \\
-A-214 & Mesero & Denegado & Permitido \\
-A-276 & Repartidor & Denegado & Permitido \\
-\hline
-\end{tabular}
-\end{center}
-\textit{Fuente.} política final de permisos y registro de respuestas por caso de prueba.
-
-\clearpage
-\textbf{Anexo \theevidenciaVI{} (continuación). Control de accesos}\par
-\medskip
-\textbf{Decisiones no conformes por función (VI-4A)}\par
-\begin{center}\footnotesize
-\begin{tabular}{@{}>{\RaggedRight\arraybackslash}p{.28\linewidth}lr>{\RaggedRight\arraybackslash}p{.42\linewidth}@{}}\toprule
-Función evaluada & Decisión & Casos & Implicación potencial \\ \midrule
-Localización en el reparto & Permitido & 1 & Alcance excesivo para consultar ubicaciones. \\
-Registro manual de producción & Permitido & 3 & Permiso de registro más amplio que el previsto, con posibles efectos en existencias. \\
-Documento de orden de compra & Permitido & 1 & Posible consulta del documento fuera del ámbito autorizado. \\
-Consulta de categorías de insumos & Permitido & 1 & Posible consulta de datos internos fuera del ámbito autorizado. \\
-Alta de categorías de productos & Permitido & 1 & Permiso de mantenimiento del catálogo más amplio que el previsto. \\
-Consultas de personal, inventario y proveedores & Permitido & 3 & Alcance excesivo sobre información de personal y de logística. \\
-Consulta del listado de clientes & Permitido & 1 & Alcance más amplio que la consulta de clientes prevista por la política. \\
-Configuración del QR de mesas & Permitido & 2 & Permiso de configuración más amplio que el previsto. \\
-Consulta de proveedores al editar una compra & Denegado & 1 & Falta un permiso necesario en el flujo de edición de compras (RF-34). \\
-\bottomrule
-\end{tabular}
-\end{center}
-\textit{Fuente.} Registro de las 14 decisiones no conformes de la serie por perfil.\par
-
-\medskip\par
-\textbf{Intentos no autorizados (VI-4B).} Serie B. Los códigos HTTP 401 y 403 indican rechazo.
-
-\begin{center}
-\begin{tabular}{@{}>{\RaggedRight\arraybackslash}p{0.24\linewidth}>{\RaggedRight\arraybackslash}p{0.50\linewidth}rr@{}}
-\hline
-Condición & Identificadores de caso & HTTP & Casos \\\hline
-Sin credencial & 001, 006, 011, 016, 021, 026, 030, 035, 039, 044, 049, 054, 059, 064, 069, 074, 078, 083, 088, 092, 097, 102, 107, 112, 117, 122, 127, 132, 137, 142, 147, 152, 157, 162, 167, 172, 177, 181, 185, 190 & 401 & 40 \\\hline
-Credencial mal formada & 002, 007, 012, 017, 022, 027, 031, 036, 040, 045, 050, 055, 060, 065, 070, 075, 079, 084, 089, 093, 098, 103, 108, 113, 118, 123, 128, 133, 138, 143, 148, 153, 158, 163, 168, 173, 178, 182, 186, 191 & 401 & 40 \\\hline
-Credencial vencida & 003, 008, 013, 018, 023, 028, 032, 037, 041, 046, 051, 056, 061, 066, 071, 076, 080, 085, 090, 094, 099, 104, 109, 114, 119, 124, 129, 134, 139, 144, 149, 154, 159, 164, 169, 174, 179, 183, 187, 192 & 401 & 40 \\\hline
-Firma no válida & 004, 009, 014, 019, 024, 029, 033, 038, 042, 047, 052, 057, 062, 067, 072, 077, 081, 086, 091, 095, 100, 105, 110, 115, 120, 125, 130, 135, 140, 145, 150, 155, 160, 165, 170, 175, 180, 184, 188, 193 & 401 & 40 \\\hline
-Rol no autorizado & 005, 010, 015, 020, 025, 034, 043, 048, 053, 058, 063, 068, 073, 082, 087, 096, 101, 106, 111, 116, 121, 126, 131, 136, 141, 146, 151, 156, 161, 166, 171, 176, 189, 194 & 403 & 34 \\\hline
-\textbf{Total} & & & 194 \\\hline
-\end{tabular}
-\end{center}
-\textit{Fuente.} registro de intentos no autorizados y respuestas del control de acceso.
-
 \endgroup

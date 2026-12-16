@@ -23,13 +23,13 @@ Seguridad & VI-4A & Decisiones de acceso conformes a la política de permisos & 
 & VI-4B & Intentos no autorizados bloqueados & 194 de 194 & 100,00\,\% \\
 \end{longtable}
 \noindent\textit{Nota.} Los tiempos se redondearon al milisegundo. La aprobación funcional se calculó sobre los casos ejecutados, no sobre el catálogo completo.\par
-\noindent\textit{Fuente.} Matrices de requisitos y pruebas (anexos~\ref{anx:vi-requisitos} y~\ref{anx:vi-casos}) y registros de carga, emisión y accesos (anexos~\ref{anx:vi-carga}, \ref{anx:vi-sunat} y~\ref{anx:vi-seguridad}).
+\noindent\textit{Fuente.} Fichas de recolección de datos de la variable independiente (Anexo~\ref{anx:vi-fichas}).
 \endgroup
 
 \subsubsection*{Adecuación funcional}
 La revisión documental identificó evidencia de implementación de los 60 requisitos de los 12 módulos. Para comprobar su funcionamiento se ejecutaron 33 de los 89 casos previstos (37,08\,\%). En el primer intento, 27 cumplieron el resultado esperado y seis no lo cumplieron. Los 56 casos sin evaluar quedaron fuera del cálculo de aprobación.
 
-Por ejemplo, aunque la plataforma permitía editar órdenes de compra, el almacenero no pudo consultar los proveedores al editar un borrador (CP-034). El Anexo~\ref{anx:vi-capturas} reúne las observaciones y las capturas del ensayo.
+Por ejemplo, aunque la plataforma permitía editar órdenes de compra, el almacenero no pudo consultar los proveedores al editar un borrador (CP-034). La ficha VI-1B registra las observaciones y el Anexo~\ref{anx:vi-capturas} presenta capturas del ensayo.
 
 \newpage
 \begingroup
@@ -62,7 +62,7 @@ Por ejemplo, aunque la plataforma permitía editar órdenes de compra, el almace
 \panelVI{0}{Implementación documental}{doradoVI}{100}{60 de 60 requisitos}{Catálogo de 12 módulos}
 \panelVI{8}{Aprobación funcional}{verdeVI}{81.82}{27 de 33 casos ejecutados}{Primer intento}
 \end{graficoVI}
-\notaVI{\textit{Fuente.} Matriz de requisitos (Anexo~\ref{anx:vi-requisitos}) y matriz de casos de prueba (Anexo~\ref{anx:vi-casos}). Un requisito puede tener más de un caso de prueba.}
+\notaVI{\textit{Fuente.} Fichas VI-1A y VI-1B (Anexo~\ref{anx:vi-fichas}). Un requisito puede tener más de un caso de prueba.}
 \end{figure}
 
 \subsubsection*{Eficiencia de desempeño}
@@ -82,7 +82,7 @@ Durante cinco minutos, 20 usuarios virtuales generaron 23\,136 solicitudes. Toda
   \node[right,font=\sffamily\scriptsize\bfseries] at ({2.5+.014*\ms},{.89+.55*\fila}) {\ms};}
 \panelVI{8}{Respuestas en dos segundos o menos}{verdeVI}{100}{23\,136 de 23\,136 solicitudes}{Seis operaciones bajo carga}
 \end{graficoVI}
-\notaVI{\textit{Nota.} El percentil 95 (P95) indica el tiempo dentro del cual se recibió aproximadamente el 95\,\% de las respuestas de cada operación. \textit{Fuente.} Ensayo de carga con k6 (Anexo~\ref{anx:vi-carga}).}
+\notaVI{\textit{Nota.} El percentil 95 (P95) indica el tiempo dentro del cual se recibió aproximadamente el 95\,\% de las respuestas de cada operación. \textit{Fuente.} Ficha VI-2 (Anexo~\ref{anx:vi-fichas}).}
 \end{figure}
 
 \newpage
@@ -96,7 +96,7 @@ Las 23\,136 solicitudes del ensayo de carga devolvieron el estado HTTP y el cont
 \panelVI{0}{Solicitudes sin error}{doradoVI}{100}{23\,136 de 23\,136 solicitudes}{Ensayo de carga local}
 \panelVI{8}{Comprobantes aceptados}{verdeVI}{100}{30 de 30 comprobantes}{20 boletas y 10 facturas}
 \end{graficoVI}
-\notaVI{\textit{Fuente.} Registro de carga (Anexo~\ref{anx:vi-carga}) y registro de emisión en SUNAT beta (Anexo~\ref{anx:vi-sunat}).}
+\notaVI{\textit{Fuente.} Fichas VI-3A y VI-3B (Anexo~\ref{anx:vi-fichas}).}
 \end{figure}
 
 \subsubsection*{Seguridad}
@@ -111,7 +111,7 @@ En una segunda serie se evaluaron exclusivamente intentos que debían rechazarse
 \panelVI{0}{Decisiones conformes}{doradoVI}{95.24}{280 de 294 decisiones}{Siete perfiles y acceso sin sesión}
 \panelVI{8}{Intentos no autorizados bloqueados}{verdeVI}{100}{194 de 194 intentos}{Cinco condiciones de acceso}
 \end{graficoVI}
-\notaVI{\textit{Fuente.} Matriz de verificación de accesos y registro de intentos no autorizados (Anexo~\ref{anx:vi-seguridad}).}
+\notaVI{\textit{Fuente.} Fichas VI-4A y VI-4B (Anexo~\ref{anx:vi-fichas}).}
 \end{figure}
 \endgroup
 \clearpage
