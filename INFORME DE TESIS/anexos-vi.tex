@@ -201,6 +201,30 @@ CP-089 & RF-21 & Hay una sola venta para llevar y una nota interna de S/ 10 en A
 \end{longtable}
 \textit{Fuente.} elaboración propia a partir del catálogo de 89 casos, la ficha VI-1B y el reporte de Playwright.
 
+\clearpage
+\textbf{Anexo~\ref{anx:vi-casos} (continuación). Requisitos y pruebas por módulo}\par
+Cada caso se asignó al módulo de su requisito principal. Un requisito puede tener varias pruebas. El guion indica que no se ejecutaron casos en ese módulo.\par
+\begin{center}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Módulo & \shortstack{Requisitos con\\evidencia} & \shortstack{Casos\\ejecutados} & \shortstack{Casos\\aprobados} & Aprobación \\ \midrule
+Pedidos y mesas & 12 & 14 & 13 & 92,86\,\% \\
+Caja y cobros & 8 & 5 & 4 & 80,00\,\% \\
+Facturación SUNAT & 5 & 0 & 0 & --- \\
+Inventario y kárdex & 7 & 3 & 2 & 66,67\,\% \\
+Compras y logística & 7 & 3 & 2 & 66,67\,\% \\
+Producción & 6 & 7 & 6 & 85,71\,\% \\
+Reparto & 2 & 0 & 0 & --- \\
+Menú público & 2 & 0 & 0 & --- \\
+Personal, asistencia y planilla & 4 & 0 & 0 & --- \\
+Seguridad y accesos & 2 & 0 & 0 & --- \\
+Reportes e inteligencia artificial & 3 & 0 & 0 & --- \\
+Configuración y sedes & 2 & 1 & 0 & 0,00\,\% \\
+\midrule
+\textbf{Total} & 60 & 33 & 27 & 81,82\,\% \\ \bottomrule
+\end{tabular}
+\end{center}
+\textit{Fuente.} Matriz de requisitos (Anexo~\ref{anx:vi-requisitos}) y registro de pruebas funcionales del primer intento.\par
+
 \anexoVI{capturas}{Evidencias de la ejecución de pruebas funcionales}
 \textbf{Resultados no conformes del primer intento}\par
 \begin{tabular}{@{}l>{\RaggedRight\arraybackslash}p{0.82\linewidth}@{}}
@@ -372,7 +396,27 @@ A-276 & Repartidor & Denegado & Permitido \\
 \textit{Fuente.} política final de permisos y registro de respuestas por caso de prueba.
 
 \clearpage
-\textbf{Anexo \theevidenciaVI{} (continuación). Registro de casos por condición}\par
+\textbf{Anexo \theevidenciaVI{} (continuación). Control de accesos}\par
+\medskip
+\textbf{Decisiones no conformes por función (VI-4A)}\par
+\begin{center}\footnotesize
+\begin{tabular}{@{}>{\RaggedRight\arraybackslash}p{.28\linewidth}lr>{\RaggedRight\arraybackslash}p{.42\linewidth}@{}}\toprule
+Función evaluada & Decisión & Casos & Implicación potencial \\ \midrule
+Localización en el reparto & Permitido & 1 & Alcance excesivo para consultar ubicaciones. \\
+Registro manual de producción & Permitido & 3 & Permiso de registro más amplio que el previsto, con posibles efectos en existencias. \\
+Documento de orden de compra & Permitido & 1 & Posible consulta del documento fuera del ámbito autorizado. \\
+Consulta de categorías de insumos & Permitido & 1 & Posible consulta de datos internos fuera del ámbito autorizado. \\
+Alta de categorías de productos & Permitido & 1 & Permiso de mantenimiento del catálogo más amplio que el previsto. \\
+Consultas de personal, inventario y proveedores & Permitido & 3 & Alcance excesivo sobre información de personal y de logística. \\
+Consulta del listado de clientes & Permitido & 1 & Alcance más amplio que la consulta de clientes prevista por la política. \\
+Configuración del QR de mesas & Permitido & 2 & Permiso de configuración más amplio que el previsto. \\
+Consulta de proveedores al editar una compra & Denegado & 1 & Falta un permiso necesario en el flujo de edición de compras (RF-34). \\
+\bottomrule
+\end{tabular}
+\end{center}
+\textit{Fuente.} Registro de las 14 decisiones no conformes de la serie por perfil.\par
+
+\medskip\par
 \textbf{Intentos no autorizados (VI-4B).} Serie B. Los códigos HTTP 401 y 403 indican rechazo.
 
 \begin{center}

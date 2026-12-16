@@ -1,306 +1,117 @@
 \subsection{Resultados de la variable independiente: plataforma web ERP VS}
 \label{sec:resultados-vi}
-\begingroup
-\titleformat{\subsubsection}[block]{\normalfont\bfseries\itshape\normalsize}{}{0pt}{}
-\titlespacing*{\subsubsection}{0pt}{.5\baselineskip}{.25\baselineskip}
 
-El 11 de diciembre de 2026 se evaluó ERP VS versión 1.0.0 en un entorno local con una copia restaurada de la base de producción. Se usó SUNAT beta para la emisión electrónica. Los ocho indicadores describen la versión evaluada. No corresponden a la comparación entre preprueba y posprueba.
+El 11 de diciembre de 2026 se evaluó la versión 1.0.0 de ERP VS en un entorno local. La Tabla~\ref{tab:resultados-vi-resumen} presenta los ocho indicadores de calidad. A diferencia de la gestión operativa, la plataforma se evaluó en un solo momento, sin preprueba ni posprueba.
+
+\begingroup\footnotesize\singlespacing
+\renewcommand{\arraystretch}{1.28}
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}>{\RaggedRight\arraybackslash}p{2.65cm}l>{\RaggedRight\arraybackslash}p{5.3cm}lr@{}}
+\caption{Resultados de la evaluación técnica de ERP VS por dimensión}\label{tab:resultados-vi-resumen}\\
+\toprule
+\textbf{Dimensión} & \textbf{Código} & \textbf{Indicador} & \textbf{Base de cálculo} & \textbf{Resultado} \\ \midrule
+\endhead
+\bottomrule
+\endfoot
+Adecuación funcional & VI-1A & Requisitos con evidencia de implementación & 60 de 60 & 100,00\,\% \\
+& VI-1B & Casos de prueba funcionales aprobados & 27 de 33 & 81,82\,\% \\ \addlinespace
+Eficiencia de desempeño & VI-2a & Tiempo de respuesta por operación (percentil 95) & 6 operaciones & 10 a 260 ms \\
+& VI-2b & Solicitudes atendidas en dos segundos o menos & 23\,136 de 23\,136 & 100,00\,\% \\ \addlinespace
+Fiabilidad & VI-3A & Solicitudes completadas sin error & 23\,136 de 23\,136 & 100,00\,\% \\
+& VI-3B & Comprobantes aceptados por SUNAT beta & 30 de 30 & 100,00\,\% \\ \addlinespace
+Seguridad & VI-4A & Decisiones de acceso conformes a la política de permisos & 280 de 294 & 95,24\,\% \\
+& VI-4B & Intentos no autorizados bloqueados & 194 de 194 & 100,00\,\% \\
+\end{longtable}
+\noindent\textit{Nota.} Los tiempos se redondearon al milisegundo. La aprobación funcional se calculó sobre los casos ejecutados, no sobre el catálogo completo.\par
+\noindent\textit{Fuente.} Matrices de requisitos y pruebas (anexos~\ref{anx:vi-requisitos} y~\ref{anx:vi-casos}) y registros de carga, emisión y accesos (anexos~\ref{anx:vi-carga}, \ref{anx:vi-sunat} y~\ref{anx:vi-seguridad}).
+\endgroup
 
 \subsubsection*{Adecuación funcional}
+La revisión documental identificó evidencia de implementación de los 60 requisitos de los 12 módulos. Para comprobar su funcionamiento se ejecutaron 33 de los 89 casos previstos (37,08\,\%). En el primer intento, 27 cumplieron el resultado esperado y seis no lo cumplieron. Los 56 casos sin evaluar quedaron fuera del cálculo de aprobación.
 
-\textbf{Porcentaje de requisitos funcionales implementados (VI-1A).} La revisión documental de la plataforma ERP VS comprendió los 60 requisitos funcionales del catálogo consolidado. La Tabla~\ref{tab:resultados-vi-1a} presenta los resultados por módulo.
-
-\begin{table}[H]
-\centering\small\singlespacing
-\caption{Implementación de requisitos funcionales de la plataforma ERP VS por módulo}
-\label{tab:resultados-vi-1a}
-\setlength{\tabcolsep}{4pt}
-\renewcommand{\arraystretch}{1.12}
-\begin{tabular}{@{}lrrr@{}}\toprule
-Módulo & \shortstack{Requisitos\\identificados} & \shortstack{Requisitos\\implementados} & \shortstack{Cumplimiento\\documental} \\\midrule
-Pedidos y mesas & 12 & 12 & 100\,\% \\
-Caja y cobros & 8 & 8 & 100\,\% \\
-Facturación SUNAT & 5 & 5 & 100\,\% \\
-Inventario y kárdex & 7 & 7 & 100\,\% \\
-Compras y logística & 7 & 7 & 100\,\% \\
-Producción & 6 & 6 & 100\,\% \\
-Reparto & 2 & 2 & 100\,\% \\
-Menú público & 2 & 2 & 100\,\% \\
-Personal, asistencia y planilla & 4 & 4 & 100\,\% \\
-Seguridad y accesos & 2 & 2 & 100\,\% \\
-Reportes e inteligencia artificial & 3 & 3 & 100\,\% \\
-Configuración y sedes & 2 & 2 & 100\,\% \\
-\midrule
-\textbf{Total} & \textbf{60} & \textbf{60} & \textbf{100\,\%} \\\bottomrule
-\end{tabular}
-\par\smallskip\raggedright\textit{Fuente.} Elaboración propia a partir de la matriz de verificación de requisitos funcionales (Anexo~\ref{anx:vi-requisitos}).
-\end{table}
-
-Se encontró evidencia de implementación para los 60 requisitos distribuidos en 12 módulos. El cumplimiento documental fue del 100\,\% (60 de 60). Este porcentaje se refiere al catálogo analizado y no equivale a la aceptación de las funciones por parte de la empresa.
+Por ejemplo, aunque la plataforma permitía editar órdenes de compra, el almacenero no pudo consultar los proveedores al editar un borrador (CP-034). El Anexo~\ref{anx:vi-capturas} reúne las observaciones y las capturas del ensayo.
 
 \newpage
-\begin{figure}[H]
-\centering\small\singlespacing
-\caption{Cantidad de requisitos funcionales implementados por módulo según la revisión documental}
-\label{fig:vi-modulos}
-\begin{tikzpicture}[x=.65cm,y=.72cm,font=\small]
-\foreach \x in {0,2,...,12}{\draw[black!15] (\x,.5) -- (\x,12.5);\node[below] at (\x,.5) {\x};}
-\newcommand{\barraRF}[3]{%
-  \node[left] at (0,#1) {#2};
-  \fill[blue!45!black] (0,#1-.27) rectangle (#3,#1+.27);
-  \node[right] at (#3,#1) {#3};}
-\barraRF{12}{Pedidos y mesas}{12}
-\barraRF{11}{Caja y cobros}{8}
-\barraRF{10}{Inventario y kárdex}{7}
-\barraRF{9}{Compras y logística}{7}
-\barraRF{8}{Producción}{6}
-\barraRF{7}{Facturación SUNAT}{5}
-\barraRF{6}{Personal, asistencia y planilla}{4}
-\barraRF{5}{Reportes e inteligencia artificial}{3}
-\barraRF{4}{Reparto}{2}
-\barraRF{3}{Menú público}{2}
-\barraRF{2}{Seguridad y accesos}{2}
-\barraRF{1}{Configuración y sedes}{2}
-\end{tikzpicture}
-\par\smallskip\raggedright\textit{Fuente.} Elaboración propia a partir de la matriz de verificación de requisitos funcionales (Anexo~\ref{anx:vi-requisitos}).
-\end{figure}
-
-Como se observa en la Figura~\ref{fig:vi-modulos}, el módulo de pedidos y mesas concentró 12 requisitos (20\,\% del total), seguido de caja y cobros con ocho. Los módulos de inventario y kárdex y de compras y logística registraron siete requisitos cada uno. En conjunto, estos cuatro módulos reunieron 34 de los 60 requisitos (56,67\,\%).
-
-\newpage
-\textbf{Porcentaje de casos de prueba funcionales aprobados (VI-1B).} A diferencia de la revisión documental, esta prueba verificó si el sistema respondió como se esperaba al ejecutar cada tarea. Se ejecutaron 33 de los 89 casos previstos (37,08\,\%). La Tabla~\ref{tab:resultados-vi-1b} presenta el resultado del primer intento, según el módulo del requisito principal de cada caso.
-
-\begin{table}[H]
-\centering\small\singlespacing
-\caption{Aprobación de los casos de prueba funcionales de ERP VS por módulo}
-\label{tab:resultados-vi-1b}
-\setlength{\tabcolsep}{6pt}
-\renewcommand{\arraystretch}{1.12}
-\begin{tabular}{@{}lrrr@{}}\toprule
-Módulo & \shortstack{Casos\\ejecutados} & \shortstack{Casos\\aprobados} & \shortstack{Porcentaje de\\aprobación} \\\midrule
-Pedidos y mesas & 14 & 13 & 92,86\,\% \\
-Caja y cobros & 5 & 4 & 80,00\,\% \\
-Inventario y kárdex & 3 & 2 & 66,67\,\% \\
-Compras y logística & 3 & 2 & 66,67\,\% \\
-Producción & 7 & 6 & 85,71\,\% \\
-Configuración y sedes & 1 & 0 & 0,00\,\% \\\midrule
-\textbf{Total} & \textbf{33} & \textbf{27} & \textbf{81,82\,\%} \\\bottomrule
-\end{tabular}
-\par\smallskip\raggedright\textit{Fuente.} Elaboración propia a partir de las matrices de requisitos funcionales (Anexo~\ref{anx:vi-requisitos}) y de casos de prueba (Anexo~\ref{anx:vi-casos}).
-\end{table}
-
-De los 33 casos ejecutados, 27 cumplieron el resultado esperado (81,82\,\%). El porcentaje se calculó sobre los casos ejecutados, sin incluir los 56 que no se evaluaron.
+\begingroup
+% Los paneles representan indicadores distintos, no etapas de la intervención.
+\definecolor{verdeVI}{HTML}{28786C}
+\definecolor{doradoVI}{HTML}{C58B3A}
+\definecolor{textoVI}{HTML}{243532}
+\definecolor{rejillaVI}{HTML}{D8E1DE}
+\newenvironment{graficoVI}{\begin{tikzpicture}[x=1cm,y=1cm,font=\sffamily\footnotesize,text=textoVI]
+  \path[use as bounding box] (0,-.2) rectangle (15.4,4.75);
+}{\end{tikzpicture}}
+% Posición, título, color, valor porcentual, fracción y unidad.
+\newcommand{\panelVI}[6]{%
+  \begin{scope}[shift={(#1,0)}]
+    \node[anchor=west,font=\sffamily\small\bfseries] at (0,4.37) {#2};
+    \foreach \v in {0,25,50,75,100}{
+      \draw[rejillaVI] (.78,{.98+.025*\v}) -- (7.28,{.98+.025*\v});
+      \node[anchor=east,font=\sffamily\scriptsize] at (.75,{.98+.025*\v}) {\v};}
+    \fill[#3,rounded corners=2pt] (2.62,.98) rectangle (5.44,{.98+.025*#4});
+    \node[above,font=\sffamily\small\bfseries] at (4.03,{.98+.025*#4}) {\pgfmathprintnumber[use comma,precision=2]{#4}\,\%};
+    \node at (4.03,.57) {#5};
+    \node at (4.03,.12) {#6};
+  \end{scope}}
+\newcommand{\notaVI}[1]{\par\begin{minipage}{.96\linewidth}\footnotesize\singlespacing #1\end{minipage}}
 
 \begin{figure}[H]
-\centering\small\singlespacing
-\caption{Cantidad de casos de prueba funcionales aprobados por módulo}
-\label{fig:vi-alcance}
-\begin{tikzpicture}[x=.60cm,y=.68cm,font=\small]
-\foreach \x in {0,2,...,14}{\draw[black!15] (\x,.5) -- (\x,6.5);\node[below] at (\x,.5) {\x};}
-\foreach \y/\nombre/\n in {6/Pedidos y mesas/13,5/Producción/6,4/Caja y cobros/4,3/Inventario y kárdex/2,2/Compras y logística/2,1/Configuración y sedes/0}{
-  \node[left] at (0,\y) {\nombre};
-  \fill[blue!45!black] (0,\y-.27) rectangle (\n,\y+.27);
-  \node[right] at (\n,\y) {\n};}
-\end{tikzpicture}
-\par\smallskip\raggedright\textit{Fuente.} Elaboración propia a partir de las matrices de requisitos funcionales (Anexo~\ref{anx:vi-requisitos}) y de casos de prueba (Anexo~\ref{anx:vi-casos}).
+\caption{Resultados de adecuación funcional}\label{fig:vi-funcional}
+\centering
+\begin{graficoVI}
+\panelVI{0}{Implementación documental}{doradoVI}{100}{60 de 60 requisitos}{Catálogo de 12 módulos}
+\panelVI{8}{Aprobación funcional}{verdeVI}{81.82}{27 de 33 casos ejecutados}{Primer intento}
+\end{graficoVI}
+\notaVI{\textit{Fuente.} Matriz de requisitos (Anexo~\ref{anx:vi-requisitos}) y matriz de casos de prueba (Anexo~\ref{anx:vi-casos}). Un requisito puede tener más de un caso de prueba.}
 \end{figure}
 
-Como muestra la Figura~\ref{fig:vi-alcance}, pedidos y mesas reunió 13 de los 27 casos aprobados y producción, seis. Entre las tareas verificadas se encuentran la consulta de precios y existencias en caja (CP-001) y el cálculo del costo de una orden de producción (CP-044). El Anexo~\ref{anx:vi-capturas} presenta capturas de estas tareas y las observaciones de los seis casos no aprobados.
-
-\newpage
 \subsubsection*{Eficiencia de desempeño}
-
-\textbf{Tiempo de respuesta (VI-2a).} El percentil 95 indica el tiempo dentro del cual se recibió aproximadamente el 95\,\% de las respuestas de cada operación. En la Tabla~\ref{tab:resultados-vi-2} los tiempos se expresan en milisegundos (ms). Un segundo equivale a 1\,000~ms.
-
-\begin{table}[H]
-\centering\small\singlespacing
-\caption{Tiempos de respuesta por operación (VI-2)}
-\label{tab:resultados-vi-2}
-\begin{tabular}{@{}lrrr@{}}\toprule
-Operación & Solicitudes & \shortstack{Percentil 95\\(ms)} & \shortstack{Respuestas en\\2 s o menos} \\\midrule
-Consulta de comandas & 4\,614 & 260 & 4\,614 \\
-Inicio de sesión & 66 & 217 & 66 \\
-Registro de pedido & 4\,614 & 59 & 4\,614 \\
-Movimiento de kárdex & 4\,614 & 54 & 4\,614 \\
-Registro de pago & 4\,614 & 39 & 4\,614 \\
-Reporte de ventas & 4\,614 & 10 & 4\,614 \\\midrule
-\textbf{Total} & 23\,136 & --- & 23\,136 \\\bottomrule
-\end{tabular}
-\par\smallskip\raggedright\textit{Fuente.} Elaboración propia a partir del ensayo de carga del Anexo~\ref{anx:vi-carga}. Tiempos redondeados al milisegundo.
-\end{table}
+Durante cinco minutos, 20 usuarios virtuales generaron 23\,136 solicitudes. Todas recibieron respuesta en dos segundos o menos. La consulta de comandas registró el mayor tiempo en el percentil 95 (260 ms) y el reporte de ventas, el menor (10 ms). El límite de dos segundos se verificó con el conteo de respuestas, no a partir del percentil. Estos valores corresponden al entorno local y no incluyen la latencia de la red de producción.
 
 \begin{figure}[H]
-\centering\small\singlespacing
-\caption{Percentil 95 del tiempo de respuesta por operación, en milisegundos}
-\label{fig:vi-tiempo}
-\begin{tikzpicture}[x=0.028cm,y=0.54cm,font=\small]
-\foreach \x in {0,50,...,300}{\draw[black!18] (\x,0.5) -- (\x,6.5);\node[below] at (\x,0.5) {\x};}
-\foreach \y/\op/\ms in {6/Consulta de comandas/260,5/Inicio de sesión/217,4/Registro de pedido/59,3/Movimiento de kárdex/54,2/Registro de pago/39,1/Reporte de ventas/10}{
-  \node[left] at (0,\y) {\op};
-  \fill[blue!45!black] (0,\y-0.26) rectangle (\ms,\y+0.26);
-  \node[right] at (\ms,\y) {\ms};}
-\end{tikzpicture}
-\par\raggedright\textit{Fuente.} Elaboración propia a partir de los percentiles del Anexo~\ref{anx:vi-carga}. Valores redondeados al milisegundo.
+\caption{Resultados de eficiencia de desempeño}\label{fig:vi-tiempo}
+\centering
+\begin{graficoVI}
+\node[anchor=west,font=\sffamily\small\bfseries] at (0,4.37) {Tiempo de respuesta (P95 en ms)};
+\foreach \x in {0,100,200,300}{
+  \draw[rejillaVI] ({2.5+.014*\x},.62) -- ({2.5+.014*\x},3.95);
+  \node[below,font=\sffamily\scriptsize] at ({2.5+.014*\x},.62) {\x};}
+\foreach \fila/\operacion/\ms in {5/Comandas/260,4/Inicio de sesión/217,3/Pedido/59,2/Kárdex/54,1/Pago/39,0/Ventas/10}{
+  \node[anchor=east] at (2.5,{.89+.55*\fila}) {\operacion};
+  \fill[doradoVI] (2.5,{.73+.55*\fila}) rectangle ({2.5+.014*\ms},{1.05+.55*\fila});
+  \node[right,font=\sffamily\scriptsize\bfseries] at ({2.5+.014*\ms},{.89+.55*\fila}) {\ms};}
+\panelVI{8}{Respuestas en dos segundos o menos}{verdeVI}{100}{23\,136 de 23\,136 solicitudes}{Seis operaciones bajo carga}
+\end{graficoVI}
+\notaVI{\textit{Nota.} El percentil 95 (P95) indica el tiempo dentro del cual se recibió aproximadamente el 95\,\% de las respuestas de cada operación. \textit{Fuente.} Ensayo de carga con k6 (Anexo~\ref{anx:vi-carga}).}
 \end{figure}
-
-La consulta de comandas presentó el mayor tiempo en el percentil 95 (260~ms) y el reporte de ventas el menor (10~ms), como muestra la Figura~\ref{fig:vi-tiempo}.
-
-\textbf{Cumplimiento del límite de dos segundos (VI-2b).} Las 23\,136 solicitudes recibieron respuesta dentro del límite (100\,\%). Ninguna lo superó durante la prueba local con 20 usuarios simulados.
 
 \newpage
 \subsubsection*{Fiabilidad}
-\textbf{Operaciones sin error (VI-3A).} Se comprobó si cada solicitud produjo la respuesta esperada, además de medir cuánto tardó. Una respuesta rápida también puede contener un error.
+Las 23\,136 solicitudes del ensayo de carga devolvieron el estado HTTP y el contenido esperados. Se evaluó la respuesta de cada solicitud, no la ejecución completa de procesos entre módulos. En un ensayo independiente, SUNAT beta aceptó las 20 boletas y las 10 facturas enviadas. Los resultados se limitan a las operaciones y al lote de prueba, sin acreditar la emisión en producción.
 
-\begin{table}[H]\centering\small\singlespacing
-\caption{Operaciones completadas durante la prueba de carga}\label{tab:resultados-vi-3}
-\begin{tabular}{@{}rrrr@{}}\toprule
-Evaluadas & Sin error & Con error & Porcentaje sin error \\\midrule
-23\,136 & 23\,136 & 0 & 100\,\% \\\bottomrule
-\end{tabular}
-\par\smallskip\raggedright\textit{Fuente.} Elaboración propia a partir del registro de carga (Anexo~\ref{anx:vi-carga}).
-\end{table}
-Todas las solicitudes de la Tabla~\ref{tab:resultados-vi-3} cumplieron ambos criterios. Se trata de las mismas operaciones evaluadas en desempeño, no de otro ensayo ni de procesos completos entre módulos.
-
-\textbf{Comprobantes aceptados (VI-3B).} Se revisó el estado final de las boletas y facturas enviadas al entorno de pruebas de SUNAT.
-
-\begin{table}[H]\centering\small\singlespacing
-\caption{Aceptación de comprobantes electrónicos en SUNAT beta}\label{tab:vi-comprobantes}
-\begin{tabular}{@{}lrrrr@{}}\toprule
-Tipo & Enviados & Aceptados & Rechazados & Aceptación \\\midrule
-Boletas & 20 & 20 & 0 & 100\,\% \\
-Facturas & 10 & 10 & 0 & 100\,\% \\\midrule
-\textbf{Total} & 30 & 30 & 0 & 100\,\% \\\bottomrule
-\end{tabular}
-\par\smallskip\raggedright\textit{Fuente.} Elaboración propia a partir del registro de emisión (Anexo~\ref{anx:vi-sunat}).
-\end{table}
-\begin{figure}[H]\centering\small\singlespacing
-\caption{Cantidad de comprobantes aceptados por tipo en SUNAT beta}\label{fig:vi-sunat}
-\begin{tikzpicture}[x=.41cm,y=.72cm,font=\small]
-\foreach \y/\tipo/\n in {2/Boletas/20,1/Facturas/10}{
-  \node[left] at (0,\y) {\tipo};\fill[blue!45!black] (0,\y-.27) rectangle (\n,\y+.27);\node[right] at (\n,\y) {\n};}
-\end{tikzpicture}
-\par\raggedright\textit{Fuente.} Elaboración propia a partir del Anexo~\ref{anx:vi-sunat}.
-\end{figure}
-SUNAT beta aceptó los 30 comprobantes. La diferencia entre las barras de la Figura~\ref{fig:vi-sunat} corresponde a la cantidad enviada de cada tipo, no a su tasa de aceptación. Este resultado no acredita la emisión en producción.
-
-\newpage
-\subsubsection*{Seguridad}
-\textbf{Control de acceso por perfil (VI-4A).} Una decisión fue correcta cuando el sistema permitió una acción autorizada o bloqueó una acción que el perfil no debía realizar.
-
-\begin{table}[H]\centering\small\singlespacing
-\caption{Resultados de las pruebas de control de acceso por perfil}\label{tab:resultados-vi-4}
-\begin{tabular}{@{}lrrrr@{}}\toprule
-Perfil & Pruebas & Correctas & Incorrectas & Cumplimiento \\\midrule
-Administrador & 44 & 44 & 0 & 100,00\,\% \\
-Almacenero & 33 & 31 & 2 & 93,94\,\% \\
-Barrista & 33 & 33 & 0 & 100,00\,\% \\
-Cajero & 36 & 30 & 6 & 83,33\,\% \\
-Cocinero & 33 & 33 & 0 & 100,00\,\% \\
-Mesero & 32 & 29 & 3 & 90,63\,\% \\
-Repartidor & 34 & 33 & 1 & 97,06\,\% \\
-Sin sesión & 49 & 47 & 2 & 95,92\,\% \\\midrule
-\textbf{Total} & 294 & 280 & 14 & 95,24\,\% \\\bottomrule
-\end{tabular}
-\par\smallskip\raggedright\textit{Fuente.} Elaboración propia a partir de la matriz de accesos (Anexo~\ref{anx:vi-seguridad}).
-\end{table}
 \begin{figure}[H]
-\centering\small\singlespacing
-\caption{Proporción de decisiones correctas e incorrectas por perfil}
-\label{fig:vi-perfiles}
-\begin{tikzpicture}[x=0.078cm,y=0.56cm,font=\small]
-\foreach \x in {0,25,50,75,100}{\draw[black!20] (\x,0.5) -- (\x,8.5);\node[below] at (\x,0.5) {\x\,\%};}
-\foreach \y/\perfil/\ok/\total in {8/Administrador/44/44,7/Almacenero/31/33,6/Barrista/33/33,5/Cajero/30/36,4/Cocinero/33/33,3/Mesero/29/32,2/Repartidor/33/34,1/Sin sesión/47/49}{
-  \node[left] at (0,\y) {\perfil};
-  \fill[orange!60] (0,\y-0.26) rectangle (100,\y+0.26);
-  \fill[blue!45!black] (0,\y-0.26) rectangle ({100*\ok/\total},\y+0.26);
-  \node[right] at (100,\y) {\ok/\total};}
-\end{tikzpicture}
-\par\raggedright\textit{Nota.} El segmento oscuro representa las decisiones correctas y el claro, las incorrectas. Las cifras indican decisiones correctas sobre el total de cada perfil.\par
-\textit{Fuente.} Elaboración propia a partir del Anexo~\ref{anx:vi-seguridad}.
+\caption{Resultados de fiabilidad}\label{fig:vi-fiabilidad}
+\centering
+\begin{graficoVI}
+\panelVI{0}{Solicitudes sin error}{doradoVI}{100}{23\,136 de 23\,136 solicitudes}{Ensayo de carga local}
+\panelVI{8}{Comprobantes aceptados}{verdeVI}{100}{30 de 30 comprobantes}{20 boletas y 10 facturas}
+\end{graficoVI}
+\notaVI{\textit{Fuente.} Registro de carga (Anexo~\ref{anx:vi-carga}) y registro de emisión en SUNAT beta (Anexo~\ref{anx:vi-sunat}).}
 \end{figure}
-De las 294 decisiones, 280 coincidieron con la política de permisos (95,24\,\%). Los perfiles de administrador, barrista y cocinero no presentaron discrepancias. El perfil de cajero registró el menor cumplimiento (83,33\,\%) y concentró seis de las 14 decisiones incorrectas.
 
-\newpage
-\textbf{Rechazo de intentos no autorizados (VI-4B).} En una serie independiente se evaluó si el sistema bloqueaba intentos de acceso que debían rechazarse.
+\subsubsection*{Seguridad}
+De las 294 decisiones de acceso, 280 coincidieron con la política de permisos. En 13 casos el sistema permitió una acción no prevista y en uno denegó una acción autorizada. El perfil de cajero concentró seis de las 14 discrepancias. Estas pruebas verificaron la decisión de acceso, no la lectura ni la modificación de datos.
 
-\begin{table}[H]\centering\small\singlespacing
-\caption{Intentos no autorizados según la condición de acceso}\label{tab:resultados-vi-4b}
-\begin{tabular}{@{}lrrr@{}}\toprule
-Condición & Intentos & Bloqueados & No bloqueados \\\midrule
-Sin credencial & 40 & 40 & 0 \\
-Credencial mal formada & 40 & 40 & 0 \\
-Credencial vencida & 40 & 40 & 0 \\
-Firma de la credencial no válida & 40 & 40 & 0 \\
-Perfil sin autorización & 34 & 34 & 0 \\\midrule
-\textbf{Total} & 194 & 194 & 0 \\\bottomrule
-\end{tabular}
-\par\smallskip\raggedright\textit{Fuente.} Elaboración propia a partir de los intentos registrados en el Anexo~\ref{anx:vi-seguridad}.
-\end{table}
-El sistema bloqueó los 194 intentos de esta serie (100\,\%). La Tabla~\ref{tab:resultados-vi-4-hallazgos} detalla las 14 discrepancias de la serie por perfil, que evaluó tanto la autorización como el rechazo de acciones. De esas 14 decisiones, 13 permitieron acciones no previstas y una bloqueó una acción permitida. La prueba no comprobó que se leyeran o modificaran datos.
+En una segunda serie se evaluaron exclusivamente intentos que debían rechazarse. El sistema bloqueó los 194 intentos. Este resultado no implica que todos los permisos por perfil fueran correctos.
 
-\begingroup
-\small\singlespacing
-\setlength{\LTpre}{3pt}\setlength{\LTpost}{2pt}
-\begin{longtable}{@{}>{\RaggedRight\arraybackslash}p{0.26\linewidth}lr>{\RaggedRight\arraybackslash}p{0.40\linewidth}@{}}
-\caption{Decisiones incorrectas del control de acceso por perfil (VI-4A)}\label{tab:resultados-vi-4-hallazgos}\\
-\toprule
-Función evaluada & Observado & Casos & Implicancia potencial \\
-\midrule
-\endfirsthead
-\toprule
-Función evaluada & Observado & Casos & Implicancia potencial \\
-\midrule
-\endhead
-\bottomrule
-\endfoot
-Localización en el reparto & Permitido & 1 & Alcance excesivo para consultar ubicaciones. \\
-Registro manual de producción & Permitido & 3 & Permiso de registro más amplio que el previsto, con posibles efectos en existencias. \\
-Documento de orden de compra & Permitido & 1 & Posible consulta del documento fuera del ámbito autorizado. \\
-Consulta de categorías de insumos & Permitido & 1 & Posible consulta de datos internos fuera del ámbito autorizado. \\
-Alta de categorías de productos & Permitido & 1 & Permiso de mantenimiento del catálogo más amplio que el previsto. \\
-Consultas de personal, inventario y proveedores & Permitido & 3 & Alcance excesivo sobre información de personal y de logística. \\
-Consulta del listado de clientes & Permitido & 1 & Alcance más amplio que la consulta de clientes prevista por la política. \\
-Configuración del QR de mesas & Permitido & 2 & Permiso de configuración más amplio que el previsto. \\
-Consulta de proveedores al editar una compra & Denegado & 1 & Falta un permiso necesario en el flujo de edición de compras (RF-34). \\
-\end{longtable}
+\begin{figure}[H]
+\caption{Resultados de seguridad}\label{fig:vi-seguridad}
+\centering
+\begin{graficoVI}
+\panelVI{0}{Decisiones conformes}{doradoVI}{95.24}{280 de 294 decisiones}{Siete perfiles y acceso sin sesión}
+\panelVI{8}{Intentos no autorizados bloqueados}{verdeVI}{100}{194 de 194 intentos}{Cinco condiciones de acceso}
+\end{graficoVI}
+\notaVI{\textit{Fuente.} Matriz de verificación de accesos y registro de intentos no autorizados (Anexo~\ref{anx:vi-seguridad}).}
+\end{figure}
 \endgroup
-
-{\small\singlespacing\noindent\textit{Fuente.} Elaboración propia a partir de los casos no conformes del Anexo~\ref{anx:vi-seguridad}.\par}
-
-\newpage
-\subsubsection*{Resumen de los indicadores}
-La Tabla~\ref{tab:resultados-vi-resumen} presenta las ocho mediciones por separado, dado que corresponden a unidades y criterios distintos.
-
-\begingroup
-\small\singlespacing
-\setlength{\LTpre}{3pt}\setlength{\LTpost}{2pt}
-\begin{longtable}{@{}l>{\RaggedRight\arraybackslash}p{0.47\linewidth}>{\RaggedRight\arraybackslash}p{0.34\linewidth}@{}}
-\caption{Resumen de indicadores de calidad de ERP VS}\label{tab:resultados-vi-resumen}\\
-\toprule
-Código & Indicador & Resultado \\
-\midrule
-\endfirsthead
-\toprule
-Código & Indicador & Resultado \\
-\midrule
-\endhead
-\bottomrule
-\endfoot
-VI-1A & Porcentaje de requisitos funcionales implementados & 60 de 60 (100\,\% de cumplimiento documental) \\
-VI-1B & Porcentaje de casos de prueba funcionales aprobados & 27/33 (81,82\,\%); cobertura parcial: 33/89 (37,08\,\%) \\
-VI-2a & Tiempo de respuesta de las operaciones críticas (percentil 95, ms) & De 10 a 260~ms, según la operación \\
-VI-2b & Porcentaje de operaciones dentro del umbral de respuesta bajo carga concurrente & 23\,136/23\,136 (100\,\%) \\
-VI-3A & Porcentaje de solicitudes completadas sin error & 23\,136/23\,136 (100\,\%) \\
-VI-3B & Porcentaje de comprobantes electrónicos aceptados por SUNAT beta & 30/30 (100\,\%) \\
-VI-4A & Porcentaje de pruebas de acceso por rol conformes & 280/294 (95,24\,\%) \\
-VI-4B & Porcentaje de intentos de acceso no autorizado rechazados & 194/194 (100\,\%) \\
-\end{longtable}
-\endgroup
-
-{\small\singlespacing\noindent\textit{Fuente.} Elaboración propia a partir de las Tablas~\ref{tab:resultados-vi-1a} y~\ref{tab:resultados-vi-1b} y los Anexos~\ref{anx:vi-carga}, \ref{anx:vi-sunat} y~\ref{anx:vi-seguridad}.\par}
-
-\subsubsection*{Alcance y limitaciones de la evaluación técnica}
-
-La evaluación se limitó a una empresa y a un entorno local, sin incorporar la latencia de la red de producción en las mediciones de desempeño. Para la emisión en SUNAT beta y las pruebas de seguridad se utilizaron datos de ensayo o sintéticos. El catálogo de VI-1A se elaboró a partir del propio sistema y no permite identificar necesidades de la empresa ausentes de dicho catálogo. En VI-1B la cobertura fue parcial. La evaluación de permisos se limitó a siete perfiles y al acceso sin sesión. Para VI-2 y VI-3A se dispuso de resultados agregados de k6 (Anexo~\ref{anx:vi-carga}), no de registros individuales. Por ello no se reconstruyeron tiempos por solicitud. Los resultados caracterizan la versión probada y no estiman un efecto sobre la gestión operativa.
 \clearpage
-\endgroup
