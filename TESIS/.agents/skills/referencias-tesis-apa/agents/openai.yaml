@@ -1,0 +1,4 @@
+interface:
+  display_name: "Referencias de tesis APA"
+  short_description: "Fuentes de tesis desde 2023 en formato APA 7"
+  default_prompt: "Usa $referencias-tesis-apa para verificar y preparar referencias publicadas desde 2023 para mi tesis."

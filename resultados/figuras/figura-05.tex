@@ -1,0 +1,39 @@
+\documentclass[border=8pt]{standalone}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext,newtxmath}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\definecolor{azul}{HTML}{285879}
+\definecolor{verde}{HTML}{5B8A72}
+\definecolor{ocre}{HTML}{C38A3E}
+\begin{document}
+\begin{minipage}{16cm}\centering
+{\small\textbf{A. Consolidación de requerimientos (n = 3)}}\par\medskip
+\begin{tikzpicture}
+\begin{axis}[xbar,width=10.4cm,height=4.3cm,
+xmin=0,xmax=43.199999999999996,ymin=-0.7,ymax=2.7,y dir=reverse,
+ytick={0,1,2},
+yticklabels={{CON-01},{CON-02},{CON-03}},
+xlabel={min},axis lines=left,xmajorgrids=true,
+grid style={gray!20},tick label style={font=\small},
+legend style={at={(0.5,0)},yshift=-40pt,anchor=north,legend columns=-1,draw=none,font=\small},legend image code/.code={\draw[#1] (0cm,-0.08cm) rectangle (0.25cm,0.08cm);},
+nodes near coords,nodes near coords style={font=\scriptsize,/pgf/number format/.cd,fixed,precision=2,use comma},
+bar width=9pt]
+\addplot[fill=azul,draw=none] coordinates {(27.00000000,0) (36.00000000,1) (24.00000000,2)};
+\end{axis}\end{tikzpicture}\par\vspace{1.0cm}
+{\small\textbf{B. Ciclo por lote (n = 5)}}\par\medskip
+\begin{tikzpicture}
+\begin{axis}[xbar,width=10.4cm,height=4.85cm,
+xmin=0,xmax=174.0,ymin=-0.7,ymax=4.7,y dir=reverse,
+ytick={0,1,2,3,4},
+yticklabels={{Pan de queso},{Pan francés},{Empanada de pollo},{Torta de chocolate},{Galleta de avena}},
+xlabel={min},axis lines=left,xmajorgrids=true,
+grid style={gray!20},tick label style={font=\small},
+legend style={at={(0.5,0)},yshift=-40pt,anchor=north,legend columns=-1,draw=none,font=\small},legend image code/.code={\draw[#1] (0cm,-0.08cm) rectangle (0.25cm,0.08cm);},
+nodes near coords,nodes near coords style={font=\scriptsize,/pgf/number format/.cd,fixed,precision=2,use comma},
+bar width=9pt]
+\addplot[fill=azul,draw=none] coordinates {(65.00000000,0) (80.00000000,1) (95.00000000,2) (145.00000000,3) (75.00000000,4)};
+\end{axis}\end{tikzpicture}\par\vspace{1.0cm}
+\end{minipage}
+\end{document}

@@ -1,0 +1,215 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage{newtxtext,newtxmath}
+\usepackage[a4paper,margin=2.54cm]{geometry}
+\usepackage{setspace}
+\usepackage{array}
+\usepackage{ragged2e}
+\usepackage{longtable}
+\usepackage{fancyhdr}
+\usepackage{xurl}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\headheight}{14pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[R]{\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\newcommand{\inicioColumnas}{%
+  \begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.15}
+  \begin{longtable}{|>{\RaggedRight\arraybackslash}p{.20\linewidth}|>{\RaggedRight\arraybackslash}p{.51\linewidth}|>{\RaggedRight\arraybackslash}p{.21\linewidth}|}
+  \hline\textbf{Columna} & \textbf{Qué debes registrar} & \textbf{Ejemplo}\\\hline\endfirsthead
+  \hline\textbf{Columna} & \textbf{Qué debes registrar} & \textbf{Ejemplo}\\\hline\endhead}
+\newcommand{\columnaGuia}[3]{#1 & #2 & #3\\\hline}
+\newcommand{\finColumnas}{\end{longtable}\endgroup}
+
+\begin{document}
+\begin{center}
+{\large\bfseries Guía de uso de los instrumentos de recolección de datos}\par
+\smallskip
+{\normalsize Plataforma web ERP VS y gestión operativa}
+\end{center}
+
+\section*{1. Finalidad}
+Esta guía explica cómo llenar las ocho fichas impresas y cómo pasar sus datos al archivo \url{Instrumentos-recoleccion.xlsx}. Las fichas impresas contienen únicamente los campos de recolección. Las instrucciones y reglas se concentran en este documento.
+
+\section*{2. Reglas comunes}
+\input{instrumentos-guia}
+
+\section*{3. Procedimiento de trabajo}
+\begin{enumerate}
+  \item Imprima la ficha que corresponda al proceso observado. Use una copia nueva cuando se terminen las filas.
+  \item Antes de registrar casos, complete el contexto de la hoja. En las fichas VI anote la versión de ERP VS. En las fichas VD marque Antes o Después y anote la sede.
+  \item Asigne un código único a cada caso. No escriba nombres de trabajadores, clientes ni otras personas.
+  \item Registre una sola operación por fila. Escriba las fechas y horas completas cuando el campo las solicite.
+  \item Marque S, N o NE solo después de revisar la evidencia. Anote en Evidencia el código del documento, captura o fotografía que permita comprobar el dato.
+  \item No borre un dato original. Si corrige una anotación, táchela con una línea, escriba el dato correcto y coloque sus iniciales.
+  \item Al terminar la jornada, revise que cada fila tenga código, contexto y evidencia cuando corresponda.
+  \item Transcriba cada fila a la pestaña de Excel que tenga el mismo código. Repita en cada fila la Versión de las fichas VI o la Etapa y Sede de las fichas VD. No escriba en las columnas verdes porque se calculan automáticamente.
+  \item Compare el Excel con la ficha de papel, corrija errores de transcripción y conserve ambos archivos como respaldo.
+\end{enumerate}
+
+\section*{4. Fichas de la variable independiente}
+
+\subsection*{VI-1. Adecuación funcional}
+En el contexto escriba la versión de ERP VS que está revisando, por ejemplo, \texttt{v1.0}.
+
+\textbf{VI-1A. Requisitos}
+\inicioColumnas
+\columnaGuia{N.º}{Número consecutivo de la fila en la hoja de papel.}{1}
+\columnaGuia{Requisito ID}{Código único del requisito. Debe coincidir con el documento de requisitos.}{REQ-01}
+\columnaGuia{Función requerida}{Nombre breve de lo que el sistema debe hacer.}{Registrar pedido}
+\columnaGuia{Implementada}{S: la función existe y se comprobó. N: no existe o no funciona. NE: no pudo comprobarse.}{S}
+\columnaGuia{Evidencia}{Código del archivo que demuestra el resultado: captura, prueba o documento. No escriba una explicación larga.}{CAP-01, PRU-01}
+\finColumnas
+
+\textbf{Ejemplos de evidencia VI-1A:} \texttt{CAP-01} puede ser una captura de la pantalla funcionando; \texttt{PRU-01}, el resultado de una prueba; y \texttt{DOC-REQ-01}, el documento del requisito. Si no existe respaldo suficiente, marque NE y escriba \texttt{SIN-EV}.
+
+\textbf{VI-1B. Pruebas}
+\inicioColumnas
+\columnaGuia{N.º}{Número consecutivo de la fila.}{1}
+\columnaGuia{Caso ID}{Código único de la prueba. Si repite una prueba, use un código de intento distinto.}{CP-01-I1}
+\columnaGuia{Requisito ID}{Código del requisito que se está probando.}{REQ-01}
+\columnaGuia{Resultado esperado}{Lo que debe ocurrir. Escríbalo antes de ejecutar la prueba.}{Pedido guardado}
+\columnaGuia{Resultado observado}{Lo que ocurrió realmente al ejecutar la prueba.}{Pedido guardado}
+\columnaGuia{Aprobada}{S si observado y esperado coinciden; N si son diferentes; NE si no pudo ejecutarse o comprobarse.}{S}
+\columnaGuia{Evidencia}{Código de captura, video, reporte o registro de la prueba.}{CAP-02}
+\finColumnas
+
+\subsection*{VI-2. Eficiencia de desempeño}
+Defina el tiempo esperado antes de probar. Registre fecha y hora con segundos.
+\inicioColumnas
+\columnaGuia{N.º}{Número consecutivo de la fila.}{1}
+\columnaGuia{Solicitud ID}{Código único de la solicitud medida.}{SOL-001}
+\columnaGuia{Operación principal}{Acción del sistema que se está midiendo.}{Guardar pedido}
+\columnaGuia{F/H inicio}{Momento exacto en que se envía o inicia la solicitud.}{22/10/2026 10:15:20}
+\columnaGuia{F/H respuesta}{Momento exacto en que el sistema termina de responder.}{22/10/2026 10:15:22}
+\columnaGuia{Tiempo esperado (s)}{Límite aceptable fijado antes de la prueba, expresado en segundos.}{3}
+\columnaGuia{Evidencia}{Código del reporte, registro o captura de la medición.}{REP-CARGA-01}
+\finColumnas
+El Excel calculará el tiempo de respuesta y marcará si estuvo dentro del tiempo esperado.
+
+\subsection*{VI-3. Fiabilidad}
+\textbf{VI-3A. Transacciones}
+\inicioColumnas
+\columnaGuia{N.º}{Número consecutivo de la fila.}{1}
+\columnaGuia{Transacción ID}{Código único de la transacción de ensayo.}{TRA-001}
+\columnaGuia{Operación}{Acción realizada en el sistema.}{Descontar stock}
+\columnaGuia{Resultado esperado}{Resultado que debe producir la operación.}{Stock disminuye en 2}
+\columnaGuia{Resultado observado}{Resultado que produjo realmente.}{Stock disminuyó en 2}
+\columnaGuia{Sin errores}{S si terminó correctamente; N si presentó error; NE si no pudo comprobarse.}{S}
+\columnaGuia{Evidencia}{Código de captura, reporte o registro de la transacción.}{CAP-TRA-01}
+\finColumnas
+
+\textbf{VI-3B. Comprobantes}
+\inicioColumnas
+\columnaGuia{N.º}{Número consecutivo de la fila.}{1}
+\columnaGuia{Comprobante ID}{Serie y número o código único del comprobante de ensayo.}{F001-0001}
+\columnaGuia{F/H emisión}{Fecha y hora en que se envió el comprobante.}{22/10/2026 11:20:05}
+\columnaGuia{Estado SUNAT}{Escriba Aceptado, Rechazado o Pendiente según la respuesta obtenida.}{Aceptado}
+\columnaGuia{Evidencia}{Código de la CDR, respuesta SUNAT o captura que respalda el estado.}{CDR-001}
+\finColumnas
+
+\subsection*{VI-4. Seguridad}
+Use solamente cuentas y datos de ensayo.
+\inicioColumnas
+\columnaGuia{N.º}{Número consecutivo de la fila.}{1}
+\columnaGuia{Caso ID}{Código único de la prueba de permiso.}{SEG-001}
+\columnaGuia{Rol}{Rol de la cuenta utilizada.}{Cajero}
+\columnaGuia{Acción o recurso}{Función a la que se intenta acceder.}{Anular cierre}
+\columnaGuia{Permiso esperado}{Permitir si el rol debe acceder; Denegar si debe bloquearse. Regístrelo antes de probar.}{Denegar}
+\columnaGuia{Resultado observado}{Permitir, Denegar o NE según lo ocurrido realmente.}{Denegar}
+\columnaGuia{Evidencia}{Código de captura o registro del intento de acceso.}{CAP-SEG-01}
+\finColumnas
+El Excel calculará si el permiso fue correcto y si un acceso no autorizado fue bloqueado.
+
+\section*{5. Fichas de la variable dependiente}
+
+En el contexto de cada ficha VD marque Antes o Después y escriba la sede. Estos datos deben repetirse en cada fila al pasarla al Excel.
+
+\subsection*{VD-1. Pedidos}
+\inicioColumnas
+\columnaGuia{N.º}{Número consecutivo de la fila.}{1}
+\columnaGuia{Pedido ID}{Código único del pedido.}{PED-001}
+\columnaGuia{F/H inicio}{Fecha y hora en que se recibe la solicitud.}{22/10/2026 12:10:00}
+\columnaGuia{F/H entrega}{Fecha y hora en que termina la entrega completa. Déjelo vacío si aún no fue entregado.}{22/10/2026 12:28:00}
+\columnaGuia{Estado}{Entregado completo, Pendiente o Cancelado.}{Entregado completo}
+\columnaGuia{Productos correctos}{S si coinciden con lo solicitado; N si hay producto equivocado; NE si no puede comprobarse.}{S}
+\columnaGuia{Cantidades correctas}{S si coinciden con lo solicitado; N si hay diferencia; NE si no puede comprobarse.}{S}
+\columnaGuia{Problema}{S si ocurrió algún problema; N si no ocurrió; NE si no puede comprobarse.}{N}
+\columnaGuia{Evidencia}{Código de solicitud, constancia, captura o fotografía usada para verificar el pedido.}{DOC-PED-01}
+\finColumnas
+
+\subsection*{VD-2. Inventarios}
+\textbf{VD-2A. Stock}
+\inicioColumnas
+\columnaGuia{N.º}{Número consecutivo de la fila.}{1}
+\columnaGuia{Producto ID}{Código único del producto contado.}{PROD-001}
+\columnaGuia{Unidad}{Unidad usada en ambos valores.}{kg}
+\columnaGuia{Stock sistema}{Cantidad mostrada por el registro o sistema.}{15.50}
+\columnaGuia{Stock físico}{Cantidad obtenida en el conteo físico del mismo momento.}{15.50}
+\columnaGuia{Evidencia}{Código del reporte y del conteo o fotografía.}{CONT-01}
+\finColumnas
+
+\textbf{VD-2B. Solicitudes}
+\inicioColumnas
+\columnaGuia{N.º}{Número consecutivo de la fila.}{1}
+\columnaGuia{Solicitud ID}{Código único de la solicitud.}{SOL-INV-01}
+\columnaGuia{Producto ID}{Código del producto solicitado.}{PROD-001}
+\columnaGuia{Unidad}{Unidad usada para las dos cantidades.}{kg}
+\columnaGuia{Cantidad solicitada}{Cantidad requerida en la solicitud.}{10}
+\columnaGuia{Disponible al momento}{Cantidad disponible cuando se recibió la solicitud.}{8}
+\columnaGuia{Evidencia}{Código de la solicitud y del registro de stock consultado.}{DOC-SOL-01}
+\finColumnas
+
+\textbf{VD-2C. Movimientos}
+\inicioColumnas
+\columnaGuia{N.º}{Número consecutivo de la fila.}{1}
+\columnaGuia{Movimiento ID}{Código único del movimiento revisado.}{MOV-001}
+\columnaGuia{Cantidad registrada}{S si la cantidad aparece; N si falta; NE si no puede comprobarse.}{S}
+\columnaGuia{Fecha registrada}{S si la fecha aparece; N si falta; NE si no puede comprobarse.}{S}
+\columnaGuia{Motivo/documento}{S si existe motivo o documento; N si falta; NE si no puede comprobarse.}{N}
+\columnaGuia{Evidencia}{Código del registro o documento revisado.}{DOC-MOV-01}
+\finColumnas
+
+\subsection*{VD-3. Producción}
+\textbf{VD-3A. Órdenes}
+\inicioColumnas
+\columnaGuia{N.º}{Número consecutivo de la fila.}{1}
+\columnaGuia{Orden ID}{Código único de la orden de producción.}{OP-001}
+\columnaGuia{Fecha de corte}{Fecha y hora en que se revisa la situación de la orden.}{22/10/2026 18:00:00}
+\columnaGuia{Fecha requerida}{Fecha y hora límite establecida para terminarla.}{22/10/2026 16:00:00}
+\columnaGuia{Estado}{Completada, En proceso, Pendiente o Cancelada.}{Pendiente}
+\columnaGuia{Evidencia}{Código de la orden, reporte o documento donde se verificaron los datos.}{DOC-OP-01}
+\finColumnas
+
+\textbf{VD-3B. Etapas}
+\inicioColumnas
+\columnaGuia{N.º}{Número consecutivo de la fila.}{1}
+\columnaGuia{Orden ID}{Código de la orden a la que pertenece la etapa.}{OP-001}
+\columnaGuia{Etapa de producción}{Nombre de la etapa observada.}{Horneado}
+\columnaGuia{Posición esperada}{Número del lugar que debe ocupar según el proceso definido.}{3}
+\columnaGuia{Posición registrada}{Número del lugar en que fue realizada realmente.}{3}
+\columnaGuia{Evidencia}{Código del registro o documento que muestra la secuencia.}{RUTA-OP-01}
+\finColumnas
+El Excel marcará S cuando ambas posiciones coincidan y N cuando sean diferentes.
+
+\subsection*{VD-4. Cajas}
+\inicioColumnas
+\columnaGuia{N.º}{Número consecutivo de la fila.}{1}
+\columnaGuia{Cierre ID}{Código único del cierre de caja.}{CIE-001}
+\columnaGuia{Monto esperado (S/)}{Monto que debería existir según los registros, en soles.}{250.00}
+\columnaGuia{Monto declarado (S/)}{Monto informado o verificado al cerrar, en soles.}{245.00}
+\columnaGuia{F/H cierre}{Fecha y hora en que se completó el cierre.}{22/10/2026 22:00:00}
+\columnaGuia{F/H recepción tesorería}{Fecha y hora en que tesorería recibió el cierre.}{22/10/2026 22:15:00}
+\columnaGuia{Evidencia}{Código del cierre, arqueo o constancia de recepción.}{DOC-CIE-01}
+\finColumnas
+El Excel calculará la diferencia absoluta, si el cierre no tuvo diferencia y los minutos hasta tesorería.
+
+\section*{6. Control de la transcripción}
+Después de pasar los datos al Excel, otra persona o el mismo responsable en una segunda revisión debe comparar código por código. Se verifican especialmente fechas, horas, cantidades, montos, códigos S/N/NE y evidencias. Los casos vacíos, pendientes, cancelados o no evaluables no se reemplazan por cero.
+
+\end{document}

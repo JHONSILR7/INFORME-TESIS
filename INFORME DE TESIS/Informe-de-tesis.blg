@@ -1,0 +1,14 @@
+[2] Config.pm:329> INFO - This is Biber 2.22
+[3] Config.pm:332> INFO - Logfile is 'Informe-de-tesis.blg'
+[336] biber:342> INFO - === mié dic 16, 2026, 00:46:08
+[439] Biber.pm:421> INFO - Reading 'Informe-de-tesis.bcf'
+[743] Biber.pm:1002> INFO - Found 18 citekeys in bib section 0
+[791] Biber.pm:4487> INFO - Processing section 0
+[828] Biber.pm:4680> INFO - Looking for bibtex file '../TESIS/referencias.bib' for section 0
+[832] bibtex.pm:1713> INFO - LaTeX decoding ...
+[943] bibtex.pm:1519> INFO - Found BibTeX data source '../TESIS/referencias.bib'
+[1576] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'variable = shifted' with 'variable = non-ignorable'
+[1577] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[1577] Biber.pm:4307> INFO - Sorting list 'nyt/global//global/global/global' of type 'entry' with template 'nyt' and locale 'es-ES'
+[1697] bbl.pm:676> INFO - Writing 'Informe-de-tesis.bbl' with encoding 'UTF-8'
+[1746] bbl.pm:779> INFO - Output to Informe-de-tesis.bbl

@@ -1,0 +1,281 @@
+\documentclass[12pt,a4paper]{report}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-tabla]{babel}
+\usepackage{newtxtext,newtxmath}
+\usepackage[margin=2.54cm]{geometry}
+\usepackage{longtable,array,ragged2e,setspace}
+\usepackage{graphicx,float,caption,titlesec}
+\usepackage[hidelinks]{hyperref}
+\captionsetup{font=small,labelfont=bf,justification=raggedright,singlelinecheck=false}
+\titleformat{\chapter}[block]{\centering\normalfont\bfseries\normalsize}{Capítulo \thechapter.}{0.5em}{}
+\titlespacing*{\chapter}{0pt}{0pt}{0.5\baselineskip}
+\titleformat{\section}{\normalfont\bfseries\normalsize}{\thesection}{0.5em}{}
+\titleformat{\subsection}{\normalfont\bfseries\itshape\normalsize}{\thesubsection}{0.5em}{}
+\doublespacing
+\setlength{\parindent}{1.27cm}
+\setlength{\emergencystretch}{3em}
+\begin{document}
+\chapter*{Diseño de tablas y figuras}
+
+Propuesta para la revisión del profesor: se identifican 12 tablas descriptivas, 12 figuras y una tabla inferencial prevista. La numeración es provisional dentro del capítulo de resultados. Cada indicador de la matriz de la variable dependiente tiene una tabla y una figura asignadas.
+
+Los gráficos muestran exclusivamente el pretest de la sede Central del 27/10/2026. El postest está pendiente y nunca se representa como cero. Los indicadores principales evalúan cada objetivo; los complementarios ayudan a interpretar tiempos, errores y control.
+
+\section*{Tablas previstas}
+
+\begingroup\singlespacing\small
+
+\begin{longtable}{p{1.5cm}>{\RaggedRight\arraybackslash}p{12.5cm}}
+
+\hline Tabla & Título\\\hline\endhead
+
+5.1 & Tiempos de registro y atención de pedidos\\
+
+5.2 & Errores y atención correcta de pedidos\\
+
+5.3 & Tiempo de registro de movimientos de inventario\\
+
+5.4 & Exactitud, quiebres de stock y trazabilidad del inventario\\
+
+5.5 & Tiempos de consolidación y ciclo de producción\\
+
+5.6 & Cumplimiento de órdenes e integridad del registro de mermas\\
+
+5.7 & Consumo, desviación y mermas de insumos\\
+
+5.8 & Tiempos de cierre y elaboración de reportes de caja\\
+
+5.9 & Movimientos de caja incorrectos\\
+
+5.10 & Discrepancia absoluta del saldo de caja\\
+
+5.11 & Tiempos de procesamiento de planilla y emisión de boletas\\
+
+5.12 & Errores de cálculo y consistencia monetaria de liquidaciones\\
+
+5.13 & Comparación de los indicadores principales: diseño inferencial\\
+
+\hline\end{longtable}\endgroup
+
+\section*{Criterios del diseño}
+
+Se usarán barras horizontales desde cero, etiquetas de valores y unidades explícitas. Los porcentajes tendrán escala de 0 a 100 y su numerador/denominador. Los minutos, porcentajes, kilogramos y soles se presentan en ejes separados. Las figuras con dos paneles indican sus escalas independientes. No se usarán gráficos tridimensionales. Los tiempos por caso conservarán los códigos de operación; la estadística resumida estará en las tablas. Con n = 1 se mostrará el valor observado, sin desviación estándar ni intervalo inventado.
+
+\section*{Objetivo específico 1: determinar el impacto de ERP VS en la gestión de pedidos.}
+
+\begingroup\singlespacing\small\setlength{\tabcolsep}{3pt}
+
+\begin{longtable}{>{\RaggedRight\arraybackslash}p{3.6cm}>{\RaggedRight\arraybackslash}p{1.5cm}>{\RaggedRight\arraybackslash}p{4.7cm}p{1.1cm}p{1.1cm}>{\RaggedRight\arraybackslash}p{2cm}}
+
+\hline Indicador & Unidad & Origen en Excel & Tabla & Figura & Cambio\\\hline\endhead
+
+Tiempo de registro de pedidos & min & VD1\_\allowbreak Pedidos: K a L; P & 5.1 & 5.1 & Menor\\[4pt]
+
+Tiempo de atención de pedidos (principal) & min & VD1\_\allowbreak Pedidos: K a M; Q & 5.1 & 5.1 & Menor\\[4pt]
+
+Cantidad y porcentaje de pedidos con errores & casos; \% & VD1\_\allowbreak Pedidos: N & 5.2 & 5.2 & Menor\\[4pt]
+
+Pedidos atendidos correctamente & \% (casos) & VD1\_\allowbreak Pedidos: O & 5.2 & 5.2 & Mayor\\[4pt]
+
+\hline\end{longtable}\endgroup
+
+\begin{figure}[H]
+
+\noindent\textbf{Figura 5.1}. Tiempos de registro y atención por pedido
+
+\begin{center}\includegraphics[width=0.92\linewidth,height=0.56\textheight,keepaspectratio]{figuras/figura-01.pdf}\end{center}
+
+{\small La atención total incluye el registro: las dos barras no se suman. Cada categoría representa un pedido. Menor tiempo es la dirección favorable del indicador principal.}
+
+\end{figure}
+
+\begin{figure}[H]
+
+\noindent\textbf{Figura 5.2}. Errores y atención correcta de pedidos
+
+\begin{center}\includegraphics[width=0.92\linewidth,height=0.56\textheight,keepaspectratio]{figuras/figura-02.pdf}\end{center}
+
+{\small Cada barra usa 10 pedidos como denominador. Menos errores y mayor atención correcta son favorables. Los dos campos se registran por separado en la ficha.}
+
+\end{figure}
+
+\section*{Objetivo específico 2: determinar el impacto de ERP VS en la gestión de inventarios.}
+
+\begingroup\singlespacing\small\setlength{\tabcolsep}{3pt}
+
+\begin{longtable}{>{\RaggedRight\arraybackslash}p{3.6cm}>{\RaggedRight\arraybackslash}p{1.5cm}>{\RaggedRight\arraybackslash}p{4.7cm}p{1.1cm}p{1.1cm}>{\RaggedRight\arraybackslash}p{2cm}}
+
+\hline Indicador & Unidad & Origen en Excel & Tabla & Figura & Cambio\\\hline\endhead
+
+Tiempo de registro de movimientos & min & VD2A\_\allowbreak Movimientos: M a N; T & 5.3 & 5.3 & Menor\\[4pt]
+
+Exactitud del inventario (principal) & \% (casos) & VD2B\_\allowbreak Conteos: L, M; N & 5.4 & 5.4 & Mayor\\[4pt]
+
+Cantidad y porcentaje de requerimientos con quiebre & casos; \% & VD2C\_\allowbreak Requerimientos: M, N; O & 5.4 & 5.4 & Menor\\[4pt]
+
+Movimientos trazables & \% (casos) & VD2A\_\allowbreak Movimientos: S & 5.4 & 5.4 & Mayor\\[4pt]
+
+\hline\end{longtable}\endgroup
+
+\begin{figure}[H]
+
+\noindent\textbf{Figura 5.3}. Tiempo de registro por movimiento de inventario
+
+\begin{center}\includegraphics[width=0.92\linewidth,height=0.56\textheight,keepaspectratio]{figuras/figura-03.pdf}\end{center}
+
+{\small Tiempo desde el movimiento físico hasta su registro. Media: 15,25 minutos; cada barra es un movimiento.}
+
+\end{figure}
+
+\begin{figure}[H]
+
+\noindent\textbf{Figura 5.4}. Exactitud, quiebres de stock y trazabilidad del inventario
+
+\begin{center}\includegraphics[width=0.92\linewidth,height=0.56\textheight,keepaspectratio]{figuras/figura-04.pdf}\end{center}
+
+{\small Los denominadores son distintos. Mayor exactitud y trazabilidad son favorables; menor frecuencia de quiebres es favorable. La trazabilidad corresponde a lo declarado en el archivo.}
+
+\end{figure}
+
+\section*{Objetivo específico 3: determinar el impacto de ERP VS en la gestión de producción.}
+
+\begingroup\singlespacing\small\setlength{\tabcolsep}{3pt}
+
+\begin{longtable}{>{\RaggedRight\arraybackslash}p{3.6cm}>{\RaggedRight\arraybackslash}p{1.5cm}>{\RaggedRight\arraybackslash}p{4.7cm}p{1.1cm}p{1.1cm}>{\RaggedRight\arraybackslash}p{2cm}}
+
+\hline Indicador & Unidad & Origen en Excel & Tabla & Figura & Cambio\\\hline\endhead
+
+Tiempo de consolidación (principal) & min & VD3A\_\allowbreak Consolidaciones: K a L; M & 5.5 & 5.5 & Menor\\[4pt]
+
+Tiempo de ciclo por lote & min & VD3B\_\allowbreak Lotes: K a L; O & 5.5 & 5.5 & Menor, con carga comparable\\[4pt]
+
+Órdenes de producción cumplidas & \% (casos) & VD3C\_\allowbreak Ordenes: K, M, N, O; P & 5.6 & 5.6 & Mayor\\[4pt]
+
+Desviación del consumo de insumos & kg; \% & VD3D\_\allowbreak Insumos: L, M; Q, R & 5.7 & 5.7 & Menor desviación\\[4pt]
+
+Cantidad y porcentaje de mermas & kg; \% & VD3D\_\allowbreak Insumos: M, N; S & 5.7 & 5.7 & Menor, con verificación\\[4pt]
+
+Eventos de merma con registro íntegro & \% (casos) & VD3D\_\allowbreak Insumos: O, P; T & 5.6 & 5.6 & Mayor\\[4pt]
+
+\hline\end{longtable}\endgroup
+
+\begin{figure}[H]
+
+\noindent\textbf{Figura 5.5}. Tiempos de consolidación y ciclo de producción
+
+\begin{center}\includegraphics[width=0.92\linewidth,height=0.56\textheight,keepaspectratio]{figuras/figura-05.pdf}\end{center}
+
+{\small Los paneles tienen escalas independientes. La consolidación es el indicador principal (media: 29,00 min). Los lotes corresponden a productos y cantidades distintos; su duración no es un ranking de eficiencia.}
+
+\end{figure}
+
+\begin{figure}[H]
+
+\noindent\textbf{Figura 5.6}. Cumplimiento de órdenes e integridad del registro de mermas
+
+\begin{center}\includegraphics[width=0.92\linewidth,height=0.56\textheight,keepaspectratio]{figuras/figura-06.pdf}\end{center}
+
+{\small Cumplir una orden exige cantidad y plazo. La integridad se calcula con los conteos de eventos consignados y requiere confirmar códigos únicos. Mayor porcentaje es favorable en ambos indicadores.}
+
+\end{figure}
+
+\begin{figure}[H]
+
+\noindent\textbf{Figura 5.7}. Consumo previsto, consumo real y merma por lote e insumo
+
+\begin{center}\includegraphics[width=0.92\linewidth,height=0.56\textheight,keepaspectratio]{figuras/figura-07.pdf}\end{center}
+
+{\small Consumo previsto total: 21,85 kg; real: 22,80 kg. Desviación absoluta: 0,95 kg (4,35 \% del previsto); merma: 0,85 kg (3,73 \% del consumo real). La merma es parte del consumo real y no debe sumarse a él. Acercar el consumo al previsto requiere conservar la cantidad y calidad producidas.}
+
+\end{figure}
+
+\section*{Objetivo específico 4: determinar el impacto de ERP VS en la gestión de cajas.}
+
+\begingroup\singlespacing\small\setlength{\tabcolsep}{3pt}
+
+\begin{longtable}{>{\RaggedRight\arraybackslash}p{3.6cm}>{\RaggedRight\arraybackslash}p{1.5cm}>{\RaggedRight\arraybackslash}p{4.7cm}p{1.1cm}p{1.1cm}>{\RaggedRight\arraybackslash}p{2cm}}
+
+\hline Indicador & Unidad & Origen en Excel & Tabla & Figura & Cambio\\\hline\endhead
+
+Tiempo de cierre (principal) & min & VD4A\_\allowbreak Cierres: L a M; P & 5.8 & 5.8 & Menor\\[4pt]
+
+Discrepancia absoluta del saldo & S/ & VD4A\_\allowbreak Cierres: N, O; Q & 5.10 & 5.9 & Menor\\[4pt]
+
+Cantidad y porcentaje de movimientos incorrectos & casos; \% & VD4B\_\allowbreak Movimientos: M, N, O; Q & 5.9 & 5.10 & Menor\\[4pt]
+
+Tiempo de elaboración de reportes & min & VD4C\_\allowbreak Reportes: K a L; M & 5.8 & 5.8 & Menor\\[4pt]
+
+\hline\end{longtable}\endgroup
+
+\begin{figure}[H]
+
+\noindent\textbf{Figura 5.8}. Duración del cierre y de los reportes de caja
+
+\begin{center}\includegraphics[width=0.92\linewidth,height=0.56\textheight,keepaspectratio]{figuras/figura-08.pdf}\end{center}
+
+{\small El cierre es el indicador principal; solo se observó uno. Los reportes son operaciones distintas. No se estiman intervalos ni dispersión del cierre con un único caso.}
+
+\end{figure}
+
+\begin{figure}[H]
+
+\noindent\textbf{Figura 5.9}. Discrepancia absoluta del saldo de caja
+
+\begin{center}\includegraphics[width=0.92\linewidth,height=0.56\textheight,keepaspectratio]{figuras/figura-09.pdf}\end{center}
+
+{\small Saldo registrado: S/ 1850,50; saldo verificado: S/ 1845,50. La diferencia absoluta es S/ 5,00; no expresa por sí sola su causa. Menor discrepancia es favorable.}
+
+\end{figure}
+
+\begin{figure}[H]
+
+\noindent\textbf{Figura 5.10}. Movimientos de caja correctos e incorrectos
+
+\begin{center}\includegraphics[width=0.92\linewidth,height=0.56\textheight,keepaspectratio]{figuras/figura-10.pdf}\end{center}
+
+{\small El indicador de la tesis es la cantidad y porcentaje de movimientos incorrectos. Se muestra su complemento para facilitar la lectura. Un error fue de importe y otro de medio de pago.}
+
+\end{figure}
+
+\section*{Objetivo específico 5: determinar el impacto de ERP VS en la gestión de planilla.}
+
+\begingroup\singlespacing\small\setlength{\tabcolsep}{3pt}
+
+\begin{longtable}{>{\RaggedRight\arraybackslash}p{3.6cm}>{\RaggedRight\arraybackslash}p{1.5cm}>{\RaggedRight\arraybackslash}p{4.7cm}p{1.1cm}p{1.1cm}>{\RaggedRight\arraybackslash}p{2cm}}
+
+\hline Indicador & Unidad & Origen en Excel & Tabla & Figura & Cambio\\\hline\endhead
+
+Tiempo de procesamiento (principal) & min & VD5A\_\allowbreak Planilla: M a N; O & 5.11 & 5.11 & Menor, con carga comparable\\[4pt]
+
+Cantidad y porcentaje de liquidaciones con error & casos; \% & VD5B\_\allowbreak Liquidaciones: L:O; T, U & 5.12 & 5.12 & Menor\\[4pt]
+
+Tiempo de emisión de boletas & min & VD5B\_\allowbreak Liquidaciones: R a S; W & 5.11 & 5.11 & Menor\\[4pt]
+
+Consistencia con asistencia y pagos & \% (casos) & VD5B\_\allowbreak Liquidaciones: O, P, Q; V y respaldo de asistencia & 5.12 & 5.12 & Mayor; cobertura parcial actual\\[4pt]
+
+\hline\end{longtable}\endgroup
+
+\begin{figure}[H]
+
+\noindent\textbf{Figura 5.11}. Procesamiento de planilla y emisión de boletas
+
+\begin{center}\includegraphics[width=0.92\linewidth,height=0.56\textheight,keepaspectratio]{figuras/figura-11.pdf}\end{center}
+
+{\small Los paneles tienen escalas independientes. La unidad del procesamiento es el periodo; la de emisión es la boleta. Ocho liquidaciones no son ocho periodos. Tiempo medio de emisión: 8,00 min.}
+
+\end{figure}
+
+\begin{figure}[H]
+
+\noindent\textbf{Figura 5.12}. Errores de cálculo y consistencia monetaria de liquidaciones
+
+\begin{center}\includegraphics[width=0.92\linewidth,height=0.56\textheight,keepaspectratio]{figuras/figura-12.pdf}\end{center}
+
+{\small Menor porcentaje de errores y mayor consistencia son favorables. La segunda barra compara importes del Excel; la consistencia completa con asistencia y pagos exige revisión documental independiente.}
+
+\end{figure}
+
+\section*{Diseño del análisis inferencial}
+
+La tabla 5.13 se reserva para los cinco contrastes principales. Tendrá una fila por objetivo y las columnas: objetivo/indicador, unidad, n pretest, resultado pretest, n postest, resultado postest, cambio (postest menos pretest), intervalo de confianza, prueba aplicada, valor p y decisión. En indicadores porcentuales, el cambio se expresará en puntos porcentuales. En tiempos, se expresará en minutos. El umbral previsto en la metodología es 0,01 por contraste. Las celdas sin postest dirán «Pendiente». Los indicadores complementarios no generan automáticamente contrastes adicionales.\end{document}

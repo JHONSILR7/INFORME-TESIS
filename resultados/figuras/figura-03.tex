@@ -1,0 +1,26 @@
+\documentclass[border=8pt]{standalone}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext,newtxmath}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\definecolor{azul}{HTML}{285879}
+\definecolor{verde}{HTML}{5B8A72}
+\definecolor{ocre}{HTML}{C38A3E}
+\begin{document}
+\begin{minipage}{16cm}\centering
+{\small\textbf{8 movimientos observados}}\par\medskip
+\begin{tikzpicture}
+\begin{axis}[xbar,width=10.4cm,height=6.800000000000001cm,
+xmin=0,xmax=31.2,ymin=-0.7,ymax=7.7,y dir=reverse,
+ytick={0,1,2,3,4,5,6,7},
+yticklabels={{MOV-01},{MOV-02},{MOV-03},{MOV-04},{MOV-05},{MOV-06},{MOV-07},{MOV-08}},
+xlabel={min},axis lines=left,xmajorgrids=true,
+grid style={gray!20},tick label style={font=\small},
+legend style={at={(0.5,0)},yshift=-40pt,anchor=north,legend columns=-1,draw=none,font=\small},legend image code/.code={\draw[#1] (0cm,-0.08cm) rectangle (0.25cm,0.08cm);},
+nodes near coords,nodes near coords style={font=\scriptsize,/pgf/number format/.cd,fixed,precision=2,use comma},
+bar width=9pt]
+\addplot[fill=azul,draw=none] coordinates {(12.00000000,0) (18.00000000,1) (9.00000000,2) (15.00000000,3) (7.00000000,4) (21.00000000,5) (26.00000000,6) (14.00000000,7)};
+\end{axis}\end{tikzpicture}\par\vspace{1.0cm}
+\end{minipage}
+\end{document}

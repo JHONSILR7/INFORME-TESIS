@@ -1,0 +1,146 @@
+\chapter{Metodología de la investigación}
+
+\section{Tipo y nivel de investigación}
+La investigación será de tipo aplicada porque pondrá en uso la plataforma web ERP VS para atender problemas concretos de Fusión San Roque. Su nivel será aplicativo, pues empleará una solución tecnológica para mejorar procesos reales de la empresa. Tendrá un enfoque cuantitativo: se medirán tiempos, cantidades, errores y cumplimiento de tareas con registros que se puedan comprobar. Sin embargo, la comparación por sí sola no permitirá afirmar que ERP VS sea la única causa de los cambios.
+
+La plataforma es la variable independiente y la gestión operativa es la variable dependiente. La primera se describirá mediante ocho indicadores de cuatro dimensiones de calidad; la segunda se medirá mediante ocho indicadores de pedidos, inventarios, producción y cajas definidos en el capítulo IV.
+
+\section{Diseño de investigación}
+Se seguirá un diseño preexperimental con un solo grupo, medido antes y después de implementar ERP VS:
+\[
+O_1\quad X\quad O_2.
+\]
+$O_1$ representa la medición de los procesos actuales; $X$, la implementación de ERP VS; y $O_2$, la medición posterior. Antes de $O_1$ se fijarán las fechas, la duración y las reglas de selección de ambos periodos. Se registrarán sede, día, turno, tipo de operación y carga observada. La carga se describirá con la misma regla y su fuente, sin suponer umbrales. Los datos de contexto que no tengan una columna propia irán en un adjunto con el código del caso. La puesta en marcha y la adaptación se registrarán aparte.
+
+La medición se realizó el 12 y el 15 de agosto de 2026 ($O_1$) y el 8 y el 11 de diciembre de 2026 ($O_2$), según la disponibilidad de la empresa. El intervalo permitió separar la transición y la adaptación de ERP VS. Las fechas efectivas no coincidieron con el criterio inicial de miércoles y sábado del plan muestral.
+
+Se llevará una bitácora de cambios de personal, demanda, equipos, precios o reglas de trabajo que puedan influir en los resultados. El diseño no tiene un grupo de comparación externo y se realiza en una sola empresa; por ello, cualquier conclusión sobre el impacto tendrá ese límite \parencite{nianogoEtAl2023}.
+
+\section{Población}
+\subsection{Características y delimitación}
+La población estará formada por las operaciones de pedidos, inventarios, producción y cajas de las sedes participantes de Fusión San Roque durante los periodos de medición de 2026.
+
+\subsection{Unidades de análisis}
+Las unidades de análisis serán: el pedido, en gestión de pedidos; el producto contado y la consulta de existencias, en inventarios; el consolidado de requerimientos y sus líneas de producto, en producción; y el cierre de caja, en cajas. Para evaluar ERP VS se usarán como unidades la función requerida, la prueba funcional, la solicitud de una operación principal, la transacción, el comprobante electrónico y la prueba de acceso. Cada unidad tendrá un código para vincularla con su evidencia.
+
+\subsection{Ubicación y espacio temporal}
+El estudio se realizará en las sedes autorizadas de Fusión San Roque en Andahuaylas, Apurímac, durante 2026. Antes de la recolección se registrarán el número de sedes, los turnos, las fechas exactas y la cantidad de operaciones disponibles. Esos datos aún no están confirmados y no se supondrán como hechos.
+
+\section{Muestra}
+\subsection{Técnicas de muestreo}
+Se preparará una lista de operaciones elegibles por sede, dimensión, turno y día. Si la lista está completa, se elegirán casos al azar dentro de esos grupos y se dejará constancia de cómo se hizo la selección. Para eventos poco frecuentes, como los cierres de caja, se procurará revisar todos los casos del periodo si es posible. Si no se cuenta con una lista completa, se informará qué parte se pudo observar y no se presentará esa selección como aleatoria.
+
+Se incluirán las operaciones reales de las sedes y periodos elegidos. Se dejarán fuera las pruebas, demostraciones y operaciones ajenas al estudio. Una copia de captura no se contará como otro caso, pero se conservará el registro original. Un duplicado operativo comprobado sí se registrará como posible error. Las cancelaciones, órdenes pendientes, fallas y datos faltantes se anotarán con su motivo; no se ocultarán para mejorar los resultados.
+
+\subsection{Tamaño y cálculo de muestra}
+El tamaño se fijó en el plan muestral antes de la recolección. Para pedidos y consultas de existencias se usó el piloto: 15 pedidos y 10 consultas, con medias de 117,80 s y 139,00 s y desviaciones estándar de 24,14 s y 53,56 s, respectivamente. Con una confianza del 95 \%, se fijaron márgenes de $\pm 10$ s para pedidos y $\pm 20$ s para consultas; al verificar el margen con la distribución $t$ de Student se obtuvieron 25 pedidos y 30 consultas por periodo.
+
+Los demás componentes se seleccionaron de manera intencional o censal: 20 productos para el conteo de stock (los mismos 10 insumos y 10 productos terminados en ambos periodos), un consolidado de requerimientos por periodo y cuatro cierres de caja por periodo. En consecuencia, la muestra por periodo fue de 25 pedidos, 20 productos, 30 consultas, un consolidado y cuatro cierres. El plan muestral precisó además que la comparación de producción y cajas sería descriptiva, debido al número reducido de casos por periodo.
+
+\section{Procedimiento de la investigación}
+\begin{enumerate}
+\item Solicitar autorización a la empresa, identificar sedes y procesos, y preparar la lista de operaciones que se podrán observar.
+\item Revisar las fichas con especialistas y probarlas en casos piloto. Contrastar la evidencia, corregir las instrucciones y repetir los casos afectados antes del cierre.
+\item Registrar, antes de $O_1$, un plan fechado con versión y responsables: fechas, muestra, selección, resultados principales, emparejamiento, tratamiento de faltantes y análisis. Conservarlo; cualquier cambio posterior llevará fecha, motivo y distinción entre análisis previsto y exploratorio.
+\item Medir el funcionamiento actual de pedidos, inventarios, producción y cajas con observación y documentos de respaldo.
+\item Desarrollar e implementar ERP VS siguiendo las fases de inicio, elaboración, construcción y transición de RUP. Registrar requisitos, versiones, pruebas, capacitación, aceptación e interrupciones.
+\item Separar la adaptación. Autorizar $O_2$ solo tras comprobar la versión aceptada, la disponibilidad de las cuatro dimensiones operativas y los criterios de uso acordados antes de $O_1$. Si no se cumplen, posponer la medición y registrar el motivo; no tratar el uso parcial como el postest previsto.
+\item Volver a medir las operaciones con las mismas fichas y reglas. Revisar los datos, conservar las correcciones y comparar ambos periodos.
+\end{enumerate}
+
+En RUP, inicio producirá el alcance y los requisitos; elaboración, el diseño de los flujos y el plan de pruebas; construcción, versiones con resultados de pruebas y defectos trazables; transición, registros de despliegue, capacitación y aceptación. Cada versión se revisará contra sus requisitos y evidencias antes de aceptarla. Los responsables, los criterios de aceptación, la duración de adaptación y las condiciones para iniciar $O_2$ deberán acordarse previamente; no se presentan como decisiones ya tomadas. La bitácora documentará estos pasos, sin constituir un instrumento adicional.
+
+\section{Técnicas e instrumentos de recolección de datos}
+La técnica indica cómo se obtiene el dato; el instrumento es la ficha donde se anota y se comprueba. Se seguirá la cadena variable $\rightarrow$ dimensión $\rightarrow$ indicador $\rightarrow$ ficha $\rightarrow$ bloque $\rightarrow$ fórmula. Así, cada dato tendrá un lugar de registro y una regla de cálculo relacionada con la matriz del capítulo IV. Se proponen ocho fichas: cuatro para la plataforma web ERP VS y cuatro para la gestión operativa.
+
+\subsection{Técnicas}
+Se aplicarán técnicas simples y verificables con la misma regla en ambos periodos.
+\begingroup\singlespacing\small
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.15}
+\begin{longtable}{|>{\RaggedRight\arraybackslash}p{3.3cm}|>{\RaggedRight\arraybackslash}p{6cm}|>{\RaggedRight\arraybackslash}p{5.3cm}|}
+\hline\textbf{Técnica} & \textbf{En qué consiste} & \textbf{Dónde se usa}\\\hline\endfirsthead
+\hline\textbf{Técnica} & \textbf{En qué consiste} & \textbf{Dónde se usa}\\\hline\endhead
+Observación directa & Registrar tiempos, resultados, conteos y diferencias mientras ocurre cada operación. & Fichas VD-1 a VD-4.\\\hline
+Revisión documental & Comparar cada registro con su solicitud, conteo, orden, cierre, comprobante u otro respaldo identificado con código. & Las ocho fichas, según la evidencia que corresponda.\\\hline
+Pruebas de sistema & Ejecutar funciones, operaciones, transacciones y accesos previstos, y comparar el resultado esperado con el observado. & Fichas VI-1 a VI-4 durante el desarrollo y la aceptación.\\\hline
+\end{longtable}\endgroup
+
+\subsection{Instrumentos}
+Se usarán fichas de registro, no un cuestionario de opiniones. Los 16 indicadores, ocho de la VI y ocho de la VD, son objetivos y tienen escala de razón según la matriz del capítulo IV: miden tiempos, diferencias o porcentajes comprobables. Cada ficha empieza en una página nueva y contiene tres partes: I, datos generales; II, contexto; y III, registro por bloques. Las instrucciones, opciones de respuesta y reglas de transcripción se presentan aparte en la Guía de uso de los instrumentos. En cada bloque se anotará una fila por caso y se podrán usar más copias, identificadas como hojas de un mismo registro.
+
+\begingroup\singlespacing\fontsize{10}{12}\selectfont
+\hyphenpenalty=50\exhyphenpenalty=50
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.15}
+\begin{longtable}{|>{\RaggedRight\arraybackslash}p{.9cm}|>{\RaggedRight\arraybackslash}p{1.3cm}|>{\RaggedRight\arraybackslash}p{2.3cm}|>{\RaggedRight\arraybackslash}p{2.8cm}|>{\RaggedRight\arraybackslash}p{3cm}|>{\RaggedRight\arraybackslash}p{2.3cm}|>{\RaggedRight\arraybackslash}p{1cm}|}
+\hline\textbf{Ficha} & \textbf{Variable} & \textbf{Dimensión} & \textbf{Unidad de análisis} & \textbf{Bloques} & \textbf{Momento de aplicación} & \textbf{Anexo}\\\hline\endfirsthead
+\hline\textbf{Ficha} & \textbf{Variable} & \textbf{Dimensión} & \textbf{Unidad de análisis} & \textbf{Bloques} & \textbf{Momento de aplicación} & \textbf{Anexo}\\\hline\endhead
+VI-1 & ERP VS & Adecuación funcional & Función requerida y prueba funcional & VI-1A: funciones; VI-1B: pruebas funcionales & Desarrollo y aceptación & B\\\hline
+VI-2 & ERP VS & Eficiencia de desempeño & Solicitud de una operación principal & VI-2: operaciones principales y tiempos esperados & Aceptación & B\\\hline
+VI-3 & ERP VS & Fiabilidad & Transacción; comprobante electrónico & VI-3A: transacciones; VI-3B: comprobantes & Desarrollo y aceptación & B\\\hline
+VI-4 & ERP VS & Seguridad & Prueba de acceso por rol & VI-4: pruebas de acceso por rol & Desarrollo y aceptación & B\\\hline
+VD-1 & Gestión operativa & Gestión de pedidos & Pedido & VD-1: pedidos & Antes y después & C\\\hline
+VD-2 & Gestión operativa & Gestión de inventarios & Producto contado o consulta de existencias & VD-2A: stock; VD-2B: consultas & Antes y después & C\\\hline
+VD-3 & Gestión operativa & Gestión de producción & Consolidado de requerimientos & VD-3: consolidación & Antes y después & C\\\hline
+VD-4 & Gestión operativa & Gestión de cajas & Cierre de caja & VD-4: cierres & Antes y después & C\\\hline
+\end{longtable}\endgroup
+
+Las fichas completas están en los anexos B y C y en el archivo \nolinkurl{hojas-instrumentos.pdf}; sus indicaciones están en \nolinkurl{Guia-uso-instrumentos.pdf}. Primero se llenarán a mano en papel y después se transcribirá cada fila a la pestaña del mismo código en \nolinkurl{Instrumentos-recoleccion.xlsx}. El libro tendrá una pestaña por bloque y una pestaña Guía; las columnas verdes se calculan solas y no se llenan en papel. Se conservarán las fichas originales para comprobar la transcripción. Los datos relacionados mantendrán sus códigos entre bloques.
+
+\subsection{Reglas comunes de llenado}
+\input{instrumentos-guia}
+Para tiempos se conservarán las fechas y horas originales. El promedio se calculará con las duraciones en segundos de los casos terminados; se informará cuántos son. El corte no sustituirá la hora de término. No se sumarán porcentajes de eventos de merma: se relacionará cada cantidad con su consumo único. El piloto comprobará estas reglas antes de la medición definitiva.
+
+\subsection{Fichas de la variable independiente: ERP VS}
+Las fichas VI-1 a VI-4 siguen el orden de las dimensiones de la matriz: adecuación funcional, eficiencia de desempeño, fiabilidad y seguridad. Los flujos entre módulos se registran como pruebas funcionales en VI-1. Se aplicarán con datos de ensayo y resultados esperados fijados antes de ejecutar las pruebas. Un defecto encontrado se conservará aunque después se corrija; la nueva prueba se identificará como otro intento. La fecha de implementación y las interrupciones se anotarán en la bitácora del proyecto para separar las mediciones anterior y posterior. Esa bitácora documenta el procedimiento: no es otra ficha, dimensión ni indicador.
+
+\subsection{Fichas de la variable dependiente: gestión operativa}
+Para cada indicador se comparará el mismo tipo de operación y la misma regla antes y después. Pedidos, conteos, consultas, consolidados y cierres tendrán códigos propios, no nombres personales. El pedido original, el conteo físico, la consulta, el consolidado o el cierre permitirán verificar lo anotado por la empresa o por ERP VS. Los bloques separan los tipos de caso sin crear nuevas fichas de dimensión.
+
+\subsection{Validez y confiabilidad}
+Las fichas se someterán a juicio de expertos con el formulario del Anexo D. Se revisarán pertinencia, relevancia y claridad de cada indicador, y suficiencia de cada ficha. El perfil y el número de especialistas están pendientes. Antes del piloto también se acordarán los casos y su cobertura, el criterio de acuerdo entre observadores y los límites aceptables de diferencias en tiempos y cantidades. Son parámetros pendientes, no umbrales ya establecidos.
+
+Dos personas registrarán los mismos casos y contrastarán sus anotaciones con la evidencia, incluidos faltantes, ceros, cambios de fecha y vínculos entre registros. Se revisarán las discrepancias, se corregirán las instrucciones y se repetirán los casos afectados. El cierre dejará una versión identificada de cada ficha y evidencia de revisión para ambos periodos. Toda corrección posterior conservará valor original, fecha y motivo.
+
+\subsection{Resguardo y aspectos éticos}
+Antes de acceder a registros o involucrar al personal se solicitarán las autorizaciones correspondientes y se informarán propósito, actividades y uso de los datos. Se acordarán las condiciones de participación y retiro, el custodio, las personas con acceso, el lugar de almacenamiento, las copias de respaldo, el plazo de conservación y el destino final de los archivos. Estas autorizaciones y condiciones están pendientes; no se afirma una aprobación ética ni medidas ya desplegadas. Los datos de identidad y su clave de códigos se guardarán separados de la base de análisis; los resultados se presentarán agrupados y las pruebas de fallos y permisos usarán datos de ensayo.
+
+\section{Plan de tratamiento de datos}
+\subsection{Técnicas estadísticas}
+Se preparará una base con una fila por caso y códigos que permitan relacionarla con su ficha y su documento de respaldo. Se revisarán fechas, unidades, duplicados y cálculos. Un dato ausente se marcará como faltante; no se reemplazará por cero. También se informarán los casos pendientes, cancelados y no evaluables.
+
+Para cada indicador se mostrarán los resultados antes y después de usar ERP VS. En los tiempos se presentarán la cantidad de casos terminados, el promedio, la mediana y la dispersión; los casos sin término se contarán aparte. En porcentajes se indicarán siempre el número de casos que cumplen y el total que pudo comprobarse. Las cantidades de dinero, insumos y errores conservarán sus unidades originales. No se sumarán indicadores diferentes para fabricar una calificación única.
+
+Se tomarán cuatro indicadores principales, uno por cada dimensión de la variable dependiente. Los demás ayudarán a interpretar los cambios observados.
+\begingroup\singlespacing\small
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{|>{\RaggedRight\arraybackslash}p{3cm}|>{\RaggedRight\arraybackslash}p{8cm}|>{\RaggedRight\arraybackslash}p{3.8cm}|}
+\caption{Indicadores principales para comparar ambos periodos}\\ \hline
+\textbf{Dimensión} & \textbf{Indicador principal} & \textbf{Unidad y cambio favorable}\\ \hline\endfirsthead
+\hline\textbf{Dimensión} & \textbf{Indicador principal} & \textbf{Unidad y cambio favorable}\\ \hline\endhead
+Pedidos & Tiempo promedio de registro y envío de pedidos & Pedido; menor tiempo\\ \hline
+Inventarios & Porcentaje de productos con stock correcto & Producto contado; mayor porcentaje\\ \hline
+Producción & Porcentaje de requerimientos de producción consolidados correctamente & Línea de producto del consolidado; mayor porcentaje\\ \hline
+Cajas & Diferencia promedio absoluta de caja & Cierre de caja; menor diferencia\\ \hline
+\end{longtable}\endgroup
+
+Conforme al plan muestral, la comparación de producción y cajas se presenta de manera descriptiva, porque producción cuenta con un consolidado por periodo y cajas con cuatro cierres por periodo. La comparación tendrá en cuenta sede, turno, día, carga de trabajo y periodo cuando esos datos puedan influir en el resultado. Se informará cuánto cambió cada indicador, no solo si el resultado de una prueba estadística fue significativo.
+
+\subsection{Diseño estadístico para probar la hipótesis}
+\paragraph{a) Hipótesis estadísticas}
+Para cada indicador principal, $\Delta_j$ será el resultado después de ERP VS menos el resultado anterior. El contraste inferencial se aplica al tiempo promedio de registro y envío de pedidos, con 25 pedidos independientes por periodo, y al porcentaje de productos con stock correcto, con los mismos 20 productos en ambos periodos. El porcentaje de requerimientos consolidados correctamente y la diferencia promedio absoluta de caja se comparan de forma descriptiva. Las hipótesis son:
+\[
+H_{0j}:\Delta_j=0,\qquad H_{1j}:\Delta_j\ne0,
+\quad j=1,\ldots,4.
+\]
+La hipótesis general nula indica que ninguno de los cuatro indicadores principales cambió; la alternativa indica que cambió por lo menos uno. Un cambio estadístico desfavorable se informará como deterioro. Un cambio en un indicador tampoco demostrará que mejoraron todas las dimensiones.
+
+\paragraph{b) Estadístico}
+La prueba se eligió según la forma en que se recogieron los casos. Para el tiempo de pedidos, con grupos independientes, se verificó la normalidad con Shapiro-Wilk y la igualdad de varianzas con la prueba de Levene; se usó la prueba $t$ de Welch cuando no se rechazó la normalidad y existió heterogeneidad de varianzas. Para el porcentaje de stock, medido en los mismos 20 productos, se usó la prueba exacta de McNemar sobre los pares discordantes. Para los indicadores secundarios, el porcentaje de pedidos correctos se contrastó con la prueba exacta de Fisher y el tiempo de consulta se evaluó con Shapiro-Wilk, Levene, la prueba $t$ de Welch o la prueba $U$ de Mann-Whitney según correspondiera. Los cálculos se realizaron en Python 3.14.7 con NumPy 2.3.5 y SciPy 1.18.0.
+
+Al provenir de una sola empresa y de jornadas específicas, la inferencia se refiere a las operaciones observadas y no a una población externa de empresas. Los datos faltantes, las operaciones no evaluables y las interrupciones se informarán aparte.
+
+\paragraph{c) Nivel de significancia}
+Se reserva un nivel global de 5\% para los indicadores principales. Para el contraste de los indicadores principales se mantiene el criterio preespecificado de Bonferroni, $0.05/4=0.0125$ \parencite{ungerEtAl2025}. Los indicadores secundarios se informan como evidencia complementaria con un nivel de 5\% bilateral y sin carácter confirmatorio. Se informarán el valor $p$, el cambio observado y su intervalo de confianza cuando el método permita calcularlo.
+
+\paragraph{d) Regla de decisión}
+Se rechazará la hipótesis nula de un indicador principal si su prueba es válida y $p\leq0.0125$. Se rechazará la hipótesis general nula si al menos uno de los indicadores principales con prueba inferencial cumple esa regla. Si ninguno la cumple, solo se dirá que no se encontró evidencia suficiente de cambio; no se afirmará que ERP VS no tiene efecto. Los resultados de producción y cajas se interpretarán de forma descriptiva, sin declarar significancia estadística. La interpretación considerará la dirección del cambio, los otros indicadores y la limitación de comparar una sola empresa antes y después, sin grupo de control.

@@ -1,0 +1,272 @@
+\documentclass[12pt, a4paper]{report}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-tabla]{babel}
+\shorthandoff{>}
+
+% Formato general APA 7: Times New Roman equivalente, márgenes de
+% 2.54 cm, doble espacio y sangría de primera línea de 1.27 cm.
+\usepackage{newtxtext,newtxmath}
+\usepackage[
+  top=2.54cm, bottom=2.54cm,
+  left=2.54cm, right=2.54cm
+]{geometry}
+\usepackage{graphicx}
+\usepackage{longtable}
+\usepackage{pdflscape}
+\usepackage{multirow}
+\usepackage{float}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{statistics}
+\usetikzlibrary{babel}
+\definecolor{azulres}{HTML}{285879}
+\definecolor{ocreres}{HTML}{C38A3E}
+\usepackage{array}
+\usepackage{setspace}
+\usepackage{indentfirst}
+\usepackage{ragged2e}
+\usepackage{titlesec}
+\usepackage{tocloft}
+\usepackage{fancyhdr}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\usepackage{csquotes}
+\usepackage[
+  backend=biber,
+  style=authoryear,
+  sorting=nyt,
+  sortcites=true,
+  giveninits=true,
+  uniquename=init,
+  maxcitenames=2,
+  mincitenames=1,
+  maxbibnames=20,
+  dateabbrev=false,
+  doi=true,
+  isbn=false,
+  url=true
+]{biblatex}
+\addbibresource{referencias.bib}
+
+% Ajustes de presentación compatibles con APA 7.
+\DeclareNameAlias{sortname}{family-given}
+\setcounter{smartand}{0}
+\DefineBibliographyStrings{spanish}{and={\&}}
+\DeclareDelimFormat{finalnamedelim}{\addspace\&\space}
+\DeclareDelimFormat[cite]{finalnamedelim}{\addspace\&\space}
+\DeclareDelimFormat[textcite]{finalnamedelim}{\addspace y\space}
+\DeclareDelimFormat{nameyeardelim}{\addcomma\space}
+\DeclareDelimFormat[bib,biblist]{multinamedelim}{\addcomma\space}
+\DeclareDelimFormat[bib,biblist]{finalnamedelim}{%
+  \ifnumgreater{\value{liststop}}{2}{\finalandcomma}{}%
+  \addspace\&\space}
+\DeclareFieldFormat[article]{title}{#1\isdot}
+\DeclareFieldFormat[article]{journaltitle}{\mkbibemph{#1}}
+\DeclareFieldFormat[article]{volume}{\mkbibemph{#1}}
+\DeclareFieldFormat[article]{number}{\mkbibparens{#1}}
+\DeclareFieldFormat[article]{pages}{#1}
+\DeclareFieldFormat[article]{eid}{#1}
+\DeclareFieldFormat[thesis]{title}{\mkbibemph{#1}}
+\DeclareFieldFormat[online]{title}{\mkbibemph{#1}}
+\DeclareFieldFormat{doi}{\url{https://doi.org/#1}}
+\DeclareFieldFormat{url}{\url{#1}}
+\urlstyle{same}
+\Urlmuskip=0mu
+\setlength{\bibhang}{1.27cm}
+\renewcommand*{\finentrypunct}{}
+\AtBeginBibliography{%
+  \justifying
+  \interlinepenalty=10000%
+  \exhyphenpenalty=50%
+  \renewcommand*{\finalandcomma}{\addcomma}%
+  \DeclareDelimFormat{multinamedelim}{\addcomma\space}%
+  \DeclareDelimFormat{finalnamedelim}{%
+    \ifnumgreater{\value{liststop}}{2}{\finalandcomma}{}%
+    \addspace\&\space}}
+
+% Artículos: Autor. (Año). Título. Revista, volumen(número), páginas. DOI
+\DeclareBibliographyDriver{article}{%
+  \usebibmacro{bibindex}%
+  \usebibmacro{begentry}%
+  \printfield{usera}%
+  \setunit{\addspace}%
+  \printtext[parens]{\printdate}%
+  \newunit\newblock
+  \printfield{title}%
+  \newunit\newblock
+  \printfield{journaltitle}%
+  \setunit{\addcomma\space}%
+  \printfield{volume}%
+  \printfield{number}%
+  \iffieldundef{pages}
+    {\iffieldundef{eid}{}{\setunit{\addcomma\space}\printfield{eid}}}
+    {\setunit{\addcomma\space}\printfield{pages}}%
+  \newunit\newblock
+  \printfield{doi}%
+  \usebibmacro{finentry}\par}
+
+% Tesis: Autor. (Año). Título [Tipo de trabajo, Universidad]. URL
+\DeclareBibliographyDriver{thesis}{%
+  \usebibmacro{bibindex}%
+  \usebibmacro{begentry}%
+  \printfield{usera}%
+  \setunit{\addspace}%
+  \printtext[parens]{\printdate}%
+  \newunit\newblock
+  \printfield{title}%
+  \setunit{\addspace}%
+  \printtext[brackets]{%
+    \printfield{type}%
+    \setunit{\addcomma\space}%
+    \printlist{institution}}%
+  \printtext{.}\newline
+  \printfield{url}%
+  \usebibmacro{finentry}\par}
+
+% Recursos web: Autor. (Fecha). Título. Sitio. URL
+\DeclareBibliographyDriver{online}{%
+  \usebibmacro{bibindex}%
+  \usebibmacro{begentry}%
+  \printfield{usera}%
+  \setunit{\addspace}%
+  \printtext[parens]{\printdate}%
+  \newunit\newblock
+  \printfield{title}%
+  \iflistundef{organization}
+    {\newunit\newblock}
+    {\newunit\newblock
+     \printlist{organization}%
+     \addperiod\newline}%
+  \printfield{url}%
+  \usebibmacro{finentry}\par}
+
+\doublespacing
+\setlength{\parindent}{1.27cm}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+
+% Numeración de páginas en la esquina superior derecha.
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[R]{\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\setlength{\headheight}{15pt}
+\fancypagestyle{plain}{%
+  \fancyhf{}
+  \fancyhead[R]{\thepage}
+  \renewcommand{\headrulewidth}{0pt}%
+}
+
+% Jerarquía de encabezados adaptada a APA 7. El doble espacio ya se
+% aplica globalmente; no se duplica otra vez en los títulos.
+\titleformat{\chapter}[block]
+  {\centering\normalfont\bfseries\normalsize}
+  {Capítulo \thechapter.}
+  {0.5em}
+  {}
+\titlespacing*{\chapter}{0pt}{-0.75\baselineskip}{0.5\baselineskip}
+
+\titleformat{\section}[hang]
+  {\normalfont\bfseries\normalsize}
+  {\thesection}
+  {0.5em}
+  {}
+\titlespacing*{\section}{0pt}{\baselineskip}{0pt}
+
+\titleformat{\subsection}[hang]
+  {\normalfont\bfseries\itshape\normalsize}
+  {\thesubsection}
+  {0.5em}
+  {}
+\titlespacing*{\subsection}{0pt}{\baselineskip}{0pt}
+
+\titleformat{\subsubsection}[runin]
+  {\normalfont\bfseries\normalsize}
+  {}
+  {0pt}
+  {}
+  [.]
+\titlespacing*{\subsubsection}{1.27cm}{\baselineskip}{0.5em}
+
+\titleformat{\paragraph}[runin]
+  {\normalfont\bfseries\itshape\normalsize}
+  {}
+  {0pt}
+  {}
+  [.]
+\titlespacing*{\paragraph}{1.27cm}{\baselineskip}{0.5em}
+
+\setcounter{secnumdepth}{2}
+\setcounter{tocdepth}{2}
+
+% Presentación uniforme del índice.
+\addto\captionsspanish{\renewcommand{\contentsname}{Índice}}
+\renewcommand{\cfttoctitlefont}{\hfill\normalfont\bfseries\normalsize}
+\renewcommand{\cftaftertoctitle}{\hfill\mbox{}\par}
+\setlength{\cftbeforetoctitleskip}{-0.75\baselineskip}
+\setlength{\cftaftertoctitleskip}{0.25\baselineskip}
+\setlength{\cftbeforechapskip}{0pt}
+\renewcommand{\cftchapfont}{\normalfont}
+\renewcommand{\cftchappagefont}{\normalfont}
+
+\begin{document}
+\justifying
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+
+%  CARÁTULA
+
+\begin{titlepage}
+\thispagestyle{empty}
+\begin{center}
+{\large\bfseries UNIVERSIDAD NACIONAL JOSÉ MARÍA ARGUEDAS}\\[0.2cm]
+{\normalsize\bfseries FACULTAD DE INGENIERÍA}\\[0.1cm]
+{\normalsize\bfseries ESCUELA PROFESIONAL DE INGENIERÍA DE SISTEMAS}\\[0.8cm]
+
+\includegraphics[width=6cm]{logo.jpg}\\[0.6cm]
+
+{\normalsize\bfseries TESIS}\\[0.15cm]
+{\small PARA OPTAR EL GRADO ACADÉMICO DE INGENIERO DE SISTEMAS}\\[0.5cm]
+
+\rule{\textwidth}{1.5pt}\\[0.3cm]
+{\large\bfseries
+Impacto de la plataforma web ERP «VS» en la gestión operativa 
+de la empresa Fusión San Roque, Andahuaylas, 2026.
+}\\[0.3cm]
+\rule{\textwidth}{1.5pt}\\[1.2cm]
+
+\begin{tabular}{ll}
+  \textbf{Autores:} & Jhon Danny Silvera Rojas \\
+                     & Juan Salomon Villano Castro \\[0.5cm]
+  \textbf{Asesor:}  & Norma Lorena Catacora Flores \\
+\end{tabular}\\[2cm]
+
+\vfill
+{\normalsize Andahuaylas - Apurímac - Perú}\\[0.2cm]
+{\normalsize 2026}
+\end{center}
+\end{titlepage}
+\setcounter{page}{2}
+
+\tableofcontents
+\clearpage
+
+% CAPÍTULOS
+\input{cap01-planteamiento}
+\input{cap02-antecedentes}
+\input{cap03-marco-teorico}
+\input{cap04-hipotesis}
+\input{cap05-metodologia}
+\input{cap06-resultados}
+\input{cap06-admin}
+
+\clearpage
+\printbibliography[heading=bibintoc,title={Referencias}]
+
+% ANEXOS: después de las referencias.
+\input{anexos}
+
+\end{document}

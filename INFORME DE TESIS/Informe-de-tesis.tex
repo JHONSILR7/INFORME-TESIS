@@ -1,0 +1,105 @@
+\documentclass[12pt,a4paper]{report}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-tabla]{babel}
+\shorthandoff{>}
+\usepackage{newtxtext,newtxmath}
+\usepackage[top=2.54cm,bottom=2.54cm,left=2.54cm,right=2.54cm]{geometry}
+\usepackage{graphicx}
+\usepackage{pdfpages}
+\usepackage{longtable}
+\usepackage{booktabs}
+\usepackage{caption}
+\usepackage{pdflscape}
+\usepackage{multirow}
+\usepackage{float}
+\usepackage{array}
+\usepackage{setspace}
+\usepackage{indentfirst}
+\usepackage{ragged2e}
+\usepackage{titlesec}
+\usepackage{tocloft}
+\usepackage{fancyhdr}
+\usepackage{xurl}
+\usepackage{csquotes}
+\usepackage{etoolbox}
+\usepackage[hidelinks]{hyperref}
+\usepackage[
+  backend=biber,
+  style=authoryear,
+  sorting=nyt,
+  maxcitenames=2,
+  mincitenames=1,
+  maxbibnames=20,
+  doi=true,
+  isbn=false,
+  url=true
+]{biblatex}
+
+\addbibresource{../TESIS/referencias.bib}
+\graphicspath{{../TESIS/}}
+\makeatletter
+\def\input@path{{../TESIS/}}
+\makeatother
+\newcommand{\ignorarcapitulo}[1]{}
+\captionsetup{labelfont=bf,textfont=it,justification=raggedright,singlelinecheck=false}
+
+\doublespacing
+\setlength{\parindent}{1.27cm}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[R]{\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\setlength{\headheight}{15pt}
+\fancypagestyle{plain}{
+  \fancyhf{}
+  \fancyhead[R]{\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+
+\titleformat{\chapter}[block]
+  {\centering\normalfont\bfseries\normalsize}
+  {Capítulo \thechapter.}{0.5em}{}
+\titlespacing*{\chapter}{0pt}{-0.75\baselineskip}{0.5\baselineskip}
+\titleformat{\section}[hang]
+  {\normalfont\bfseries\normalsize}{\thesection}{0.5em}{}
+\titlespacing*{\section}{0pt}{\baselineskip}{0pt}
+\titleformat{\subsection}[hang]
+  {\normalfont\bfseries\itshape\normalsize}{\thesubsection}{0.5em}{}
+\titlespacing*{\subsection}{0pt}{\baselineskip}{0pt}
+\titleformat{\subsubsection}[runin]
+  {\normalfont\bfseries\normalsize}{}{0pt}{}[.]
+\titlespacing*{\subsubsection}{1.27cm}{\baselineskip}{0.5em}
+\titleformat{\paragraph}[runin]
+  {\normalfont\bfseries\itshape\normalsize}{}{0pt}{}[.]
+\titlespacing*{\paragraph}{1.27cm}{\baselineskip}{0.5em}
+
+\setcounter{secnumdepth}{2}
+\setcounter{tocdepth}{2}
+\addto\captionsspanish{\renewcommand{\contentsname}{Índice}}
+\renewcommand{\cfttoctitlefont}{\hfill\normalfont\bfseries\normalsize}
+\renewcommand{\cftaftertoctitle}{\hfill\mbox{}\par}
+\setlength{\cftbeforechapskip}{0pt}
+\renewcommand{\cftchapfont}{\normalfont}
+\renewcommand{\cftchappagefont}{\normalfont}
+
+\begin{document}
+\justifying
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+
+\input{preliminares}
+
+\pagenumbering{arabic}
+\input{introduccion}
+\input{cap01-problema}
+\input{cap02-marco-teorico}
+\input{cap03-metodologia}
+\input{cap04-resultados}
+\input{cierre}
+
+\end{document}

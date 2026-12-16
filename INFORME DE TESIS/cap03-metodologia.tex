@@ -1,0 +1,98 @@
+\chapter{Metodología}
+
+\section{Tipo de investigación}
+
+La investigación fue aplicada porque utilizó conocimientos de ingeniería de sistemas para atender una necesidad concreta de Fusión San Roque mediante la plataforma web ERP VS. Se trabajó con enfoque cuantitativo, ya que los cambios se midieron con tiempos, cantidades, porcentajes y diferencias monetarias. Esta forma de medición permite comparar los resultados obtenidos antes y después de una intervención \parencite{hernandezMendoza2018}.
+
+\section{Nivel de investigación}
+
+El nivel fue explicativo. Se buscó conocer el efecto producido después de incorporar ERP VS en la gestión de pedidos, inventarios, producción y cajas. La interpretación se limitó a la empresa y al periodo estudiado, pues la ausencia de un grupo de control no permite descartar por completo otros hechos ocurridos entre ambas mediciones.
+
+\section{Diseño de investigación}
+
+Se aplicó un diseño preexperimental con un solo grupo y dos momentos de medición:
+\[
+O_1\quad X\quad O_2.
+\]
+$O_1$ correspondió a la preprueba, $X$ al uso de ERP VS y $O_2$ a la posprueba. Los diseños con medición anterior y posterior permiten observar el cambio, aunque ofrecen menos control que los diseños que incluyen un grupo comparable \parencite{nianogoEtAl2023}.
+
+La preprueba se realizó del 12 al 16 de agosto de 2026. La posprueba se aplicó del 8 al 12 de diciembre del mismo año. Las fechas de la segunda medición respondieron al escenario de la práctica académica y se mantuvieron los mismos campos, unidades y reglas de cálculo.
+
+\subsection{Procedimiento}
+
+\begin{enumerate}
+  \item Se aplicó el piloto el 5 y el 8 de agosto de 2026.
+  \item Se registró la preprueba del 12 al 16 de agosto.
+  \item Se implementó ERP VS y se conservaron separados los registros anteriores y posteriores.
+  \item Se aplicó la posprueba del 8 al 12 de diciembre.
+  \item Se revisaron códigos, fechas, horas, cantidades y montos. Después se preparó la base de datos y se realizaron los cálculos estadísticos.
+\end{enumerate}
+
+\section{Población, muestra y muestreo}
+
+\subsection{Población}
+
+La población estuvo formada por las operaciones de pedidos, inventarios, producción y cajas de las sedes participantes de Fusión San Roque durante los periodos de medición de 2026. Las unidades analizadas fueron los pedidos, los productos contados, las consultas de existencias, las líneas del consolidado de producción y los cierres de caja.
+
+\subsection{Muestra}
+
+El tamaño se estableció antes de la recolección definitiva. El piloto incluyó 15 pedidos y 10 consultas, con medias de 117,80 s y 139,00 s y desviaciones estándar de 24,14 s y 53,56 s. Con 95\,\% de confianza y márgenes de $\pm10$ s para pedidos y $\pm20$ s para consultas, se determinaron 25 pedidos y 30 consultas por periodo. El uso de la variabilidad observada en un piloto permite estimar una cantidad de casos acorde con la precisión esperada \parencite{ranganathanEtAl2024}.
+
+Para stock se evaluaron los mismos 10 insumos y 10 productos terminados en los dos momentos. En producción se revisaron 10 consolidaciones por periodo y se verificaron 15 líneas de un consolidado representativo. En cajas se incluyeron 10 cierres por periodo. No hubo datos faltantes.
+
+\begingroup\singlespacing\small
+\begin{longtable}{@{}>{\RaggedRight\arraybackslash}p{5.2cm}cc>{\RaggedRight\arraybackslash}p{4.4cm}@{}}
+\caption{Muestra aplicada por periodo}\label{tab:muestra-informe}\\
+\toprule
+\textbf{Operación} & \textbf{Preprueba} & \textbf{Posprueba} & \textbf{Selección}\\ \midrule
+\endfirsthead
+\toprule
+\textbf{Operación} & \textbf{Preprueba} & \textbf{Posprueba} & \textbf{Selección}\\ \midrule
+\endhead
+\bottomrule
+\endfoot
+Pedidos & 25 & 25 & Cantidad calculada con el piloto\\
+Productos de stock & 20 & 20 & Mismos productos en ambos periodos\\
+Consultas de existencias & 30 & 30 & Cantidad calculada con el piloto\\
+Consolidados de producción & 10 & 10 & Operaciones de cinco jornadas\\
+Cierres de caja & 10 & 10 & Operaciones de cinco jornadas\\
+\end{longtable}
+\endgroup
+
+\subsection{Muestreo}
+
+Se utilizó muestreo no probabilístico. Los pedidos y las consultas se registraron durante las jornadas previstas hasta completar la cantidad calculada. Los productos de stock se eligieron por cuotas, manteniendo los mismos elementos en las dos mediciones. En producción y cajas se tomaron las 10 operaciones disponibles en las cinco jornadas representadas para cada periodo.
+
+\section{Técnicas e instrumentos de recolección de datos}
+
+\subsection{Técnicas}
+
+Se aplicaron la observación directa y la revisión documental. La observación permitió registrar las horas de inicio y fin. La revisión documental permitió comparar pedidos, conteos, consolidados y cierres con sus valores de respaldo.
+
+\subsection{Instrumentos}
+
+Se utilizaron cuatro fichas para la gestión operativa: VD-1 para pedidos; VD-2A y VD-2B para stock y consultas; VD-3 para producción; y VD-4 para cierres de caja. Cada operación tuvo un código. Las fichas utilizadas se presentan en los anexos.
+
+\subsection{Validez de los instrumentos}
+
+La correspondencia de las fichas se revisó con la matriz de operacionalización. Cada campo responde a uno de los ocho indicadores de la variable dependiente. El piloto permitió comprobar que las horas, cantidades, estados y montos podían registrarse con las mismas reglas en ambos periodos. No se calculó consistencia interna porque las fichas no forman una escala de opiniones: cada indicador se obtiene de una medida directa o de una comparación documental.
+
+\section{Técnicas de procesamiento y análisis de datos}
+
+Para esta práctica académica se trabajó con datos simulados que representan operaciones de pedidos, inventarios, producción y cajas. La duración se calculó restando la hora inicial de la hora final. Las consultas se expresaron en milisegundos y los demás tiempos en segundos. Los porcentajes conservaron el número de casos favorables y el total evaluado.
+
+Para los tiempos y las diferencias monetarias se calcularon cantidad de casos, media, desviación estándar, mediana, mínimo y máximo. Para los resultados correctos se calcularon frecuencias y porcentajes. El cambio se expresó como valor de la posprueba menos el valor de la preprueba.
+
+La normalidad de los datos numéricos se revisó con Shapiro--Wilk. Un valor de $p$ mayor que 0,05 indicó que no había evidencia suficiente para rechazar la normalidad; esta prueba es adecuada para muestras pequeñas \parencite{ghasemiZahediasl2012}. La igualdad de varianzas se examinó con Levene.
+
+Cuando los datos numéricos de dos grupos independientes fueron compatibles con normalidad pero sus varianzas resultaron distintas se utilizó la prueba $t$ de Welch, que no exige igualdad de varianzas \parencite{delacreEtAl2017}. Esta prueba se aplicó a los cuatro indicadores principales de tiempo y, de forma complementaria, a la diferencia absoluta de caja. Para dos porcentajes de grupos distintos se empleó Fisher exacta. Para el stock y las líneas de producción se usó McNemar exacta porque se revisaron los mismos productos antes y después \parencite{fagerlandEtAl2013}.
+
+Los cálculos se realizaron con procedimientos equivalentes a los usados por los programas estadísticos para obtener descriptivos, Shapiro--Wilk, Levene y los contrastes seleccionados. Las fichas con los datos y la evidencia utilizada se presentan en los anexos.
+
+\section{Descripción de la prueba de hipótesis}
+
+Se definió como indicador principal el tiempo de ciclo de cada proceso: tiempo promedio de registro y envío para pedidos, tiempo promedio de consulta para inventarios, tiempo promedio de consolidación para producción y tiempo promedio de elaboración del cierre para cajas. Esta selección responde al mecanismo directo de la plataforma, que centraliza información y automatiza tareas operativas. Los indicadores de exactitud y diferencias se consideraron secundarios y se utilizaron como evidencia complementaria.
+
+Para cada indicador principal se planteó una hipótesis nula, que representa ausencia de diferencia entre la preprueba y la posprueba, y una hipótesis alterna, que representa una diferencia. Las pruebas fueron bilaterales. Para mantener un nivel global de significancia de 5\,\% entre las cuatro hipótesis específicas se aplicó Bonferroni: $\alpha=0,05/4=0,0125$ \parencite{ungerEtAl2025}. Los indicadores secundarios se interpretaron con $\alpha=0,05$, sin carácter confirmatorio.
+
+La regla de decisión fue rechazar la hipótesis nula de un indicador principal cuando la prueba fuera válida y $p\leq0,0125$; cuando $p>0,0125$, no se rechazó. No rechazar una hipótesis nula se interpretó como falta de evidencia suficiente y no como demostración de ausencia de efecto. La hipótesis nula general se rechazó si al menos un indicador principal con prueba válida cumplía el criterio preespecificado; no se calculó otro valor $p$ para la hipótesis general. Los resultados se interpretaron junto con la magnitud del cambio y las limitaciones del diseño preexperimental.

@@ -1,0 +1,29 @@
+\documentclass[border=8pt]{standalone}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext,newtxmath}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\definecolor{azul}{HTML}{285879}
+\definecolor{verde}{HTML}{5B8A72}
+\definecolor{ocre}{HTML}{C38A3E}
+\begin{document}
+\begin{minipage}{16cm}\centering
+{\small\textbf{10 pedidos observados}}\par\medskip
+\begin{tikzpicture}
+\begin{axis}[xbar,width=10.4cm,height=8.1cm,
+xmin=0,xmax=42.0,ymin=-0.7,ymax=9.7,y dir=reverse,
+ytick={0,1,2,3,4,5,6,7,8,9},
+yticklabels={{PED-01},{PED-02},{PED-03},{PED-04},{PED-05},{PED-06},{PED-07},{PED-08},{PED-09},{PED-10}},
+xlabel={min},axis lines=left,xmajorgrids=true,
+grid style={gray!20},tick label style={font=\small},
+legend style={at={(0.5,0)},yshift=-40pt,anchor=north,legend columns=-1,draw=none,font=\small},legend image code/.code={\draw[#1] (0cm,-0.08cm) rectangle (0.25cm,0.08cm);},
+nodes near coords,nodes near coords style={font=\scriptsize,/pgf/number format/.cd,fixed,precision=2,use comma},
+bar width=5pt]
+\addplot[fill=azul,draw=none] coordinates {(4.00000000,0) (5.00000000,1) (7.00000000,2) (4.00000000,3) (6.00000000,4) (5.00000000,5) (8.00000000,6) (4.00000000,7) (5.00000000,8) (6.00000000,9)};
+\addlegendentry{Registro}
+\addplot[fill=verde,draw=none] coordinates {(19.00000000,0) (24.00000000,1) (31.00000000,2) (22.00000000,3) (28.00000000,4) (26.00000000,5) (35.00000000,6) (20.00000000,7) (23.00000000,8) (29.00000000,9)};
+\addlegendentry{Atención total}
+\end{axis}\end{tikzpicture}\par\vspace{1.0cm}
+\end{minipage}
+\end{document}

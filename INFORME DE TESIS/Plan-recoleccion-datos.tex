@@ -1,0 +1,206 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-tabla]{babel}
+\usepackage{newtxtext,newtxmath}
+\usepackage[top=2.3cm,bottom=2.3cm,left=2.5cm,right=2.5cm]{geometry}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{setspace}
+\usepackage{ragged2e}
+\usepackage{fancyhdr}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{azul}{HTML}{254F73}
+\definecolor{gris}{HTML}{F1F4F6}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\emergencystretch}{3em}
+\onehalfspacing
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{Plan de recolección de datos}
+\fancyhead[R]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\setlength{\headheight}{15pt}
+
+\newcommand{\formula}[2]{%
+  \begin{center}
+  \fcolorbox{azul}{gris}{\parbox{0.9\linewidth}{%
+    \textbf{Fórmula}\par
+    \centering #1\par
+    \raggedright\textbf{En palabras:} #2}}
+  \end{center}}
+
+\begin{document}
+
+\begin{center}
+{\Large\bfseries\color{azul} Plan simplificado de recolección de datos}\par\vspace{0.3cm}
+{\large Plataforma web ERP VS y gestión operativa}\par\vspace{0.2cm}
+{\normalsize Sede principal de Fusión San Roque}
+\end{center}
+
+\vspace{0.4cm}
+
+Este documento resume cómo se recogerán los datos de pedidos, inventarios, producción y cajas. Cada dimensión se evaluará de acuerdo con sus propios indicadores. Por eso, no todas necesitan la misma cantidad de días ni el mismo número de registros.
+
+\section{Gestión de pedidos}
+
+\textbf{Forma de recolección}
+
+\begin{itemize}
+  \item Pretest: tres días con demanda baja, media y alta.
+  \item Postest: los mismos días de la semana y horarios.
+  \item Cantidad mínima propuesta: 10 pedidos por día.
+  \item Total: 30 pedidos antes y 30 pedidos después.
+  \item Si es posible, se registrarán todos los pedidos de cada jornada.
+\end{itemize}
+
+\textbf{Datos necesarios:} hora de recepción, hora de entrega, entrega correcta y presencia de problemas.
+
+\subsection*{Tiempo promedio de atención}
+
+\formula{$\displaystyle \text{Tiempo promedio}=\frac{\text{Suma de minutos de atención}}{\text{Pedidos terminados}}$}{Se suman los minutos empleados en todos los pedidos terminados y el resultado se divide entre la cantidad de pedidos.}
+
+\textbf{Ejemplo:} 300 minutos entre 10 pedidos = 30 minutos por pedido.
+
+\subsection*{Pedidos entregados correctamente}
+
+\formula{$\displaystyle \text{Pedidos correctos (\%)}=\frac{\text{Pedidos correctos}}{\text{Pedidos evaluados}}\times100$}{Se divide la cantidad de pedidos entregados correctamente entre todos los pedidos que pudieron comprobarse.}
+
+\textbf{Ejemplo:} 8 pedidos correctos entre 10 pedidos, multiplicado por 100, da 80\,\%.
+
+\subsection*{Pedidos con problemas}
+
+\formula{$\displaystyle \text{Pedidos con problemas (\%)}=\frac{\text{Pedidos con problemas}}{\text{Pedidos evaluados}}\times100$}{Se divide la cantidad de pedidos que tuvieron algún problema entre todos los pedidos evaluados.}
+
+\textbf{Ejemplo:} 2 pedidos con problemas entre 10 pedidos, multiplicado por 100, da 20\,\%.
+
+\section{Gestión de inventarios}
+
+\textbf{Forma de recolección}
+
+\begin{itemize}
+  \item Un conteo físico durante el pretest.
+  \item Un conteo físico durante el postest.
+  \item Se usarán los mismos productos, horario y condiciones.
+  \item Se contará antes de abrir, recibir productos o efectuar movimientos.
+  \item Se revisarán las solicitudes del último ciclo de abastecimiento.
+  \item Se revisará el último movimiento de cada producto contado que tenga movimiento.
+\end{itemize}
+
+\subsection*{Productos con stock correcto}
+
+\formula{$\displaystyle \text{Stock correcto (\%)}=\frac{\text{Productos cuyo stock físico coincide con el registro}}{\text{Productos contados}}\times100$}{Se compara la cantidad física con la cantidad registrada. Después se divide el número de coincidencias entre todos los productos contados.}
+
+\textbf{Ejemplo:} 45 productos correctos entre 50 productos, multiplicado por 100, da 90\,\%.
+
+\subsection*{Solicitudes con falta de stock}
+
+\formula{$\displaystyle \text{Solicitudes con falta (\%)}=\frac{\text{Solicitudes no atendidas por falta de stock}}{\text{Solicitudes evaluadas}}\times100$}{Se cuentan las solicitudes que no pudieron atenderse completamente por falta de existencias y se dividen entre todas las solicitudes revisadas.}
+
+\textbf{Ejemplo:} 3 solicitudes con falta entre 15 solicitudes, multiplicado por 100, da 20\,\%.
+
+\subsection*{Movimientos con registro completo}
+
+Un movimiento se considera completo cuando contiene cantidad, fecha y motivo o documento.
+
+\formula{$\displaystyle \text{Movimientos completos (\%)}=\frac{\text{Movimientos con cantidad, fecha y motivo}}{\text{Movimientos evaluados}}\times100$}{Se cuentan los movimientos que tienen los tres datos requeridos y se dividen entre todos los movimientos revisados.}
+
+\textbf{Ejemplo:} 42 movimientos completos entre 50 movimientos, multiplicado por 100, da 84\,\%.
+
+\section{Gestión de producción}
+
+\textbf{Forma de recolección}
+
+\begin{itemize}
+  \item Se revisará un ciclo completo de producción en el pretest.
+  \item Se revisará un ciclo equivalente en el postest.
+  \item Se incluirán todas las órdenes del ciclo y todas sus etapas.
+  \item Si la empresa no trabaja por ciclos, se usarán los mismos tres días seleccionados para pedidos.
+\end{itemize}
+
+\textbf{Datos necesarios:} código, fecha requerida, estado de la orden, etapas esperadas y etapas realizadas.
+
+\subsection*{Órdenes completadas}
+
+\formula{$\displaystyle \text{Órdenes completadas (\%)}=\frac{\text{Órdenes completadas}}{\text{Órdenes evaluadas}}\times100$}{Se divide la cantidad de órdenes que terminaron correctamente entre todas las órdenes revisadas.}
+
+\textbf{Ejemplo:} 18 órdenes completadas entre 20 órdenes, multiplicado por 100, da 90\,\%.
+
+\subsection*{Órdenes vencidas y pendientes}
+
+Una orden es vencida y pendiente cuando pasó su fecha requerida y todavía no aparece como completada.
+
+\formula{$\displaystyle \text{Órdenes vencidas (\%)}=\frac{\text{Órdenes vencidas que siguen pendientes}}{\text{Órdenes evaluadas}}\times100$}{Se cuentan las órdenes que pasaron su fecha y continúan pendientes. Luego se dividen entre todas las órdenes revisadas.}
+
+\textbf{Ejemplo:} 4 órdenes vencidas entre 20 órdenes, multiplicado por 100, da 20\,\%.
+
+\subsection*{Etapas realizadas en el orden correcto}
+
+\formula{$\displaystyle \text{Etapas correctas (\%)}=\frac{\text{Etapas realizadas en la posición esperada}}{\text{Etapas evaluadas}}\times100$}{Se compara la posición realizada de cada etapa con la posición que debía tener dentro de la orden.}
+
+\textbf{Ejemplo:} 72 etapas correctas entre 80 etapas, multiplicado por 100, da 90\,\%.
+
+\section{Gestión de cajas}
+
+\textbf{Forma de recolección}
+
+\begin{itemize}
+  \item Se revisarán todos los cierres generados durante los tres días seleccionados para pedidos.
+  \item Los datos se obtendrán de documentos o reportes; no se necesita una visita adicional.
+  \item Si existen menos de 10 cierres, se completará la revisión con cierres anteriores del mismo turno y días similares.
+\end{itemize}
+
+\textbf{Datos necesarios:} monto esperado, monto contado, hora de cierre y hora de recepción en tesorería.
+
+\subsection*{Diferencia de cada cierre}
+
+\formula{$\displaystyle \text{Diferencia}=\left|\text{Monto esperado}-\text{Monto contado}\right|$}{Se resta el monto contado del monto esperado. Se usa el valor absoluto para que la diferencia siempre aparezca como una cantidad positiva.}
+
+\textbf{Ejemplo:} si se esperaban S/ 500 y se contaron S/ 495, la diferencia es S/ 5.
+
+\subsection*{Diferencia promedio de caja}
+
+\formula{$\displaystyle \text{Diferencia promedio}=\frac{\text{Suma de las diferencias}}{\text{Cierres evaluados}}$}{Se suman las diferencias de todos los cierres y el resultado se divide entre la cantidad de cierres.}
+
+\textbf{Ejemplo:} diferencias de S/ 5, S/ 0, S/ 3 y S/ 2 suman S/ 10. S/ 10 entre 4 cierres da S/ 2,50.
+
+\subsection*{Cierres sin diferencias}
+
+\formula{$\displaystyle \text{Cierres sin diferencias (\%)}=\frac{\text{Cierres con diferencia de S/ 0}}{\text{Cierres evaluados}}\times100$}{Se cuentan los cierres donde el monto esperado y el monto contado coinciden. Después se dividen entre todos los cierres revisados.}
+
+\textbf{Ejemplo:} 8 cierres sin diferencia entre 10 cierres, multiplicado por 100, da 80\,\%.
+
+\subsection*{Tiempo de entrega a tesorería}
+
+Primero se obtiene el tiempo de cada cierre:
+
+\formula{$\displaystyle \text{Tiempo de entrega}=\text{Hora de recepción}-\text{Hora de cierre}$}{Se cuentan los minutos que transcurrieron desde el cierre hasta que tesorería confirmó la recepción.}
+
+Después se calcula el promedio:
+
+\formula{$\displaystyle \text{Tiempo promedio}=\frac{\text{Suma de minutos de entrega}}{\text{Cierres con ambas horas}}$}{Solo se utilizan los cierres que tienen hora de cierre y hora de recepción.}
+
+\textbf{Ejemplo:} 300 minutos acumulados entre 10 cierres da un promedio de 30 minutos.
+
+\section{Resumen del plan}
+
+\begingroup
+\singlespacing
+\renewcommand{\arraystretch}{1.25}
+\begin{longtable}{|>{\RaggedRight\arraybackslash}p{3cm}|>{\RaggedRight\arraybackslash}p{10.8cm}|}
+\hline
+\textbf{Dimensión} & \textbf{Recolección propuesta}\\ \hline
+Pedidos & Tres días antes y tres después: demanda baja, media y alta. Mínimo de 10 pedidos por día.\\ \hline
+Inventarios & Un conteo antes y otro después. Se cuentan los mismos productos y se revisan solicitudes y movimientos relacionados.\\ \hline
+Producción & Todas las órdenes y etapas de un ciclo completo antes y otro ciclo equivalente después.\\ \hline
+Cajas & Todos los cierres de los tres días de pedidos. Se recomienda disponer de al menos 10 cierres por periodo.\\ \hline
+\end{longtable}
+\endgroup
+
+\textbf{Criterio general:} cada dimensión se recolecta según la naturaleza de sus indicadores. No es necesario usar la misma cantidad de días ni el mismo número de registros en las cuatro dimensiones.
+
+\end{document}

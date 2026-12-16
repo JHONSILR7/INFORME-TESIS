@@ -1,0 +1,20 @@
+% Reglas comunes de las ocho fichas.
+\begingroup\singlespacing
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.15}
+\begin{longtable}{|>{\RaggedRight\arraybackslash}p{.18\linewidth}|>{\RaggedRight\arraybackslash}p{.52\linewidth}|>{\RaggedRight\arraybackslash}p{.24\linewidth}|}
+\hline
+\textbf{Código o regla} & \textbf{Significado} & \textbf{Ejemplo} \\\hline\endfirsthead
+\hline\textbf{Código o regla} & \textbf{Significado} & \textbf{Ejemplo} \\\hline\endhead
+S & Sí: la condición se comprobó y se cumple. & Stock sistema = stock físico: S. \\\hline
+N & No: la condición se comprobó y no se cumple. Permanece en el denominador evaluable. & Cantidad entregada distinta: N. \\\hline
+NE & No evaluable por falta de evidencia. No equivale a cero ni a cumplimiento; se excluye del denominador y se informa aparte. & No existe documento de respaldo: NE. \\\hline
+F/H & Fecha y hora completas: dd/mm/aaaa hh:mm:ss. & 22/10/2026 23:50:15. \\\hline
+Código e ID & Use códigos únicos, sin nombres personales. La evidencia es el código del documento, captura o fotografía de respaldo. & VD1-A-S1-001; DOC-001. \\\hline
+Una fila = un caso & Registre cada requisito, prueba u operación una sola vez en el bloque correspondiente. & Un pedido ocupa una fila. \\\hline
+Registro en papel & Llene primero la ficha impresa con letra clara. Después copie cada fila en la hoja Excel del mismo código. Conserve ambos documentos. & VD-1 en papel pasa a VD-1 Pedidos en Excel. \\\hline
+VI & Se aplica en desarrollo o aceptación sobre una versión identificada. No se clasifica como Antes/Después. & Versión 1.0. \\\hline
+VD & Complete Etapa y Sede. Analice Antes y Después por separado. & Antes, Sede 1. \\\hline
+Columnas verdes & Son cálculos automáticos del Excel. No aparecen para llenado en papel y no deben editarse al transcribir. & Las dos F/H producen minutos. \\\hline
+Promedios & Sume resultados válidos y divida entre el número de casos válidos. No convierta pendientes o NE en cero. & Promedio de tres tiempos válidos. \\\hline
+\end{longtable}
+\endgroup

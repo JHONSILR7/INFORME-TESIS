@@ -1,0 +1,117 @@
+\chapter{Marco teórico}
+
+\section{Antecedentes de la investigación}
+
+\subsection{Antecedentes internacionales}
+
+\textcite{leeEtAl2024} estudiaron la relación entre la transformación digital y la productividad de empresas del sector restaurantes. Encontraron una relación favorable cuando la tecnología se usó en la atención y en las tareas internas. Su aporte fue mostrar la importancia de trabajar ambos grupos de procesos de forma conjunta. Sus resultados no demostraron un efecto de ERP VS en Fusión San Roque.
+
+\textcite{joPark2023} estudiaron los factores relacionados con la satisfacción de 234 usuarios de un ERP. La facilidad de uso, la estabilidad, el soporte y la participación estuvieron relacionados con una mayor satisfacción. Este antecedente orientó la revisión de la calidad de ERP VS, pero no reemplazó las pruebas objetivas del sistema.
+
+\textcite{ultrerasEtAl2024} evaluaron la relación entre el uso de ERP y la gestión en empresas mexicanas. Los participantes valoraron la integración de módulos, la facilidad de uso y el acceso a información actualizada. El estudio mostró que un ERP debe responder a las necesidades de cada empresa.
+
+\subsection{Antecedentes nacionales}
+
+\textcite{davilaValladares2024} estudiaron la relación entre un ERP y la gestión administrativa de una empresa peruana. Encontraron una relación positiva, pero trabajaron con opiniones de ocho empleados. Por eso, su resultado no sustituyó la medición de operaciones realizada en esta investigación.
+
+\textcite{cordovaGil2023} aplicaron 5S y herramientas digitales en un restaurante de Lima. Informaron una mejora de 14,52\,\% en la productividad y una reducción del tiempo de entrega. Debido a que aplicaron varias acciones juntas, no fue posible atribuir todo el cambio al sistema digital.
+
+\textcite{orozco2024} y \textcite{marroquinValverde2023} estudiaron aplicaciones web para apoyar la gestión de pedidos. Sus trabajos respaldaron el uso de indicadores de tiempo y atención, aunque sus resultados no se trasladaron de forma automática a Fusión San Roque.
+
+Los antecedentes sirvieron para definir la integración, la calidad del sistema y la medición de operaciones. Ninguno evaluó el mismo sistema, la misma empresa y las cuatro dimensiones elegidas.
+
+\section{Bases teóricas}
+
+\subsection{Variable independiente: plataforma web ERP VS}
+
+ERP VS es una plataforma web que integra datos de pedidos, inventarios, producción y cajas. Su estructura permite relacionar la información de varias áreas y evitar registros separados. Un ERP reúne procesos de una organización en módulos que comparten una misma base de datos \parencite{ultrerasEtAl2024,joPark2023}.
+
+La plataforma fue desarrollada con Go para el servidor, PostgreSQL para la base de datos y Next.js para la parte visual. La comunicación entre la interfaz y el servidor se realizó mediante servicios web. Postman y Visual Studio Code se usaron como herramientas de desarrollo y prueba.
+
+RUP fue seleccionado para ordenar el desarrollo en cuatro fases: inicio, elaboración, construcción y transición \parencite{prihartonoUtami2023}. ERP VS se utilizó durante el postest para los procesos operativos evaluados. La medición de su calidad técnica se mantuvo separada de la comparación de la gestión operativa.
+
+La calidad de ERP VS se organizó en cuatro dimensiones, tomando ISO/IEC 25010:2023 como referencia conceptual \parencite{isoIec25010_2023}:
+
+\begin{itemize}
+  \item \textbf{Adecuación funcional:} correspondencia entre las funciones requeridas y las funciones implementadas.
+  \item \textbf{Eficiencia de desempeño:} tiempo de respuesta de las operaciones principales.
+  \item \textbf{Fiabilidad:} capacidad de completar transacciones sin pérdida ni duplicación de datos.
+  \item \textbf{Seguridad:} aplicación de permisos y bloqueo de accesos no autorizados.
+\end{itemize}
+
+Se definieron ocho indicadores para estas dimensiones. No fueron calculados porque no se encontró una versión evaluada con resultados completos de pruebas funcionales, rendimiento, fiabilidad y seguridad.
+
+\subsection{Variable dependiente: gestión operativa}
+
+La gestión operativa comprende las actividades diarias mediante las cuales una empresa organiza sus recursos y entrega productos o servicios. En el estudio se delimitó a cuatro dimensiones: pedidos, inventarios, producción y cajas \parencite{morilloZavaleta2023,leeEtAl2024}.
+
+\paragraph{Gestión de pedidos}
+Comprende el registro de la solicitud, su envío al área responsable y la verificación de la entrega. Se definieron como indicadores el tiempo promedio de registro y envío y el porcentaje de pedidos entregados correctamente.
+
+\paragraph{Gestión de inventarios}
+Comprende los conteos y la consulta de existencias disponibles. Se definieron como indicadores el porcentaje de productos con stock correcto y el tiempo promedio de consulta de existencias.
+
+\paragraph{Gestión de producción}
+Comprende la integración de los requerimientos enviados por las sedes. Se definieron como indicadores el tiempo promedio de consolidación y el porcentaje de requerimientos consolidados correctamente.
+
+\paragraph{Gestión de cajas}
+Comprende la preparación y verificación del cierre de cada turno. Se definieron como indicadores el tiempo promedio de elaboración del cierre y la diferencia promedio absoluta de caja.
+
+\section{Definición de términos}
+
+\textbf{Comanda digital:} registro electrónico de los productos solicitados, cantidades, observaciones, hora y estado de atención.
+
+\textbf{Error operativo:} dato o acción que no coincide con lo esperado durante una tarea.
+
+\textbf{Impacto de la plataforma:} cambio observado entre los indicadores anteriores y posteriores al uso de ERP VS.
+
+\textbf{Incidencia operativa:} problema que detiene, retrasa o cambia una operación.
+
+\textbf{Quiebre de stock:} situación en la que la cantidad disponible no alcanza para atender una solicitud.
+
+\textbf{Tiempo de ciclo:} tiempo transcurrido desde el inicio hasta el final de una operación.
+
+\section{Formulación de hipótesis}
+
+\subsection{Hipótesis general}
+La plataforma web ERP VS impacta significativamente en la gestión operativa de la empresa Fusión San Roque, Andahuaylas, en 2026.
+
+\subsection{Hipótesis específicas}
+
+\textbf{HE1:} La plataforma web ERP VS impacta significativamente en la gestión de pedidos de la empresa Fusión San Roque, Andahuaylas, en el año 2026.
+
+\textbf{HE2:} La plataforma web ERP VS impacta significativamente en la gestión de inventarios de la empresa Fusión San Roque, Andahuaylas, en el año 2026.
+
+\textbf{HE3:} La plataforma web ERP VS impacta significativamente en la gestión de producción de la empresa Fusión San Roque, Andahuaylas, en el año 2026.
+
+\textbf{HE4:} La plataforma web ERP VS impacta significativamente en la gestión de cajas de la empresa Fusión San Roque, Andahuaylas, en el año 2026.
+
+\section{Identificación de variables}
+
+La variable independiente es la plataforma web ERP VS. La variable dependiente es la gestión operativa, delimitada a pedidos, inventarios, producción y cajas.
+
+\section{Definición operativa de variables e indicadores}
+
+Las variables se organizaron en ocho dimensiones y 16 indicadores: ocho para ERP VS y ocho para la gestión operativa. Todos los indicadores tienen escala de razón.
+
+\begingroup\singlespacing\small
+\begin{longtable}{@{}>{\RaggedRight\arraybackslash}p{3.5cm}>{\RaggedRight\arraybackslash}p{4cm}>{\RaggedRight\arraybackslash}p{7cm}@{}}
+\caption{Variables, dimensiones e indicadores}\\
+\toprule
+\textbf{Variable} & \textbf{Dimensión} & \textbf{Indicador}\\ \midrule
+\endfirsthead
+\toprule
+\textbf{Variable} & \textbf{Dimensión} & \textbf{Indicador}\\ \midrule
+\endhead
+\bottomrule
+\endfoot
+ERP VS & Adecuación funcional & Funciones requeridas implementadas; pruebas funcionales aprobadas.\\
+ERP VS & Eficiencia de desempeño & Tiempo de respuesta; solicitudes respondidas dentro del tiempo esperado.\\
+ERP VS & Fiabilidad & Transacciones sin errores; comprobantes aceptados por SUNAT.\\
+ERP VS & Seguridad & Permisos aplicados correctamente; accesos no autorizados bloqueados.\\
+Gestión operativa & Pedidos & Tiempo promedio de registro y envío; pedidos entregados correctamente.\\
+Gestión operativa & Inventarios & Productos con stock correcto; tiempo promedio de consulta de existencias.\\
+Gestión operativa & Producción & Tiempo promedio de consolidación; requerimientos consolidados correctamente.\\
+Gestión operativa & Cajas & Tiempo promedio de elaboración del cierre; diferencia promedio absoluta de caja.\\
+\end{longtable}
+\endgroup

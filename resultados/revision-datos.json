@@ -1,0 +1,95 @@
+{
+  "archivo": "Villano_Castro_Silvera_Rojas.xlsx",
+  "sha256": "8cb89ef693be4346f0047592be18b2cc273e1b89892f27044cd7caf0e4b80d99",
+  "registros_por_bloque": {
+    "VD1_Pedidos": 10,
+    "VD2A_Movimientos": 8,
+    "VD2B_Conteos": 10,
+    "VD2C_Requerimientos": 6,
+    "VD3A_Consolidaciones": 3,
+    "VD3B_Lotes": 5,
+    "VD3C_Ordenes": 5,
+    "VD3D_Insumos": 10,
+    "VD4A_Cierres": 1,
+    "VD4B_Movimientos": 10,
+    "VD4C_Reportes": 2,
+    "VD5A_Planilla": 1,
+    "VD5B_Liquidaciones": 8
+  },
+  "comprobaciones": 95,
+  "series_tiempo_minutos": {
+    "VD1_PedidosP": [
+      4.0,
+      5.0,
+      7.0,
+      4.0,
+      6.0,
+      5.0,
+      8.0,
+      4.0,
+      5.0,
+      6.0
+    ],
+    "VD1_PedidosQ": [
+      19.0,
+      24.0,
+      31.0,
+      22.0,
+      28.0,
+      26.0,
+      35.0,
+      20.0,
+      23.0,
+      29.0
+    ],
+    "VD2A_MovimientosT": [
+      12.0,
+      18.0,
+      9.0,
+      15.0,
+      7.0,
+      21.0,
+      26.0,
+      14.0
+    ],
+    "VD3A_ConsolidacionesM": [
+      27.0,
+      36.0,
+      24.0
+    ],
+    "VD3B_LotesO": [
+      65.0,
+      80.0,
+      95.0,
+      145.0,
+      75.0
+    ],
+    "VD4A_CierresP": [
+      35.0
+    ],
+    "VD4C_ReportesM": [
+      22.0,
+      22.0
+    ],
+    "VD5A_PlanillaO": [
+      220.0
+    ],
+    "VD5B_LiquidacionesW": [
+      8.0,
+      7.0,
+      9.0,
+      6.0,
+      10.0,
+      8.0,
+      7.0,
+      9.0
+    ]
+  },
+  "observaciones_revision": [
+    "Numeración: el documento principal actual tiene Metodología en el capítulo V. Este borrador usa provisionalmente V para Resultados por la indicación del usuario y permanece separado; la estructura final deberá resolverse antes de integrarlo.",
+    "La hoja RESUMEN del Excel tiene rangos fijos que terminan en las filas actuales. Agregar el postest fuera de esos rangos dejaría registros sin incluir; deberá ampliarse la copia de trabajo o usarse una base de análisis que lea todas las filas.",
+    "En liquidaciones, varias celdas de neto emitido, neto recalculado y pago verificado contienen fórmulas derivadas de los mismos importes de entrada. Los porcentajes describen la consistencia interna del libro; la comprobación documental independiente sigue siendo necesaria. La observación «Conforme» de LIQ-07 tampoco coincide con su clasificación de inconsistencia monetaria.",
+    "El mismo código OBS-01 aparece en operaciones con intervalos superpuestos, por ejemplo planilla y movimientos de inventario. Debe documentarse si las horas provienen de observación directa, registros históricos o varios observadores. No se alteraron las horas originales.",
+    "Las hojas de esta entrega agrupan algunos bloques de forma distinta a las fichas vigentes: insumos y eventos de merma están juntos, y el cierre tiene un saldo agregado. Se deberá conservar la correspondencia por indicador y confirmar los eventos únicos, los respaldos y los medios de pago antes de cerrar los resultados."
+  ]
+}

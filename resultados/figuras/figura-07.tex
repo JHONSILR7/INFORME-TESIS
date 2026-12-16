@@ -1,0 +1,31 @@
+\documentclass[border=8pt]{standalone}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext,newtxmath}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\definecolor{azul}{HTML}{285879}
+\definecolor{verde}{HTML}{5B8A72}
+\definecolor{ocre}{HTML}{C38A3E}
+\begin{document}
+\begin{minipage}{16cm}\centering
+{\small\textbf{10 registros de consumo; todas las cantidades en kg}}\par\medskip
+\begin{tikzpicture}
+\begin{axis}[xbar,width=10.4cm,height=11.1cm,
+xmin=0,xmax=6.119999999999999,ymin=-0.7,ymax=9.7,y dir=reverse,
+ytick={0,1,2,3,4,5,6,7,8,9},
+yticklabels={{LOT-01 / Harina},{LOT-01 / Queso},{LOT-02 / Harina},{LOT-02 / Levadura},{LOT-03 / Harina},{LOT-03 / Pollo},{LOT-04 / Chocolate},{LOT-04 / Harina},{LOT-05 / Avena},{LOT-05 / Mantequilla}},
+xlabel={kg},axis lines=left,xmajorgrids=true,
+grid style={gray!20},tick label style={font=\small},
+legend style={at={(0.5,0)},yshift=-40pt,anchor=north,legend columns=-1,draw=none,font=\small},legend image code/.code={\draw[#1] (0cm,-0.08cm) rectangle (0.25cm,0.08cm);},
+nodes near coords,nodes near coords style={font=\scriptsize,/pgf/number format/.cd,fixed,precision=2,use comma},
+bar width=5pt]
+\addplot[fill=azul,draw=none] coordinates {(2.00000000,0) (1.20000000,1) (5.00000000,2) (0.15000000,3) (3.50000000,4) (4.00000000,5) (1.00000000,6) (1.80000000,7) (2.20000000,8) (1.00000000,9)};
+\addlegendentry{Previsto}
+\addplot[fill=verde,draw=none] coordinates {(2.30000000,0) (1.20000000,1) (5.10000000,2) (0.15000000,3) (3.60000000,4) (4.20000000,5) (1.10000000,6) (1.80000000,7) (2.30000000,8) (1.05000000,9)};
+\addlegendentry{Real}
+\addplot[fill=ocre,draw=none] coordinates {(0.20000000,0) (0.00000000,1) (0.10000000,2) (0.00000000,3) (0.10000000,4) (0.20000000,5) (0.10000000,6) (0.00000000,7) (0.10000000,8) (0.05000000,9)};
+\addlegendentry{Merma}
+\end{axis}\end{tikzpicture}\par\vspace{1.0cm}
+\end{minipage}
+\end{document}

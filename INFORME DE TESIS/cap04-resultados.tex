@@ -1,0 +1,218 @@
+\chapter{Presentación de resultados}
+
+\section{Presentación e interpretación de datos}
+
+Se analizaron 25 pedidos, 20 productos de stock, 30 consultas de existencias, 10 consolidaciones de producción y 10 cierres de caja en cada periodo. Los datos corresponden al escenario simulado declarado en la metodología.
+
+\begingroup\footnotesize
+\renewcommand{\arraystretch}{1.05}
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}>{\RaggedRight\arraybackslash}p{2.2cm}>{\RaggedRight\arraybackslash}p{5.3cm}>{\RaggedRight\arraybackslash}p{2.2cm}>{\RaggedRight\arraybackslash}p{2.2cm}>{\RaggedRight\arraybackslash}p{2.5cm}@{}}
+\caption{Comparación de resultados antes y después de ERP VS}\label{tab:resultados-informe}\\
+\toprule
+\textbf{Proceso} & \textbf{Medida} & \textbf{Preprueba} & \textbf{Posprueba} & \textbf{Variación}\\ \midrule
+\endfirsthead
+\toprule
+\textbf{Proceso} & \textbf{Medida} & \textbf{Preprueba} & \textbf{Posprueba} & \textbf{Variación}\\ \midrule
+\endhead
+\bottomrule
+\endfoot
+Pedidos & Tiempo promedio de registro y envío & 144,36 s & 42,84 s & $-$101,52 s\\
+& Pedidos correctos & 80,00\,\% & 96,00\,\% & $+$16,00 pp\\ \addlinespace
+Inventarios & Productos con stock correcto & 75,00\,\% & 95,00\,\% & $+$20,00 pp\\
+& Tiempo promedio de consulta & 154\,166,67 ms & 770,67 ms & $-$153\,396,00 ms\\ \addlinespace
+Producción & Tiempo promedio de consolidación & 2596,40 s & 540,70 s & $-$2055,70 s\\
+& Líneas consolidadas correctamente & 86,67\,\% & 100,00\,\% & $+$13,33 pp\\ \addlinespace
+Cajas & Tiempo promedio de cierre & 464,90 s & 121,30 s & $-$343,60 s\\
+& Diferencia promedio de caja & S/ 15,00 & S/ 1,10 & $-$S/ 13,90\\
+\end{longtable}
+\noindent\textit{Nota.} Un valor negativo en tiempo o diferencia de caja representa una reducción; pp = puntos porcentuales.
+\endgroup
+
+\subsection{Gestión de pedidos}
+
+El tiempo promedio para registrar y enviar un pedido pasó de 144,36 s a 42,84 s. La disminución fue de 101,52 s, equivalente al 70,32\,\%. Los pedidos correctos aumentaron de 20 a 24 casos, con una diferencia de 16 puntos porcentuales.
+
+\begin{figure}[H]
+  \caption{Resultados de la gestión de pedidos}
+  \label{fig:pedidos}
+  \centering
+  \includegraphics[width=\textwidth]{figuras-resultados/pedidos.png}
+  \begin{minipage}{0.94\textwidth}\footnotesize\textit{Nota.} Los tiempos corresponden a la media de 25 pedidos por periodo.\end{minipage}
+\end{figure}
+
+\subsection{Gestión de inventarios}
+
+Los productos cuyo registro coincidió con el conteo físico aumentaron de 15 a 19. El tiempo promedio de consulta bajó de 154\,166,67 ms a 770,67 ms, una reducción de 153\,396,00 ms, equivalente al 99,50\,\%.
+
+\begin{figure}[H]
+  \caption{Resultados de la gestión de inventarios}
+  \label{fig:inventarios}
+  \centering
+  \includegraphics[width=\textwidth]{figuras-resultados/inventarios.png}
+  \begin{minipage}{0.94\textwidth}\footnotesize\textit{Nota.} El stock se calculó sobre 20 productos y el tiempo sobre 30 consultas por periodo.\end{minipage}
+\end{figure}
+
+\subsection{Gestión de producción}
+
+El tiempo promedio de consolidación pasó de 2596,40 s a 540,70 s. La reducción fue de 2055,70 s, equivalente al 79,17\,\%. En el consolidado verificado, las líneas correctas aumentaron de 13 de 15 a 15 de 15.
+
+\begin{figure}[H]
+  \caption{Resultados de la gestión de producción}
+  \label{fig:produccion}
+  \centering
+  \includegraphics[width=\textwidth]{figuras-resultados/produccion.png}
+  \begin{minipage}{0.94\textwidth}\footnotesize\textit{Nota.} El tiempo corresponde a 10 consolidaciones por periodo; la exactitud se verificó en 15 líneas de un consolidado representativo.\end{minipage}
+\end{figure}
+
+\subsection{Gestión de cajas}
+
+El tiempo promedio de cierre disminuyó de 464,90 s a 121,30 s. La reducción fue de 343,60 s, equivalente al 73,91\,\%. La diferencia promedio entre el monto esperado y el contado pasó de S/ 15,00 a S/ 1,10.
+
+\begin{figure}[H]
+  \caption{Resultados de la gestión de cajas}
+  \label{fig:cajas}
+  \centering
+  \includegraphics[width=\textwidth]{figuras-resultados/cajas.png}
+  \begin{minipage}{0.94\textwidth}\footnotesize\textit{Nota.} Los valores son medias de 10 cierres por periodo.\end{minipage}
+\end{figure}
+
+\section{Proceso de la prueba de hipótesis}
+
+\subsection{Prueba de normalidad y elección de los contrastes}
+
+La normalidad se revisó con Shapiro--Wilk. Si $p>0,05$, no se rechazó la compatibilidad de los datos con una distribución normal. La normalidad no se aplicó a los porcentajes porque sus respuestas fueron dicotómicas.
+
+\begingroup\small
+\begin{longtable}{@{}>{\RaggedRight\arraybackslash}p{4.3cm}cccc>{\RaggedRight\arraybackslash}p{4.3cm}@{}}
+\caption{Prueba de normalidad de Shapiro--Wilk}\label{tab:normalidad-informe}\\
+\toprule
+\textbf{Indicador} & \textbf{Periodo} & \textbf{$n$} & \textbf{$W$} & \textbf{$p$} & \textbf{Decisión}\\ \midrule
+\endfirsthead
+\toprule
+\textbf{Indicador} & \textbf{Periodo} & \textbf{$n$} & \textbf{$W$} & \textbf{$p$} & \textbf{Decisión}\\ \midrule
+\endhead
+\bottomrule
+\endfoot
+Tiempo de pedidos & Preprueba & 25 & 0,944 & 0,184 & Normal\\
+Tiempo de pedidos & Posprueba & 25 & 0,964 & 0,539 & Normal\\
+Tiempo de consulta & Preprueba & 30 & 0,972 & 0,582 & Normal\\
+Tiempo de consulta & Posprueba & 30 & 0,968 & 0,489 & Normal\\
+Tiempo de consolidación & Preprueba & 10 & 0,982 & 0,974 & Normal\\
+Tiempo de consolidación & Posprueba & 10 & 0,982 & 0,978 & Normal\\
+Tiempo de cierre & Preprueba & 10 & 0,960 & 0,755 & Normal\\
+Tiempo de cierre & Posprueba & 10 & 0,980 & 0,940 & Normal\\
+\end{longtable}
+\noindent\textit{Nota.} En los ocho casos, $p>0,05$.
+\endgroup
+
+\begin{figure}[H]
+  \caption{Distribución del tiempo de pedidos}
+  \label{fig:normalidad-pedidos}
+  \centering
+  \includegraphics[width=0.94\textwidth]{figuras-resultados/normalidad-pedidos.png}
+  \begin{minipage}{0.90\textwidth}\footnotesize\textit{Nota.} Cada panel presenta tamaño de muestra, media, desviación estándar y prueba de Shapiro--Wilk.\end{minipage}
+\end{figure}
+
+\begin{figure}[H]
+  \caption{Distribución del tiempo de consulta}
+  \label{fig:normalidad-consultas}
+  \centering
+  \includegraphics[width=0.94\textwidth]{figuras-resultados/normalidad-consultas.png}
+  \begin{minipage}{0.90\textwidth}\footnotesize\textit{Nota.} Los tiempos se expresan en milisegundos.\end{minipage}
+\end{figure}
+
+En producción, Shapiro--Wilk obtuvo $p=0,974$ en la preprueba y $p=0,978$ en la posprueba. En cierres, los valores fueron $p=0,755$ y $p=0,940$, respectivamente. Las figuras \ref{fig:normalidad-produccion} y \ref{fig:normalidad-cierres} complementan la evidencia numérica de la tabla \ref{tab:normalidad-informe}.
+
+\begin{figure}[H]
+  \caption{Distribución del tiempo de consolidación}
+  \label{fig:normalidad-produccion}
+  \centering
+  \includegraphics[width=0.94\textwidth]{figuras-resultados/normalidad-produccion.png}
+  \begin{minipage}{0.90\textwidth}\footnotesize\textit{Nota.} Los tiempos se expresan en segundos. Cada panel presenta tamaño de muestra, media, desviación estándar y prueba de Shapiro--Wilk.\end{minipage}
+\end{figure}
+
+\begin{figure}[H]
+  \caption{Distribución del tiempo de cierre}
+  \label{fig:normalidad-cierres}
+  \centering
+  \includegraphics[width=0.94\textwidth]{figuras-resultados/normalidad-cierres.png}
+  \begin{minipage}{0.90\textwidth}\footnotesize\textit{Nota.} Los tiempos se expresan en segundos. Cada panel presenta tamaño de muestra, media, desviación estándar y prueba de Shapiro--Wilk.\end{minipage}
+\end{figure}
+
+Levene indicó varianzas distintas en pedidos ($F=12,03$; $p=0,001$), consultas ($F=77,38$; $p<0,001$), producción ($F=10,17$; $p=0,005$) y cajas ($F=7,69$; $p=0,013$). Por ello se utilizó la prueba $t$ de Welch para los cuatro indicadores principales. Los indicadores secundarios se analizaron con Fisher exacta, McNemar exacta o Welch, según su escala y relación entre observaciones.
+
+\subsection{Resultados de los contrastes}
+
+\begingroup\small
+\begin{longtable}{@{}>{\RaggedRight\arraybackslash}p{3.6cm}>{\RaggedRight\arraybackslash}p{2.4cm}>{\RaggedRight\arraybackslash}p{2.8cm}>{\centering\arraybackslash}p{1.3cm}>{\RaggedRight\arraybackslash}p{4cm}@{}}
+\caption{Contrastes entre la preprueba y la posprueba}\label{tab:pruebas-informe}\\
+\toprule
+\textbf{Indicador} & \textbf{Prueba} & \textbf{Estadístico} & \textbf{$p$} & \textbf{Cambio e IC 95\,\%}\\ \midrule
+\endfirsthead
+\toprule
+\textbf{Indicador} & \textbf{Prueba} & \textbf{Estadístico} & \textbf{$p$} & \textbf{Cambio e IC 95\,\%}\\ \midrule
+\endhead
+\bottomrule
+\endfoot
+\textbf{Tiempo de pedidos} & $t$ de Welch & $t(29,24)=-22,79$ & $<0,001$ & $-101,52$ s; IC 95\,\% [$-110,63$; $-92,41$]\\
+Pedidos correctos & Fisher exacta & OR $=6,00$ & 0,189 & $+16,00$ pp; IC 95\,\% [$-3,12$; 35,41]\\
+Stock correcto & McNemar exacta & 4 mejoran; 0 empeoran & 0,125 & $+20,00$ pp\\
+\textbf{Tiempo de consulta} & $t$ de Welch & $t(29,00)=-26,31$ & $<0,001$ & $-153\,396,00$ ms; IC 95\,\% [$-165\,320,14$; $-141\,471,86$]\\
+\textbf{Tiempo de consolidación} & $t$ de Welch & $t(10,53)=-61,23$ & $<0,001$ & $-2055,70$ s; IC 95\,\% [$-2130,00$; $-1981,40$]\\
+Líneas de producción correctas & McNemar exacta & 2 mejoran; 0 empeoran & 0,500 & $+13,33$ pp\\
+\textbf{Tiempo de cierre} & $t$ de Welch & $t(12,21)=-49,88$ & $<0,001$ & $-343,60$ s; IC 95\,\% [$-358,58$; $-328,62$]\\
+Diferencia absoluta de caja & $t$ de Welch & $t(9,79)=-9,08$ & $<0,001$ & $-13,90$ S/; IC 95\,\% [$-17,32$; $-10,48$]\\
+\end{longtable}
+\noindent\textit{Nota.} Los indicadores principales se muestran en negrita; OR = razón de posibilidades; pp = puntos porcentuales. Se utilizó $\alpha=0,0125$ para los indicadores principales y $\alpha=0,05$ para los secundarios.
+\endgroup
+
+\subsection{HE1}
+
+\textbf{$H_{01}$:} no existe diferencia en el tiempo promedio de registro y envío de pedidos entre la preprueba y la posprueba.
+
+\textbf{$H_{11}$:} existe diferencia en el tiempo promedio de registro y envío de pedidos entre la preprueba y la posprueba.
+
+El tiempo disminuyó de 144,36 s a 42,84 s y Welch obtuvo $p<0,001$. Se rechaza $H_{01}$ y se respalda HE1.
+
+\subsection{HE2}
+
+\textbf{$H_{02}$:} no existe diferencia en el tiempo promedio de consulta de existencias entre la preprueba y la posprueba.
+
+\textbf{$H_{12}$:} existe diferencia en el tiempo promedio de consulta de existencias entre la preprueba y la posprueba.
+
+El tiempo disminuyó de 154\,166,67 ms a 770,67 ms y Welch obtuvo $p<0,001$. Se rechaza $H_{02}$ y se respalda HE2. El stock correcto aumentó como resultado secundario, aunque McNemar no fue significativo ($p=0,125$).
+
+\subsection{HE3}
+
+\textbf{$H_{03}$:} no existe diferencia en el tiempo promedio de consolidación entre la preprueba y la posprueba.
+
+\textbf{$H_{13}$:} existe diferencia en el tiempo promedio de consolidación entre la preprueba y la posprueba.
+
+El tiempo disminuyó de 2596,40 s a 540,70 s y Welch obtuvo $p<0,001$. Se rechaza $H_{03}$ y se respalda HE3. La exactitud de las líneas fue un resultado secundario descriptivamente favorable.
+
+\subsection{HE4}
+
+\textbf{$H_{04}$:} no existe diferencia en el tiempo promedio de elaboración del cierre entre la preprueba y la posprueba.
+
+\textbf{$H_{14}$:} existe diferencia en el tiempo promedio de elaboración del cierre entre la preprueba y la posprueba.
+
+El tiempo disminuyó de 464,90 s a 121,30 s y Welch obtuvo $p<0,001$. Se rechaza $H_{04}$ y se respalda HE4. La diferencia absoluta de caja también disminuyó significativamente como indicador secundario.
+
+\subsection{Decisión sobre la hipótesis general}
+
+\textbf{$H_{0G}$:} la plataforma web ERP VS no impacta significativamente en la gestión operativa de la empresa Fusión San Roque.
+
+\textbf{$H_{1G}$:} la plataforma web ERP VS impacta significativamente en la gestión operativa de la empresa Fusión San Roque.
+
+Los cuatro indicadores principales obtuvieron $p<0,001$, menor que el umbral corregido de 0,0125. Se rechaza $H_{0G}$ y se respalda la hipótesis general en las cuatro dimensiones del escenario simulado.
+
+\section{Desarrollo de la plataforma ERP VS}
+
+La intervención consistió en utilizar ERP VS para registrar y enviar pedidos, consultar existencias, consolidar requerimientos de producción y elaborar cierres de caja. La plataforma fue desarrollada con Go, PostgreSQL y Next.js, de acuerdo con la descripción técnica presentada en el marco teórico.
+
+\section{Discusión de resultados}
+
+Las reducciones de los cuatro tiempos concuerdan con el mecanismo esperado de una plataforma integrada: disminuyen la búsqueda manual, la transcripción y la consolidación de información. Este resultado coincide con \textcite{orozco2024}, \textcite{marroquinValverde2023} y \textcite{ultrerasEtAl2024}, quienes describen mejoras operativas asociadas con aplicaciones web e integración de datos.
+
+Los indicadores secundarios de exactitud también cambiaron favorablemente, aunque pedidos, stock y líneas de producción no alcanzaron significancia. Esto muestra que rapidez y exactitud son resultados diferentes. La interpretación se limita al escenario simulado y al diseño preexperimental; sin grupo de control no puede afirmarse que todo cambio sea atribuible únicamente a ERP VS.

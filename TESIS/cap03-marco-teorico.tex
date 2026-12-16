@@ -1,0 +1,172 @@
+\chapter{Marco teórico}
+
+\section{Bases teóricas}
+
+\subsection{Variable independiente: plataforma web ERP VS}
+
+\subsubsection{Plataforma web ERP VS}
+
+La plataforma web ERP VS es el sistema propuesto para integrar en un único entorno la información de los procesos estudiados en Fusión San Roque: pedidos, inventarios, producción y cajas. Su estructura modular permite que los datos registrados en una operación se relacionen con los demás procesos, lo que reduce la duplicidad de registros y facilita el acceso a información actualizada. La integración de módulos y el uso de una fuente común de datos son características de los ERP vinculadas con una mejor coordinación y control de las actividades organizacionales \parencite{ultrerasEtAl2024,betalleluzEtAl2024}.
+
+\paragraph{Plataforma}
+
+Una plataforma de software es un entorno tecnológico que reúne componentes, datos y servicios para ejecutar procesos relacionados. En una organización, su función es proporcionar una base común desde la cual los usuarios registran, consultan y controlan las actividades autorizadas. El valor de esta plataforma depende tanto de su capacidad técnica como de los recursos, conocimientos y participación de la organización que la utiliza \parencite{hongEtAl2024,joPark2023}.
+
+\paragraph{Web}
+
+La web permite ofrecer aplicaciones mediante una arquitectura en la que el usuario interactúa desde un navegador y el servidor procesa las reglas del negocio, gestiona los datos y responde a las solicitudes. Este modelo facilita el acceso desde diferentes equipos autorizados, la actualización centralizada y el mantenimiento de una sola versión de la aplicación. Las tecnologías web actuales permiten combinar procesamiento en el servidor y en el cliente para construir interfaces dinámicas y optimizar la entrega del contenido \parencite{deOliveiraEtAl2024}.
+
+\paragraph{ERP}
+
+Un sistema de planificación de recursos empresariales integra procesos y datos de distintas áreas mediante módulos relacionados. Su finalidad es centralizar la información, disminuir registros duplicados y apoyar el control y la toma de decisiones. La estructura modular, la conexión de los procesos en tiempo real y una fuente única de datos confiables favorecen la gestión organizacional; no obstante, los resultados también dependen de la calidad del sistema, el soporte y la participación de sus usuarios \parencite{ultrerasEtAl2024,joPark2023}.
+
+\paragraph{Go}
+
+Go es el lenguaje utilizado para desarrollar el servidor, las reglas del negocio y las interfaces de programación de aplicaciones de ERP VS. Es un lenguaje compilado que incorpora herramientas para construir y probar programas, administrar dependencias y ejecutar tareas concurrentes. Estas características permiten organizar los servicios del sistema y procesar las solicitudes realizadas desde la interfaz web. La versión 1.24 mantiene la compatibilidad del lenguaje e incorpora mejoras en sus herramientas, entorno de ejecución y bibliotecas \parencite{go2025}.
+
+\paragraph{PostgreSQL}
+
+PostgreSQL es el sistema gestor de bases de datos relacional utilizado para almacenar los datos necesarios de los procesos estudiados, como usuarios, productos, existencias, pedidos, órdenes de producción y movimientos de caja. La organización de los datos en tablas relacionadas, el uso de restricciones y las transacciones permiten conservar su consistencia. También proporciona índices, copias de seguridad y mecanismos de control de acceso para trabajar con información concurrente de forma confiable \parencite{postgresql2024}.
+
+\paragraph{Next.js}
+
+Next.js es el framework empleado para construir la interfaz web de ERP VS. Está basado en React y permite organizar páginas, componentes, rutas y solicitudes al servidor. Su arquitectura admite procesamiento tanto en el servidor como en el cliente, lo que facilita el desarrollo de interfaces dinámicas y la entrega eficiente del contenido. La versión 15 consolidó funciones orientadas a la estabilidad, el rendimiento, la seguridad y la compatibilidad con React 19 \parencite{deOliveiraEtAl2024}.
+
+\paragraph{API REST}
+
+Una API REST establece la comunicación entre la interfaz desarrollada con Next.js y el servidor implementado en Go. Mediante solicitudes HTTP, la aplicación puede consultar, registrar, actualizar o eliminar recursos y recibir respuestas estructuradas, generalmente en formato JSON. Esta separación permite que la presentación y la lógica del negocio evolucionen como componentes diferenciados y que sus servicios se prueben de manera independiente \parencite{asthana2024}.
+
+\paragraph{Postman}
+
+Postman es la herramienta utilizada para probar las API de ERP VS. Permite enviar solicitudes HTTP, configurar parámetros, encabezados y autenticación, inspeccionar respuestas y agrupar casos de prueba en colecciones. Estas funciones ayudan a verificar cada servicio antes de conectarlo con la interfaz web y a repetir las pruebas cuando se modifica el servidor \parencite{asthana2024}.
+
+\paragraph{Visual Studio Code}
+
+Visual Studio Code es el editor utilizado para desarrollar el código fuente del proyecto. Permite trabajar con archivos de Go, TypeScript y SQL, ampliar sus funciones mediante extensiones, ejecutar comandos desde la terminal integrada y gestionar cambios con sistemas de control de versiones. Sus actualizaciones incorporan funciones de edición, navegación del código, pruebas y depuración para el trabajo con distintos lenguajes y herramientas \parencite{microsoft2024}.
+
+\paragraph{VPS de Hetzner Online GmbH}
+
+Un servidor privado virtual es una máquina virtual con recursos asignados para ejecutar aplicaciones y servicios. El VPS de Hetzner Online GmbH alojará la aplicación web, la API y los componentes necesarios para que ERP VS esté disponible mediante Internet. La infraestructura documentada por el proveedor emplea virtualización KVM, almacenamiento NVMe y memoria con corrección de errores, además de opciones para ampliar recursos y agregar volúmenes según las necesidades del sistema \parencite{hetzner2024}.
+
+\paragraph{RUP}
+
+Rational Unified Process es la metodología seleccionada para organizar el desarrollo de ERP VS. Tiene un enfoque iterativo e incremental, se orienta por casos de uso y considera la arquitectura, los riesgos y la calidad del software. Comprende las fases de inicio, elaboración, construcción y transición; cada una establece objetivos, actividades, resultados y documentación para avanzar progresivamente desde la delimitación del proyecto hasta la entrega del sistema \parencite{prihartonoUtami2023}.
+
+\subsubsection{Calidad de la plataforma y delimitación de la intervención}
+
+La intervención será la implementación y utilización de ERP VS en los cuatro procesos estudiados. Su caracterización técnica se organizará en cuatro dimensiones objetivas: adecuación funcional, eficiencia de desempeño, fiabilidad y seguridad. Se medirán con pruebas sobre una versión identificada, sin recoger opiniones de usuarios. Estas dimensiones describirán la plataforma utilizada; no serán cuatro intervenciones independientes, una dosis continua de exposición ni un puntaje ponderado. La calidad del ERP y el procesamiento de información por sus usuarios son relevantes para comprender su utilización \parencite{joPark2023}; la mejora de la gestión operativa no se empleará como criterio para declarar que la plataforma tiene calidad.
+
+El modelo de calidad de producto de ISO/IEC 25010:2023 servirá como referencia conceptual \parencite{isoIec25010_2023}. Se consultaron el catálogo oficial y la vista previa editorial, no el texto íntegro de la norma. Esta delimitación no equivale a aplicar todas sus características, acreditar conformidad ni obtener certificación. Los indicadores y fórmulas de esta tesis serán propuestas operacionales propias: no medidas prescritas por la norma ni instrumentos previamente validados.
+
+\paragraph{Adecuación funcional}
+La adecuación funcional se refiere a la capacidad de las funciones para responder a las necesidades especificadas de los usuarios bajo condiciones definidas. La vista previa distingue completitud, corrección y pertinencia funcional \parencite{isoIec25010_2023}. En ERP VS se contrastarán los requisitos y casos de uso aprobados por rol con resultados esperados establecidos antes de ejecutar las pruebas. Los flujos entre módulos, como pedido, producción, inventario, caja y comprobante electrónico, se probarán como casos funcionales de extremo a extremo. La articulación de procesos y datos caracteriza a los ERP \parencite{ultrerasEtAl2024}, pero en este estudio no constituirá una dimensión separada. Se observarán dos indicadores:
+\begin{itemize}
+  \item Porcentaje de funciones requeridas que fueron implementadas.
+  \item Porcentaje de pruebas funcionales aprobadas.
+\end{itemize}
+El primer indicador mostrará cuántas funciones requeridas están disponibles en la versión evaluada y cuentan con al menos una prueba asociada. El segundo mostrará cuántas pruebas obtienen el resultado esperado. Los defectos encontrados se conservarán con su prueba, aunque después se corrijan.
+
+\paragraph{Eficiencia de desempeño}
+La eficiencia de desempeño se refiere al grado en que el producto realiza sus funciones dentro de tiempos y con recursos especificados, bajo condiciones definidas; la norma la incluye entre sus características de calidad de producto \parencite{isoIec25010_2023}. En esta investigación se delimitará al comportamiento temporal de las operaciones principales de ERP VS, como registrar un pedido, cerrar una sesión de caja y emitir un comprobante electrónico; la lista definitiva se fijará en el plan de pruebas. Se observarán:
+\begin{itemize}
+  \item Tiempo de respuesta de las operaciones principales.
+  \item Porcentaje de solicitudes respondidas dentro del tiempo esperado.
+\end{itemize}
+El tiempo de respuesta se resumirá mediante el percentil 95 (p95), es decir, el tiempo dentro del cual se responde el 95~\% de las solicitudes. Las mediciones se harán en un entorno de ensayo con datos sintéticos y una carga definida de usuarios concurrentes simulados. Para el segundo indicador se establecerá antes de las pruebas un umbral que represente el tiempo esperado. La carga y el umbral son condiciones de medición, no forman parte del nombre de los indicadores. Este tiempo técnico del sistema no se confundirá con la gestión operativa, que corresponde a la variable dependiente.
+
+\paragraph{Fiabilidad}
+Para este estudio, la fiabilidad describirá la capacidad de ERP VS para completar sus transacciones sin error y sin perder ni duplicar datos, incluidas las que dependen de un servicio externo. Se adopta como dimensión de calidad de producto de referencia, sin atribuir a la vista previa definiciones detalladas que no fueron consultadas \parencite{isoIec25010_2023}. Se observarán:
+\begin{itemize}
+  \item Porcentaje de transacciones realizadas sin errores.
+  \item Porcentaje de comprobantes electrónicos aceptados por SUNAT.
+\end{itemize}
+Una transacción se contará como realizada sin errores cuando termine con el resultado esperado y sus datos queden íntegros en todos los módulos afectados; una respuesta HTTP satisfactoria o una pantalla disponible no bastarán. En los comprobantes se contarán los aceptados respecto de los emitidos en el periodo de prueba, incluidos los aceptados tras un reintento automático; los rechazados y los pendientes se informarán por separado. Las pruebas usarán datos de ensayo y, cuando corresponda, el entorno de pruebas de SUNAT.
+
+\paragraph{Seguridad}
+La seguridad se delimitará a la autorización por roles: cada rol debe acceder solo a las funciones y datos que le corresponden. Esta selección no cubrirá toda la seguridad del producto ni demostrará certificación normativa. Se observarán:
+\begin{itemize}
+  \item Porcentaje de permisos por rol aplicados correctamente.
+  \item Porcentaje de accesos no autorizados bloqueados.
+\end{itemize}
+Una matriz rol $\times$ permiso definirá de antemano los accesos permitidos y denegados para los perfiles del sistema, como administrador, cajero, mesero, cocina, barra, almacén y repartidor. El primer indicador verificará si cada permiso definido se aplica como corresponde; el segundo contará los accesos no autorizados que el sistema bloquea. Se comprobará el acceso o la modificación efectiva, no solo el código de respuesta. Se emplearán cuentas de ensayo y datos sintéticos, sin ataques a producción ni recopilación de secretos reales.
+
+\subsubsection{RUP como organización del desarrollo y de la evidencia}
+
+El resumen editorial y los metadatos de \textcite{prihartonoUtami2023}, no su PDF completo, respaldan el uso de RUP como proceso iterativo e incremental atento a arquitectura, riesgos, calidad y documentación. No se trasladarán a ERP VS la validez de aquel sistema de apoyo a decisiones, sus resultados ni ponderaciones de simple additive weighting. Las fases organizarán actividades y artefactos, no dimensiones de la VI:
+\begin{itemize}
+  \item \textbf{Inicio:} delimitar visión, alcance, actores, requisitos y riesgos; identificar los cuatro procesos y sus evidencias de uso.
+  \item \textbf{Elaboración:} precisar arquitectura y casos de uso, matriz de permisos, prototipo, criterios independientes y plan de pruebas.
+  \item \textbf{Construcción:} producir versiones incrementales, integrar módulos, ejecutar pruebas y gestionar defectos y repruebas.
+  \item \textbf{Transición:} documentar despliegue, capacitación, aceptación, liberación, soporte y utilización efectiva.
+\end{itemize}
+La prueba y la revisión de riesgos serán iterativas en las cuatro fases, no exclusivas de construcción. Los documentos del desarrollo relacionarán cada requisito con su prueba, resultado, defecto, corrección y versión desplegada. Las fichas de la sección 5.6 medirán solo los indicadores de la tabla de operacionalización. Una falla de calidad deberá conservarse e interpretarse junto con la gestión operativa, sin eliminar resultados desfavorables. Antes de implementar ERP VS, la calidad de esta plataforma será no aplicable.
+
+\subsection{Variable dependiente: gestión operativa}
+
+\subsubsection{Gestión operativa}
+
+La gestión operativa comprende la coordinación, ejecución y control de las actividades cotidianas mediante las cuales una organización transforma sus recursos en productos o servicios. Su finalidad es asegurar que los procesos se desarrollen con continuidad, orden, información oportuna y uso eficiente de los recursos. La identificación y estandarización de los procesos permite plantear mejoras en productividad, tiempos y costos; en el sector de restaurantes, la integración digital de las actividades de atención y de las operaciones internas favorece la productividad \parencite{morilloZavaleta2023,leeEtAl2024}.
+
+En Fusión San Roque, la gestión operativa se estudia mediante cuatro dimensiones: gestión de pedidos, gestión de inventarios, gestión de producción y gestión de cajas. Esta delimitación comprende el flujo que comienza con la solicitud del cliente, continúa con la disponibilidad y transformación de los insumos y se relaciona con el cobro. La integración de estos procesos permite utilizar datos comunes y evitar que cada área mantenga registros aislados \parencite{ultrerasEtAl2024,leeEtAl2024}.
+
+\paragraph{Gestión de pedidos}
+
+La gestión de pedidos comprende el registro de la solicitud del cliente, su envío al área de preparación, el seguimiento de su estado y la confirmación de su entrega. Vincula la atención con las áreas que preparan y despachan los productos. Un sistema web permite ordenar este flujo y reducir los tiempos de registro, procesamiento y generación de reportes \parencite{orozco2024,marroquinValverde2023}. Se observarán los siguientes indicadores:
+\begin{itemize}
+  \item Tiempo promedio de registro y envío de pedidos.
+  \item Porcentaje de pedidos entregados correctamente.
+\end{itemize}
+El tiempo se contará desde el primer dato registrado en la solicitud hasta la comunicación del pedido a todas las áreas responsables. Un pedido será correcto cuando los productos y las cantidades entregadas coincidan con lo solicitado.
+
+\paragraph{Gestión de inventarios}
+
+La gestión de inventarios comprende el registro de entradas y salidas, la actualización de existencias y el control de los insumos disponibles. Permite identificar faltantes, organizar la reposición y reducir diferencias entre el registro y la existencia física. En las empresas de servicios de alimentos, la eficiencia operativa se relaciona con una estrategia de inventario adaptada al tipo y la escala de la organización \parencite{kwak2025}; asimismo, la organización de los movimientos facilita el control de existencias y la toma de decisiones logísticas \parencite{taco2024}. Se observarán los siguientes indicadores:
+\begin{itemize}
+  \item Porcentaje de productos con stock correcto.
+  \item Tiempo promedio de consulta de existencias.
+\end{itemize}
+El stock será correcto cuando la cantidad registrada coincida con la cantidad verificada físicamente al mismo corte. El tiempo de consulta se contará desde el inicio de la búsqueda de existencias hasta obtener la cantidad disponible.
+
+\paragraph{Gestión de producción}
+
+La gestión de producción comprende la consolidación de los requerimientos de las sedes, la programación de órdenes y el seguimiento de sus etapas. En los restaurantes, las actividades de preparación forman parte de las operaciones internas que deben coordinarse con la atención al cliente \parencite{leeEtAl2024}; además, la organización de estas actividades puede reducir pérdidas de tiempo y mejorar la productividad \parencite{cordovaGil2023}. Se observarán los siguientes indicadores:
+\begin{itemize}
+  \item Tiempo promedio de consolidación de requerimientos de producción.
+  \item Porcentaje de requerimientos de producción consolidados correctamente.
+\end{itemize}
+La duración se contará desde el inicio de la integración de los requerimientos hasta que el total consolidado quede disponible para producción. Un requerimiento se consolidará correctamente cuando, para cada producto y unidad, el total de las solicitudes de las sedes coincida con el total registrado en el consolidado; las omisiones y los agregados sin solicitud serán errores.
+
+\paragraph{Gestión de cajas}
+
+La gestión de cajas comprende la apertura, el registro de ingresos por cada medio de pago, las anulaciones, el seguimiento de los movimientos y el cierre de cada turno. Cada cobro debe corresponder con un pedido atendido y conservar datos suficientes para su verificación. El control de los ingresos, egresos y saldos contribuye a la gestión de tesorería y a la disponibilidad de información financiera confiable \parencite{martinez2024}; asimismo, la integración mediante un ERP facilita el control de las operaciones relacionadas \parencite{betalleluzEtAl2024}. Se observarán los siguientes indicadores:
+\begin{itemize}
+  \item Tiempo promedio de elaboración del cierre de caja.
+  \item Diferencia promedio absoluta de caja.
+\end{itemize}
+El tiempo de elaboración se contará desde que el cajero empieza a preparar el cierre hasta que lo deja terminado y listo para entregar. La diferencia de caja es el valor absoluto entre el saldo que debería existir según los registros y el saldo verificado en el arqueo; el promedio se calculará sobre los cierres observados.
+
+\section{Marco conceptual}
+
+\subsubsection{Comanda digital}
+
+Registro electrónico que contiene los productos solicitados por el cliente, las cantidades, las observaciones de preparación, la hora de emisión y el estado de atención. Vincula la solicitud con las áreas encargadas de prepararla, entregarla y cobrarla.
+
+\subsubsection{Error operativo}
+
+Desviación producida durante la ejecución de una tarea que altera la exactitud, integridad o secuencia esperada de una operación. Puede manifestarse como omisión, duplicidad, dato incorrecto, asignación equivocada o incumplimiento del flujo establecido.
+
+\subsubsection{Impacto de la plataforma}
+
+Magnitud y dirección del cambio observado en los indicadores de la gestión operativa después de introducir ERP VS, respecto de la referencia de comparación establecida en el diseño metodológico.
+
+\subsubsection{Incidencia operativa}
+
+Evento no previsto que interrumpe, retrasa o altera el desarrollo normal de un proceso y que requiere registro, seguimiento o acción correctiva.
+
+\subsubsection{Quiebre de stock}
+
+Situación en la que la cantidad disponible de un insumo resulta insuficiente para atender una necesidad operativa durante el periodo requerido.
+
+\subsubsection{Tiempo de ciclo}
+
+Intervalo transcurrido desde el inicio definido de una operación hasta su finalización. Puede aplicarse, según el indicador, al registro y atención de pedidos, a la actualización de existencias o al cierre de caja.
