@@ -35,9 +35,50 @@ La preprueba se realizó del 12 al 16 de agosto de 2026. La posprueba se aplicó
 
 La población estuvo formada por las operaciones de pedidos, inventarios, producción y cajas de las sedes participantes de Fusión San Roque durante los periodos de medición de 2026. Las unidades analizadas fueron los pedidos, los productos contados, las consultas de existencias, las líneas del consolidado de producción y los cierres de caja.
 
+\subsection{Prueba piloto y determinación de la muestra}
+
+La prueba piloto se realizó en la sede de Andahuaylas los días 5 y 8 de agosto de 2026, antes de la preprueba. Su finalidad fue comprobar que las fichas permitieran registrar los códigos, fechas, horas, cantidades, estados y montos con las mismas reglas. Los registros del piloto se mantuvieron separados de la preprueba y la posprueba.
+
+\begingroup\singlespacing\small
+\begin{longtable}{@{}>{\RaggedRight\arraybackslash}p{5.5cm}c>{\RaggedRight\arraybackslash}p{7.3cm}@{}}
+\caption{Operaciones incluidas en la prueba piloto}\label{tab:piloto-informe}\\
+\toprule
+\textbf{Operación} & \textbf{Cantidad} & \textbf{Aspecto comprobado}\\ \midrule
+\endfirsthead
+\toprule
+\textbf{Operación} & \textbf{Cantidad} & \textbf{Aspecto comprobado}\\ \midrule
+\endhead
+\bottomrule
+\endfoot
+Pedidos & 15 & Registro de horas de inicio y envío, número de artículos y resultado del pedido.\\
+Productos de stock & 15 & Comparación entre la cantidad registrada y la cantidad física.\\
+Consultas de existencias & 10 & Registro del tiempo en milisegundos y estado de la consulta.\\
+Consolidados de producción & 5 & Registro de horas y comparación de las cantidades solicitadas y consolidadas.\\
+Cierres de caja & 4 & Registro del tiempo y comparación del monto esperado con el monto contado.\\
+\end{longtable}
+\endgroup
+
+Para calcular la cantidad de pedidos y consultas se utilizó la variación observada en el piloto. Se aplicó la siguiente fórmula para estimar una media con un margen de error definido:
+\[
+n=\left(\frac{t\,s}{E}\right)^2,
+\]
+donde $n$ es la cantidad requerida, $t$ es el valor para una confianza del 95\,\%, $s$ es la desviación estándar obtenida en el piloto y $E$ es el margen de error aceptado. El valor de $t$ se ajustó hasta que la cantidad calculada se mantuviera estable. Este procedimiento es adecuado cuando la variación se obtiene de un piloto y la muestra es pequeña \parencite{ranganathanEtAl2024}.
+
+En pedidos, el piloto obtuvo una media de 117,80 s y una desviación estándar de 24,14 s. Con un margen de $\pm10$ s y $t=2,064$, el cálculo fue:
+\[
+n=\left(\frac{2,064\times24,14}{10}\right)^2=24,83.
+\]
+El resultado se redondeó al número entero superior, por lo que se establecieron 25 pedidos por periodo.
+
+En las consultas de existencias, la media fue 139\,000,00 ms y la desviación estándar fue 53\,559,94 ms. Con un margen de $\pm20\,000$ ms y $t=2,045$, se obtuvo:
+\[
+n=\left(\frac{2,045\times53\,559,94}{20\,000}\right)^2=29,99.
+\]
+El resultado se redondeó a 30 consultas por periodo. La ficha completa del piloto se presenta en el Anexo~\ref{anx:vi-vd}.
+
 \subsection{Muestra}
 
-El tamaño se estableció antes de la recolección definitiva. El piloto incluyó 15 pedidos y 10 consultas, con medias de 117,80 s y 139,00 s y desviaciones estándar de 24,14 s y 53,56 s. Con 95\,\% de confianza y márgenes de $\pm10$ s para pedidos y $\pm20$ s para consultas, se determinaron 25 pedidos y 30 consultas por periodo. El uso de la variabilidad observada en un piloto permite estimar una cantidad de casos acorde con la precisión esperada \parencite{ranganathanEtAl2024}.
+La muestra definitiva se estableció antes de iniciar la preprueba. Para pedidos y consultas se utilizaron las cantidades calculadas con el piloto.
 
 Para stock se evaluaron los mismos 10 insumos y 10 productos terminados en los dos momentos. En producción se revisaron 10 consolidaciones por periodo y se verificaron 15 líneas de un consolidado representativo. En cajas se incluyeron 10 cierres por periodo. No hubo datos faltantes.
 
@@ -112,7 +153,7 @@ La correspondencia de las fichas de gestión operativa se revisó con la matriz 
 
 En la evaluación técnica, cada porcentaje se calculó dividiendo el número de casos que cumplieron el criterio entre las unidades evaluadas y multiplicando por 100. La cobertura funcional se calculó por separado sobre los 89 casos previstos. Se utilizó el percentil 95 informado por k6 para cada operación, sin promediar los percentiles. Los contrastes de hipótesis se reservaron para la gestión operativa.
 
-Para la gestión operativa se trabajó con datos simulados que representan operaciones de pedidos, inventarios, producción y cajas. La duración se calculó restando la hora inicial de la hora final. Las consultas se expresaron en milisegundos y los demás tiempos en segundos. Los porcentajes conservaron el número de casos favorables y el total evaluado.
+Para la gestión operativa se trabajó con datos simulados que representan operaciones de pedidos, inventarios, producción y cajas. Las duraciones de pedidos, consolidación de producción y cierre de caja se calcularon restando la hora inicial de la hora final y se expresaron en segundos. Las consultas de existencias se registraron en milisegundos con la misma unidad y campo en el piloto, la preprueba y la posprueba. Los porcentajes conservaron el número de casos favorables y el total evaluado.
 
 Para los tiempos y las diferencias monetarias se calcularon cantidad de casos, media, desviación estándar, mediana, mínimo y máximo. Para los resultados correctos se calcularon frecuencias y porcentajes. El cambio se expresó como valor de la posprueba menos el valor de la preprueba.
 

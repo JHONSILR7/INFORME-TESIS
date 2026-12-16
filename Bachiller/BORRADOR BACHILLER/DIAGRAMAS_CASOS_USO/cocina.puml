@@ -1,0 +1,58 @@
+@startuml COCINA
+skinparam backgroundColor #FEFEFE
+skinparam defaultTextAlignment center
+skinparam linetype polyline
+skinparam shadowing true
+skinparam roundcorner 12
+skinparam actorStyle awesome
+skinparam usecase {
+  BackgroundColor #FFEBEE
+  BorderColor #C62828
+  FontSize 13
+  FontColor #B71C1C
+  BorderThickness 2
+}
+skinparam actor {
+  BorderColor #C62828
+  FontColor #B71C1C
+  FontSize 16
+  FontStyle bold
+}
+skinparam rectangle {
+  BackgroundColor #F8F9FA
+  BorderColor #C62828
+  BorderThickness 2
+  FontColor #B71C1C
+  FontSize 14
+  FontStyle bold
+}
+
+left to right direction
+
+actor Cocina as A
+
+rectangle "Sistema ERP\nFusion San Roque" as S {
+  usecase "Consultar\ninventario" as CU3
+  usecase "Crear orden\nde produccion" as CU2
+  usecase "Gestionar comandas\nde cocina" as CU1
+  usecase "Consultar\nproductos" as CU4
+  usecase "Recibir notificaciones\nen tiempo real" as CU5
+  usecase "Ver comandas\npendientes" as CU1a
+  usecase "Iniciar\npreparacion" as CU1b
+  usecase "Marcar plato\ncomo LISTO" as CU1c
+  usecase "Registrar\nmerma" as CU1d
+  usecase "Cambiar estado de\norden de produccion" as CU2a
+}
+
+A --> CU3
+A --> CU2
+A --> CU1
+A --> CU4
+A --> CU5
+CU1 <-- CU1a : <<include>>
+CU1 <-- CU1b : <<include>>
+CU1 <-- CU1c : <<include>>
+CU1 <-- CU1d : <<extend>>
+CU2 <-- CU2a : <<include>>
+
+@enduml

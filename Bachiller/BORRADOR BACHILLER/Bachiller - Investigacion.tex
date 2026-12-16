@@ -1,0 +1,182 @@
+%============================================================
+\documentclass[12pt, a4paper]{report}
+
+% ─── Paquetes es enciales ───────────────────────────────────────────────────────
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-tabla]{babel}
+\shorthandoff{>}
+
+% Fuente Arial (Helvetica como sustituto)
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+
+\usepackage[
+  top=2.54cm, bottom=2.54cm,
+  left=3.00cm, right=2.54cm
+]{geometry}
+\usepackage{graphicx}
+\usepackage{setspace}
+\usepackage{indentfirst}
+\usepackage{titlesec}
+\usepackage{tocloft}
+\usepackage{hyperref}
+\usepackage{natbib}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{emptypage}
+\usepackage{longtable}
+\usepackage{float}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage{colortbl}
+\usepackage{pdflscape}
+\usepackage{ragged2e}
+\usepackage{microtype}
+\setlength{\arrayrulewidth}{0.6pt}
+
+% ─── Interlineado y sangría (APA 7) ──────────────────────────────────────────
+\onehalfspacing
+\setlength{\parindent}{1.27cm}
+\setlength{\parskip}{0pt}
+
+% ─── Colores institucionales ──────────────────────────────────────────────────
+\definecolor{azulUNJMA}{RGB}{0,51,102}
+\definecolor{azulclaro}{RGB}{214,230,245}
+\definecolor{verdeclaro}{RGB}{198,239,206}
+\definecolor{amarilloclaro}{RGB}{255,242,204}
+\definecolor{headerDark}{RGB}{55, 60, 70}
+\definecolor{headerLight}{gray}{0.85}
+
+% ─── Formato de capítulos y secciones ────────────────────────────────────────
+\titleformat{\chapter}[block]
+  {\centering\normalfont\bfseries\large}
+  {CAPÍTULO \thechapter.}{0.5em}{\MakeUppercase}
+\titlespacing*{\chapter}{0pt}{0pt}{18pt}
+
+\titleformat{\section}[hang]
+  {\normalfont\bfseries}
+  {\thesection}{0.5em}{}
+\titlespacing*{\section}{0pt}{12pt}{6pt}
+
+\titleformat{\subsection}[hang]
+  {\normalfont\bfseries}
+  {\thesubsection}{0.5em}{}
+\titlespacing*{\subsection}{0pt}{10pt}{4pt}
+
+\titleformat{\subsubsection}[hang]
+  {\normalfont\bfseries\itshape}
+  {\thesubsubsection}{0.5em}{}
+\titlespacing*{\subsubsection}{0pt}{8pt}{4pt}
+
+% ─── Encabezado y pie de página ───────────────────────────────────────────────
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[R]{\small\thepage}
+\renewcommand{\headrulewidth}{0pt}
+
+% ─── Hipervínculos ────────────────────────────────────────────────────────────
+\hypersetup{
+  colorlinks = true,
+  linkcolor  = black,
+  citecolor  = black,
+  urlcolor   = blue,
+}
+
+% ─── Configuración de índices ─────────────────────────────────────────────────
+\renewcommand{\contentsname}{\centering ÍNDICE GENERAL}
+\renewcommand{\listtablename}{\centering ÍNDICE DE TABLAS}
+\renewcommand{\listfigurename}{\centering ÍNDICE DE FIGURAS}
+\setlength{\cftbeforetoctitleskip}{-2em}
+
+% ─── Leyendas APA ─────────────────────────────────────────────────────────────
+\captionsetup[table]{
+  labelfont=bf,
+  textfont=it,
+  labelsep=newline,
+  justification=raggedright,
+  singlelinecheck=false,
+  position=top
+}
+\captionsetup[figure]{
+  labelfont=bf,
+  textfont=it,
+  labelsep=newline,
+  justification=raggedright,
+  singlelinecheck=false,
+  position=bottom
+}
+
+% ─── Nota en tablas ──────────────────────────────────────────────────────────
+\newcommand{\notaTabla}[1]{%
+  \vspace{-4pt}\par\noindent{\footnotesize\textit{Nota.} #1}\par\vspace{8pt}%
+}
+
+% ─── Espaciado en tablas ──────────────────────────────────────────────────────
+\renewcommand{\arraystretch}{1.45}
+\setlength{\tabcolsep}{7pt}
+
+% ─── Nuevo tipo de columna justificado ────────────────────────────────────────
+\newcolumntype{J}{>{\RaggedRight\arraybackslash}X}
+
+% ══════════════════════════════════════════════════════════════════════════════
+\begin{document}
+
+%──────────────────────────────────────────────────────────────────────────────
+%  CARÁTULA
+%──────────────────────────────────────────────────────────────────────────────
+\begin{titlepage}
+\thispagestyle{empty}
+\begin{center}
+{\large\bfseries UNIVERSIDAD NACIONAL JOSÉ MARÍA ARGUEDAS}\\[0.2cm]
+{\normalsize\bfseries FACULTAD DE INGENIERÍA}\\[0.1cm]
+{\normalsize\bfseries ESCUELA PROFESIONAL DE INGENIERÍA DE SISTEMAS}\\[0.8cm]
+
+\includegraphics[width=6cm]{logo.jpg}\\[0.6cm]
+
+\rule{\textwidth}{1.5pt}\\[0.3cm]
+{\normalsize\bfseries PROYECTO DE INVESTIGACIÓN}\\[0.15cm]
+{\small PARA OPTAR EL GRADO ACADÉMICO DE BACHILLER EN INGENIERÍA DE SISTEMAS}\\[0.3cm]
+\rule{\textwidth}{1.5pt}\\[0.8cm]
+
+{\large\bfseries
+DESARROLLO DE UN SISTEMA ERP PARA LA MEJORA DE LA EFICIENCIA OPERATIVA EN LOS PROCESOS DE LA EMPRESA FUSIÓN SAN ROQUE, ANDAHUAYLAS
+}\\[1.2cm]
+
+\begin{tabular}{ll}
+  \textbf{Autor:}  & Jhon Danny Silvera Rojas \\[0.5cm]
+  \textbf{Docente:} & Norma Lorena Catacora Flores \\
+\end{tabular}\\[2cm]
+
+\vfill
+{\normalsize Andahuaylas - Apurímac - Perú}\\[0.2cm]
+{\normalsize 2026}
+\end{center}
+\end{titlepage}
+
+%──────────────────────────────────────────────────────────────────────────────
+%  PÁGINAS PRELIMINARES
+%──────────────────────────────────────────────────────────────────────────────
+\pagenumbering{roman}
+\tableofcontents\newpage
+\listoftables\newpage
+\listoffigures\newpage
+\pagenumbering{arabic}
+
+%──────────────────────────────────────────────────────────────────────────────
+%  CONTENIDO POR CAPÍTULOS
+%──────────────────────────────────────────────────────────────────────────────
+\input{datos-generales}
+\input{cap01-introduccion}
+\input{cap02-marco-teorico}
+\input{cap03-materiales-metodos}
+\input{cap04-resultados-discusion}
+\input{cap05-administracion}
+\input{referencias}
+\input{anexos}
+
+\end{document}

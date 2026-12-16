@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023) (preloaded format=pdflatex 2026.5.25)  16 DEC 2026 01:08
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023) (preloaded format=pdflatex 2026.5.25)  16 DEC 2026 09:06
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -247,17 +247,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 26--26
 {/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texlive/texmf-di
 st/fonts/enc/dvips/base/8r.enc}] [2
 
-]
-Underfull \hbox (badness 10000) in paragraph at lines 91--91
-[]|\T1/phv/b/n/9 Hora ini-cio
- []
-
-
-Underfull \hbox (badness 1509) in paragraph at lines 91--91
-[]|\T1/phv/b/n/9 Hora fin con-
- []
-
-[3
+] [3
 
 ]
 Overfull \hbox (4.6617pt too wide) in paragraph at lines 125--125
@@ -284,7 +274,7 @@ LaTeX Info: Redefining \% on input line 17.
 Here is how much of TeX's memory you used:
  3564 strings out of 477950
  55766 string characters out of 5838504
- 1910388 words of memory out of 6000000
+ 1906388 words of memory out of 6000000
  23757 multiletter control sequences out of 15000+600000
  533122 words of font info for 56 fonts, out of 8000000 for 9000
  34 hyphenation exceptions out of 8191
@@ -292,7 +282,7 @@ Here is how much of TeX's memory you used:
 </usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pf
 b></usr/share/texlive/texmf-dist/fonts/type1/urw/helvetic/uhvb8a.pfb></usr/shar
 e/texlive/texmf-dist/fonts/type1/urw/helvetic/uhvr8a.pfb>
-Output written on Ficha-observacion-VD-PRETEST.pdf (5 pages, 47298 bytes).
+Output written on Ficha-observacion-VD-PRETEST.pdf (5 pages, 46861 bytes).
 PDF statistics:
  36 PDF objects out of 1000 (max. 8388607)
  22 compressed objects within 1 object stream

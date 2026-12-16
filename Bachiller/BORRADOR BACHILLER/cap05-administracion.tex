@@ -1,0 +1,153 @@
+%══════════════════════════════════════════════════════════════════════════════
+%  CAPÍTULO V: ADMINISTRACIÓN DEL PROYECTO
+%══════════════════════════════════════════════════════════════════════════════
+\chapter{ADMINISTRACIÓN DEL PROYECTO}
+
+Este capítulo describe la planificación administrativa del proyecto, incluyendo el cronograma de actividades, la estimación del presupuesto y las fuentes de financiamiento. Las cuatro fases de RUP (Inicio, Elaboración, Construcción y Transición) se ejecutan entre el 22 de abril y el 20 de julio de 2026, conforme se detalla en el cronograma de la Tabla~\ref{tab:cronograma}.
+
+\section{Cronograma de Actividades}
+
+El cronograma del proyecto se planificó en concordancia con las cuatro fases de RUP, distribuyendo 90 días calendario entre el 22 de abril y el 20 de julio de 2026. La Tabla~\ref{tab:cronograma} presenta las actividades programadas por mes, indicando la duración en días de cada una según los porcentajes de esfuerzo definidos para cada fase.
+
+\newcommand{\cronoHeader}{\textbf{Actividad} & \textbf{Abr} & \textbf{May} & \textbf{Jun} & \textbf{Jul} & \textbf{Días} \\ \hline}
+\newcommand{\cronoFase}[2]{\multicolumn{6}{p{\textwidth}}{\centering\textbf{#1 (#2)}} \\ \hline}
+\newcommand{\cx}{x}
+
+\begin{table}[H]
+\caption{Cronograma de actividades del proyecto (22 de abril al 20 de julio de 2026)}
+\label{tab:cronograma}
+\small
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{7.7cm}c c c c c}
+\hline
+\multicolumn{6}{p{\textwidth}}{\centering\textbf{CRONOGRAMA DE ACTIVIDADES -- 22 ABRIL A 20 JULIO 2026}} \\
+\hline
+\cronoHeader
+\cronoFase{FASE I: INICIO (\textit{Inception})}{22/04 -- 05/05}
+Identificación de stakeholders & \cx & & & & 3 \\ \hline
+Levantamiento de información & \cx & & & & 4 \\ \hline
+Definición del alcance del sistema & \cx & \cx & & & 4 \\ \hline
+Elaboración de matriz de riesgos & & \cx & & & 3 \\ \hline
+\cronoFase{FASE II: ELABORACIÓN (\textit{Elaboration})}{06/05 -- 27/05}
+Especificación de requerimientos funcionales y no funcionales & & \cx & & & 5 \\ \hline
+Diagramas UML (casos de uso y clases) & & \cx & & & 5 \\ \hline
+Definición de arquitectura del sistema & & \cx & & & 4 \\ \hline
+Prototipos de interfaz (Figma) & & \cx & & & 5 \\ \hline
+Validación con stakeholders y acta de requerimientos & & \cx & & & 3 \\ \hline
+\cronoFase{FASE III: CONSTRUCCIÓN (\textit{Construction})}{28/05 -- 02/07}
+Módulo: usuarios y roles (JWT, RBAC) & & \cx & & & 4 \\ \hline
+Módulo: clientes & & & \cx & & 4 \\ \hline
+Módulo: productos & & & \cx & & 4 \\ \hline
+Módulo: inventario y kardex & & & \cx & & 5 \\ \hline
+Módulo: compras & & & \cx & & 3 \\ \hline
+Módulo: ventas, pedidos y producción & & & \cx & & 7 \\ \hline
+Módulo: caja y facturación SUNAT & & & \cx & & 3 \\ \hline
+Módulo: reportes & & & \cx & & 2 \\ \hline
+Integración de módulos & & & \cx & \cx & 4 \\ \hline
+\cronoFase{FASE IV: TRANSICIÓN (\textit{Transition})}{03/07 -- 20/07}
+Pruebas (unitarias, integración, funcionales) & & & & \cx & 5 \\ \hline
+Capacitación de usuarios (3 sesiones) & & & & \cx & 3 \\ \hline
+Implementación piloto (1 sede) & & & & \cx & 4 \\ \hline
+Despliegue general en las 8 sedes & & & & \cx & 3 \\ \hline
+Validación y aceptación por el gerente & & & & \cx & 3 \\ \hline
+\end{tabularx}
+\normalsize
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.45}
+\end{table}
+\notaTabla{Elaboración propia conforme a las cuatro fases de RUP, con distribución de esfuerzo proporcional a 90 días calendario.}
+
+La distribución de esfuerzo por fase se resume en la Tabla~\ref{tab:esfuerzo_fases}.
+
+\begin{table}[H]
+\caption{Distribución de esfuerzo por fase de RUP}
+\label{tab:esfuerzo_fases}
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{>{\bfseries}p{2.5cm}>{\centering\arraybackslash}p{3cm}>{\centering\arraybackslash}p{2cm}>{\centering\arraybackslash}p{2cm} J}
+\toprule
+\textbf{Fase} & \textbf{Duración} & \textbf{Días} & \textbf{\%} & \textbf{Producto principal} \\
+\midrule
+Inicio & 22/04 -- 05/05 & 14 & 15\,\% & Visión del proyecto, stakeholders, alcance y matriz de riesgos \\
+Elaboración & 06/05 -- 27/05 & 22 & 25\,\% & Requerimientos, diagramas UML, arquitectura y prototipos validados \\
+Construcción & 28/05 -- 02/07 & 36 & 40\,\% & Sistema ERP funcional (todos los módulos) \\
+Transición & 03/07 -- 20/07 & 18 & 20\,\% & Pruebas, capacitación, despliegue y aceptación \\
+\bottomrule
+\end{tabularx}
+\normalsize
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.45}
+\end{table}
+\notaTabla{Elaboración propia con base en la planificación del proyecto RUP. Los porcentajes son aproximados y se ajustan a la duración total de 90 días.}
+
+\section{Presupuesto}
+
+El presupuesto del proyecto se organiza en tres categorías: equipos y materiales, servicios, y materiales de escritorio. Se ha considerado un enfoque de bajo costo, aprovechando herramientas de código abierto y la infraestructura que la empresa pone a disposición. La Tabla~\ref{tab:presupuesto} detalla el presupuesto consolidado.
+
+\begin{table}[H]
+\caption{Presupuesto del proyecto}
+\label{tab:presupuesto}
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{3.5cm}>{\centering\arraybackslash}p{1.8cm}>{\centering\arraybackslash}p{2cm}>{\centering\arraybackslash}p{2cm} J}
+\toprule
+\textbf{Concepto} & \textbf{Cantidad} & \textbf{Costo unitario (S/)} & \textbf{Subtotal (S/)} & \textbf{Observación} \\
+\midrule
+\multicolumn{5}{>{\raggedright\arraybackslash}p{\textwidth}}{\textbf{Equipos/Materiales}} \\
+Laptop de desarrollo (16~GB RAM, SSD 512~GB) & 1 & 3\,200,00 & 3\,200,00 & Computadora personal del desarrollador \\
+Tablet o smartphone para pruebas QR & 1 & 800,00 & 800,00 & Dispositivo móvil para probar la interfaz del cliente \\
+Mouse, teclado y audífonos & 1 lote & 150,00 & 150,00 & Periféricos de trabajo \\
+USB para respaldo de información & 2 & 35,00 & 70,00 & Respaldo de código fuente y base de datos \\
+\midrule
+\multicolumn{5}{>{\raggedright\arraybackslash}p{\textwidth}}{\textbf{Servicios}} \\
+VPS Ubuntu 22.04 LTS (8~vCPU, 16~GB RAM, 200~GB SSD) & Mensual & 180,00 & 540,00 & Servidor para backend, base de datos y frontend (3 meses) \\
+Dominio web (*.com.pe) & Anual & 35,00 & 35,00 & Acceso web al sistema ERP \\
+Internet (conexión del desarrollador) & Mensual & 80,00 & 240,00 & Conexión de 100~Mbps para desarrollo y pruebas (3 meses) \\
+\midrule
+\multicolumn{5}{>{\raggedright\arraybackslash}p{\textwidth}}{\textbf{Materiales de Escritorio}} \\
+Papel bond A4 (millar) & 1 & 25,00 & 25,00 & Impresión de informes y documentación \\
+Lapiceros, lápices y resaltadores & 1 lote & 15,00 & 15,00 & Útiles de escritorio \\
+Archivadores y folders & 1 lote & 10,00 & 10,00 & Organización de documentos \\
+\midrule
+\multicolumn{3}{p{7.3cm}}{\textbf{TOTAL PRESUPUESTO}} & \textbf{5\,085,00} & \\
+\bottomrule
+\end{tabularx}
+\normalsize
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.45}
+\end{table}
+\notaTabla{Elaboración propia. Precios estimados en junio de 2026.}
+
+\subsection{Fuente de Financiamiento}
+
+El financiamiento del proyecto proviene de dos fuentes: la empresa Fusión San Roque, que cubre la totalidad de los costos operativos y de infraestructura, y el desarrollador (autor del trabajo de investigación), quien aporta exclusivamente su equipo de cómputo personal. La Tabla~\ref{tab:financiamiento} presenta la distribución del presupuesto total por fuente de financiamiento.
+
+\begin{table}[H]
+\caption{Distribución del financiamiento}
+\label{tab:financiamiento}
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{3.5cm}>{\centering\arraybackslash}p{2.5cm}>{\centering\arraybackslash}p{2.5cm} J}
+\toprule
+\textbf{Concepto} & \textbf{Desarrollador (S/)} & \textbf{Fusión San Roque (S/)} & \textbf{Detalle} \\
+\midrule
+Equipos y materiales & 3\,200,00 & 1\,020,00 & Laptop del desarrollador; tablet, periféricos y USB financiados \\
+Servicios & 0,00 & 815,00 & VPS, dominio e internet \\
+Materiales de escritorio & 0,00 & 50,00 & Papelería y útiles de oficina \\
+\midrule
+\multicolumn{2}{p{6cm}}{\textbf{TOTAL}} & \textbf{1\,885,00} & \textbf{Presupuesto global: S/ 5\,085,00} \\
+\bottomrule
+\end{tabularx}
+\normalsize
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.45}
+\end{table}
+\notaTabla{Elaboración propia.}
+
+La empresa Fusión San Roque asume la mayor parte del presupuesto, incluyendo los equipos complementarios (dispositivos móviles, periféricos y respaldos), toda la infraestructura tecnológica (servidor VPS y dominio web), la conectividad a internet y los materiales de escritorio. El desarrollador contribuye únicamente con su laptop personal, equipo que ya poseía antes del inicio del proyecto y que constituye su herramienta de trabajo principal.
+
+El presupuesto total estimado para el proyecto es de \textbf{S/\,5\,085,00} (cinco mil ochenta y cinco soles), de los cuales S/\,3\,200,00 son aportados por el desarrollador (en especie, mediante su equipo de cómputo) y S/\,1\,885,00 son financiados directamente por la empresa Fusión San Roque.

@@ -1,0 +1,25 @@
+@startuml secuencia-tomar-pedido
+skinparam backgroundColor #FEFEFE
+skinparam defaultTextAlignment center
+
+actor "Cliente" as C
+participant "Sistema\nERP" as S
+participant "Mesero" as M
+participant "Cocina" as K
+
+C -> C: Escanea código QR\nde la mesa
+C -> S: Accede al menú digital
+activate S
+S --> C: Muestra menú digital\nde la sede
+C -> S: Selecciona productos
+C -> S: Ingresa nombre\ny apellidos
+C -> S: Confirma el pedido
+S -> S: Registra pedido asociado\na mesa y sede
+S --> M: Notifica nuevo pedido\n(tiempo real)
+activate M
+deactivate M
+S --> K: Notifica comandas\na preparar
+activate K
+deactivate K
+deactivate S
+@enduml

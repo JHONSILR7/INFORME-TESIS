@@ -1,0 +1,39 @@
+@startuml actividad-procesar-pago
+skinparam backgroundColor #FEFEFE
+skinparam defaultTextAlignment center
+
+|Cajero|
+start
+:Selecciona venta\nfinalizada;
+:Ingresa tipo de comprobante\ny datos del receptor;
+:Confirma emisión;
+
+|Sistema|
+:Genera XML firmado\ncon certificado digital;
+
+|Sistema|
+:Envía comprobante\na API SUNAT;
+
+|API SUNAT|
+:Procesa y valida\nel comprobante;
+if (Aceptado?) then (Sí)
+  :Devuelve CDR\nde aceptación;
+  |Sistema|
+  :Almacena XML y CDR\nvinculados a la venta;
+  |Cajero|
+  :Entrega comprobante\nal cliente;
+else (No)
+  |Sistema|
+  :Muestra código\nde error SUNAT;
+  |Cajero|
+  :Corrige datos\ny reintenta;
+  |Sistema|
+  :Reenvía a SUNAT;
+  if (Reintentos\nexcedidos?) then (No)
+    -> Corrige datos;
+  else (Sí)
+    :Registra comprobante\nen modo contingencia;
+  endif
+endif
+stop
+@enduml

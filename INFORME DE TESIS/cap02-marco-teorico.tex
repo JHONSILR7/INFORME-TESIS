@@ -24,52 +24,116 @@ Los antecedentes sirvieron para definir la integración, la calidad del sistema 
 
 \subsection{Variable independiente: plataforma web ERP VS}
 
-ERP VS es una plataforma web que integra datos de pedidos, inventarios, producción y cajas. Su estructura permite relacionar la información de varias áreas y evitar registros separados. Un ERP reúne procesos de una organización en módulos que comparten una misma base de datos \parencite{ultrerasEtAl2024,joPark2023}.
+\subsubsection{Plataforma web}
 
-La plataforma fue desarrollada con Go para el servidor, PostgreSQL para la base de datos y Next.js para la parte visual. La comunicación entre la interfaz y el servidor se realizó mediante servicios web. Postman y Visual Studio Code se usaron como herramientas de desarrollo y prueba.
+Una plataforma web se usa desde un navegador y se comunica con un servidor. HTTP permite ese intercambio mediante solicitudes y respuestas. Cada respuesta informa el resultado por medio de un código de estado \parencite{fieldingEtAl2022}. En ERP VS, el usuario trabaja con pantallas web y el servidor procesa las operaciones.
 
-RUP fue seleccionado para ordenar el desarrollo en cuatro fases: inicio, elaboración, construcción y transición \parencite{prihartonoUtami2023}. ERP VS se utilizó durante el postest para los procesos operativos evaluados. La medición de su calidad técnica se mantuvo separada de la comparación de la gestión operativa.
+\subsubsection{Sistema ERP}
 
-La calidad de ERP VS se organizó en cuatro dimensiones, tomando ISO/IEC 25010:2023 como referencia conceptual \parencite{isoIec25010_2023}:
+Un ERP reúne información y procesos de diferentes áreas. No funciona como un grupo de programas aislados. Sus módulos comparten datos y permiten seguir una operación entre varias áreas \parencite{klausEtAl2000}. En este estudio, ERP VS relaciona pedidos, inventarios, producción y cajas. También separa la información por sede y por tipo de usuario.
+
+La integración no garantiza por sí sola una mejora. La facilidad de uso, la estabilidad, el soporte y la participación de los usuarios también influyen en la aceptación de un ERP \parencite{joPark2023}. Por ello, ERP VS fue evaluado con requisitos, casos de prueba, tiempos de respuesta, operaciones sin error y permisos de acceso.
+
+\subsubsection{Metodología RUP}
+
+RUP organiza el desarrollo en cuatro fases: inicio, elaboración, construcción y transición. No es un proceso rígido. Permite revisar el trabajo en varias iteraciones y da importancia a los casos de uso y a la arquitectura del sistema \parencite{kruchten2004}. En ERP VS, estas fases sirvieron para delimitar el alcance, preparar los modelos, construir los módulos y entregar la plataforma.
+
+\subsubsection{Tecnologías usadas en ERP VS}
+
+Go es un lenguaje de programación de propósito general. Trabaja con tipos definidos, paquetes y funciones para realizar tareas de manera concurrente \parencite{goSpec}. En ERP VS se utilizó para las operaciones del servidor.
+
+PostgreSQL es un sistema de base de datos de código abierto. Admite relaciones entre tablas, claves foráneas, transacciones y consultas SQL \parencite{postgresqlDocs}. Se utilizó para guardar la información compartida por los módulos.
+
+Next.js es un marco de trabajo basado en React para construir aplicaciones web. Incluye herramientas para organizar páginas, componentes y comunicación con el servidor \parencite{nextjsDocs}. En ERP VS se utilizó para las pantallas que emplean los usuarios.
+
+La comunicación entre las pantallas y el servidor se organizó mediante servicios REST. REST separa las funciones del cliente y del servidor, y plantea que cada solicitud contenga la información necesaria para ser atendida \parencite{fielding2000}. Los datos de ERP VS se intercambian en formato JSON.
+
+\subsubsection{Comprobantes electrónicos}
+
+La normativa peruana dispone que la transferencia de bienes y la prestación de servicios se sustenten con comprobantes de pago. SUNAT regula sus requisitos y los sistemas de emisión electrónica \parencite{sunatLeyComprobantes,sunatResolucion097}. ERP VS incluye el envío y la consulta de comprobantes electrónicos como parte del proceso de caja.
+
+\subsubsection{Calidad del producto de software}
+
+ISO/IEC 25010:2023 presenta un modelo para revisar la calidad de un producto de software. El modelo contiene nueve características: adecuación funcional, eficiencia de desempeño, compatibilidad, capacidad de interacción, fiabilidad, seguridad, mantenibilidad, flexibilidad y seguridad frente a daños \parencite{isoIec25010_2023}. La investigación tomó cuatro de ellas porque se relacionan directamente con las pruebas realizadas a ERP VS:
 
 \begin{itemize}
-  \item \textbf{Adecuación funcional:} correspondencia entre las funciones requeridas y las funciones implementadas.
-  \item \textbf{Eficiencia de desempeño:} tiempo de respuesta de las operaciones principales.
-  \item \textbf{Fiabilidad:} capacidad de completar las operaciones ensayadas sin error y obtener la aceptación de los comprobantes de prueba.
-  \item \textbf{Seguridad:} aplicación de permisos y bloqueo de accesos no autorizados.
+  \item \textbf{Adecuación funcional:} permite revisar si las funciones solicitadas están presentes y cumplen lo esperado.
+  \item \textbf{Eficiencia de desempeño:} permite revisar el tiempo que necesita el sistema para responder.
+  \item \textbf{Fiabilidad:} permite comprobar si las operaciones terminan sin errores durante las pruebas.
+  \item \textbf{Seguridad:} permite verificar los permisos y el bloqueo de accesos no autorizados.
 \end{itemize}
 
-Cada dimensión se caracterizó mediante dos indicadores. La evaluación distinguió la existencia de una función de su comportamiento durante la prueba, así como el tiempo de respuesta de la corrección de la operación. La Tabla~\ref{tab:resultados-vi-resumen} reúne los ocho resultados de la versión evaluada.
+Cada dimensión se midió con dos indicadores. Se diferenció entre tener una función implementada y obtener el resultado esperado al probarla.
 
 \subsection{Variable dependiente: gestión operativa}
 
-La gestión operativa comprende las actividades diarias mediante las cuales una empresa organiza sus recursos y entrega productos o servicios. En el estudio se delimitó a cuatro dimensiones: pedidos, inventarios, producción y cajas \parencite{morilloZavaleta2023,leeEtAl2024}.
+La gestión operativa reúne las actividades diarias necesarias para atender al cliente y organizar los recursos de una empresa. La estandarización ayuda a que estas actividades sigan pasos definidos y puedan medirse \parencite{morilloZavaleta2023}. En esta investigación se trabajó con pedidos, inventarios, producción y cajas.
 
 \paragraph{Gestión de pedidos}
-Comprende el registro de la solicitud, su envío al área responsable y la verificación de la entrega. Se definieron como indicadores el tiempo promedio de registro y envío y el porcentaje de pedidos entregados correctamente.
+Comprende el registro de lo solicitado, su envío al área responsable y la comprobación de la entrega. Las aplicaciones web pueden reducir tareas manuales y el tiempo empleado en este proceso \parencite{orozco2024,marroquinValverde2023}. Se midieron el tiempo promedio de registro y envío y el porcentaje de pedidos entregados correctamente.
 
 \paragraph{Gestión de inventarios}
-Comprende los conteos y la consulta de existencias disponibles. Se definieron como indicadores el porcentaje de productos con stock correcto y el tiempo promedio de consulta de existencias.
+Comprende el registro de entradas y salidas, el conteo físico y la consulta de existencias. El control del inventario forma parte de la eficiencia operativa en los servicios de alimentos \parencite{kwak2025}. Se midieron el porcentaje de productos con stock correcto y el tiempo promedio de consulta.
 
 \paragraph{Gestión de producción}
-Comprende la integración de los requerimientos enviados por las sedes. Se definieron como indicadores el tiempo promedio de consolidación y el porcentaje de requerimientos consolidados correctamente.
+Comprende la reunión de los requerimientos enviados por las sedes y la preparación de las cantidades solicitadas. El uso de herramientas digitales en las tareas internas puede apoyar la productividad de los restaurantes \parencite{leeEtAl2024}. Se midieron el tiempo promedio de consolidación y el porcentaje de líneas consolidadas correctamente.
 
 \paragraph{Gestión de cajas}
-Comprende la preparación y verificación del cierre de cada turno. Se definieron como indicadores el tiempo promedio de elaboración del cierre y la diferencia promedio absoluta de caja.
+Comprende el registro de cobros y movimientos, seguido por la revisión del dinero al terminar el turno. El control de estos datos ayuda a revisar la tesorería de un restaurante \parencite{martinez2024}. Se midieron el tiempo promedio de elaboración del cierre y la diferencia promedio absoluta de caja.
 
 \section{Definición de términos}
 
+\textbf{API:} medio que permite que dos partes de un sistema intercambien datos y soliciten operaciones.
+
+\textbf{Base de datos:} conjunto organizado de datos que pueden guardarse, consultarse y actualizarse.
+
+\textbf{Caja:} registro de cobros, ingresos, salidas y saldo de un punto de venta durante un turno.
+
+\textbf{Cierre de caja:} revisión realizada al final del turno para comparar los movimientos registrados con el dinero contado.
+
 \textbf{Comanda digital:} registro electrónico de los productos solicitados, cantidades, observaciones, hora y estado de atención.
 
+\textbf{Comprobante electrónico:} documento digital que sustenta una venta y se comunica a SUNAT.
+
+\textbf{Consolidación de producción:} reunión de las solicitudes de varias sedes en una sola relación de productos y cantidades.
+
+\textbf{Diferencia de caja:} distancia entre el monto esperado por el sistema y el monto contado al cerrar el turno.
+
 \textbf{Error operativo:} dato o acción que no coincide con lo esperado durante una tarea.
+
+\textbf{ERP:} sistema formado por módulos que comparten información de distintas áreas de una empresa.
+
+\textbf{ERP VS:} plataforma web desarrollada para integrar las operaciones de Fusión San Roque.
+
+\textbf{Fusión San Roque:} empresa de pastelería, panadería y cafetería ubicada en Andahuaylas. En el estudio se analizaron sus operaciones de pedidos, inventarios, producción y cajas.
 
 \textbf{Impacto de la plataforma:} cambio observado entre los indicadores anteriores y posteriores al uso de ERP VS.
 
 \textbf{Incidencia operativa:} problema que detiene, retrasa o cambia una operación.
 
+\textbf{Inventario:} registro de los productos e insumos disponibles y de sus movimientos.
+
+\textbf{Kárdex:} historial de entradas, salidas y saldo de un producto o insumo.
+
+\textbf{Pedido:} solicitud de uno o más productos realizada para ser preparada, entregada y cobrada.
+
+\textbf{Perfil de usuario:} grupo de permisos asignado según las funciones de una persona dentro de la empresa.
+
+\textbf{Plataforma web:} sistema al que se accede mediante un navegador conectado a una red.
+
+\textbf{Producción:} preparación de productos a partir de solicitudes, cantidades e insumos definidos.
+
 \textbf{Quiebre de stock:} situación en la que la cantidad disponible no alcanza para atender una solicitud.
 
+\textbf{Sede:} local de la empresa que registra y consulta sus propias operaciones dentro de ERP VS.
+
+\textbf{Stock:} cantidad disponible de un producto o insumo en un momento determinado.
+
+\textbf{SUNAT:} entidad peruana que administra los tributos y recibe la información de los comprobantes electrónicos.
+
 \textbf{Tiempo de ciclo:} tiempo transcurrido desde el inicio hasta el final de una operación.
+
+\textbf{Tiempo de respuesta:} tiempo que tarda el sistema en responder una solicitud del usuario.
 
 \section{Formulación de hipótesis}
 

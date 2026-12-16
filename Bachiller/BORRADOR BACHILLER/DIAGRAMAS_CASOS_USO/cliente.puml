@@ -1,0 +1,49 @@
+@startuml CLIENTE
+skinparam backgroundColor #FEFEFE
+skinparam defaultTextAlignment center
+skinparam linetype polyline
+skinparam shadowing true
+skinparam roundcorner 12
+skinparam actorStyle awesome
+skinparam usecase {
+  BackgroundColor #FFFDE7
+  BorderColor #F57F17
+  FontSize 11
+  FontColor #F57F17
+  BorderThickness 2
+}
+skinparam actor {
+  BorderColor #F57F17
+  FontColor #F57F17
+  FontSize 13
+  FontStyle bold
+}
+skinparam rectangle {
+  BackgroundColor #F8F9FA
+  BorderColor #F57F17
+  BorderThickness 2
+  FontColor #F57F17
+  FontSize 12
+  FontStyle bold
+}
+
+left to right direction
+scale 0.75
+
+actor Cliente as A
+
+rectangle "Sistema ERP\nFusion San Roque" as S {
+  usecase "Escanear QR\ny hacer pedido" as CU1
+  usecase "Escanear codigo\nQR de la mesa" as CU1a
+  usecase "Visualizar\nmenu digital" as CU1b
+  usecase "Realizar pedido\ndesde mesa" as CU1c
+  usecase "Personalizar\nproducto" as CU1d
+}
+
+A --> CU1
+CU1 <-- CU1a : <<include>>
+CU1 <-- CU1b : <<include>>
+CU1 <-- CU1c : <<include>>
+CU1 <-- CU1d : <<extend>>
+
+@enduml

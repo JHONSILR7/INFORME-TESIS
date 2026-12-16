@@ -1,0 +1,198 @@
+%══════════════════════════════════════════════════════════════════════════════
+%  CAPÍTULO II: MARCO TEÓRICO
+%══════════════════════════════════════════════════════════════════════════════
+\chapter{MARCO TEÓRICO}
+
+\section{Antecedentes de investigación}
+
+\subsection{Antecedentes internacionales}
+
+Muñoz Escudero (2024) estudió cómo se implementaron sistemas ERP en empresas de servicios en Panamá, y entre sus hallazgos destaca que centralizar la información reduce considerablemente las tareas repetitivas y los errores provocados por el ingreso manual de datos. Un punto clave de su trabajo es que el éxito del proyecto está estrechamente ligado a un levantamiento de requerimientos riguroso desde las primeras etapas. Fusión San Roque opera en múltiples sedes con procesos heterogéneos entre locales, lo que eleva el riesgo de que las especificaciones queden incompletas si no se trabaja con cuidado desde el inicio.
+
+Haro et al.\ (2023) formularon un modelo de cinco fases para implementar ERP en pymes latinoamericanas. Los autores insisten en dos aspectos que suelen pasarse por alto: adaptar la solución a la cultura organizacional de cada empresa, y destinar recursos suficientes a la capacitación del personal. Sin esto último, la adopción del sistema tiende a fracasar independientemente de la calidad técnica del software. Ambas recomendaciones influyen directamente en la estrategia de implementación y transición que se desarrolla en la Fase IV de RUP del presente proyecto.
+
+La Universidad Rey Juan Carlos de España \citep{urjc2024} documentó, en su repositorio institucional Burjc Digital, los resultados de una migración hacia un ERP moderno en el entorno empresarial europeo, reportando mejoras sustanciales en el rendimiento operativo de las organizaciones que consolidaron sus sistemas fragmentados en una plataforma integrada. El estudio destacó que la unificación de datos en un repositorio común elimina la duplicidad de registros y mejora la coherencia de la información disponible para la gestión gerencial. Aunque el contexto europeo difiere del peruano, los principios estructurales que describe son transferibles: la integración de módulos de inventarios, ventas y facturación en un mismo entorno genera sinergias que ningún sistema aislado puede replicar.
+
+\subsection{Antecedentes nacionales}
+
+Caceda Ugaz (2022) documentó la implementación de un sistema ERP en una constructora limeña utilizando la metodología RUP, con resultados positivos: mejor calidad en la información contable y menos tiempo para generar reportes financieros. Su sistema integró cuatro módulos fundamentales --compras, inventarios, caja y bancos, y contabilidad-- todos articulados sobre una base de datos centralizada. Lo valioso de este trabajo es que demuestra, con un caso concreto, que RUP funciona bien en proyectos ERP de complejidad media-alta, porque su estructura por fases iterativas ayuda a manejar los riesgos que aparecen cuando se integran múltiples módulos.
+
+Vásquez Chinchay \citep{vasquez2023}, en su investigación presentada en la Universidad Privada del Norte, describió la implementación de un sistema ERP para mejorar los procesos operativos contables de la empresa Level Up Investments SAC, Lima. El estudio encontró que el sistema permitió automatizar el registro de información generada por las distintas áreas y establecer procedimientos estandarizados para el flujo de datos entre departamentos. Uno de los hallazgos más relevantes fue el período de adaptación que la empresa debió atravesar: los colaboradores requirieron tiempo de acompañamiento para internalizar los nuevos flujos de trabajo, lo que confirma que la resistencia al cambio organizacional es uno de los principales obstáculos de cualquier implementación ERP. Para Fusión San Roque, un negocio familiar del sector gastronómico, esta dimensión humana merece atención desde la etapa de diseño del plan de capacitación.
+
+Mapping Professional S.R.L. \citep{mapping2022}, cuya investigación se encuentra registrada en el Repositorio Académico de la Universidad Peruana de Ciencias Aplicadas y en Alicia CONCYTEC, analizó la optimización de procesos comerciales y logísticos mediante la implementación de un ERP. El estudio documentó mejoras simultáneas en tres dimensiones que también definen la eficiencia operativa de Fusión San Roque: el control de inventarios, la gestión de pedidos y la facturación. El hecho de que estas tres áreas mostraran progresos de forma articulada --no de manera aislada-- es evidencia de que la integración sistémica produce efectos compuestos que ningún sistema parcial puede replicar.
+
+Quispe Figueroa et al.\ (2024) relataron la puesta en marcha del ERP Odoo en una ferretería de Cusco, donde se lograron reducir los errores de inventario del 20\% al 5\% y el tiempo de facturación de 7 a 3 minutos. Los propios autores atribuyen estos resultados a que el sistema unifica en un solo entorno los módulos que antes operaban de forma independiente. Este antecedente resulta especialmente útil para el presente trabajo por dos razones: se trata de una empresa peruana de tamaño similar al de Fusión San Roque, y comparte el mismo problema de gestión descentralizada de inventarios. Además, ofrece un precedente metodológico valioso al utilizar un diseño longitudinal con medición antes y después de la implementación.
+
+\subsection{Antecedentes locales}
+
+Al revisar los repositorios institucionales de la región, en particular el de la Universidad Nacional José María Arguedas (UNAJMA) y los de otras universidades con sede en Apurímac como la UTEA y la UNAMBA, no se encontraron investigaciones que documenten la implementación de un sistema ERP en empresas del sector gastronómico de Andahuaylas. Tampoco se hallaron tesis que aborden la transformación digital de pastelerías o cafeterías en la provincia mediante plataformas integradas. Esto tiene una explicación sencilla: el tejido empresarial de la zona está compuesto en su mayoría por microempresas que operan con herramientas manuales o, cuando mucho, con software de propósito general que no se comunica entre sí, así que todavía no había necesidad ni demanda de soluciones tecnológicas más elaboradas.
+
+Lejos de representar una debilidad para el estudio, este vacío fortalece su pertinencia. El proyecto que aquí se presenta se sitúa como el primer esfuerzo sistemático por diseñar, desarrollar e incorporar un sistema ERP específicamente pensado para una pastelería-cafetería andahuaylina con múltiples sedes. No existe, hasta donde se ha podido rastrear, un antecedente que combine en una sola plataforma los módulos de inventarios, pedidos, producción, caja y facturación electrónica con las particularidades operativas de un negocio gastronómico de esta provincia. Por lo tanto, la investigación no solo responde a una necesidad puntual de Fusión San Roque, sino que inaugura una línea de trabajo aplicado que podría replicarse en otras empresas similares de Andahuaylas y de la sierra sur peruana. Esta realidad convierte al proyecto en un aporte original tanto para la Escuela Profesional de Ingeniería de Sistemas de la UNAJMA como para el ecosistema emprendedor de la provincia.
+
+\section{Bases teóricas}
+
+\subsection{Sistemas ERP}
+
+\subsubsection{Definición de sistema ERP}
+
+Los sistemas de Planificación de Recursos Empresariales (ERP, por sus siglas en inglés \textit{Enterprise Resource Planning}) son definidos por \citet{laudon2016} como aplicaciones empresariales que integran los procesos de negocio en las áreas de manufactura y producción, finanzas y contabilidad, ventas y marketing, y recursos humanos en un único sistema de software, permitiendo que la información fluya sin interrupciones a través de la organización. Antes de la aparición de este tipo de sistemas, las empresas operaban con aplicaciones aisladas para cada función, lo que generaba redundancia de datos e inconsistencias entre las distintas áreas.
+
+\citet{monk2013} complementan esta definición al señalar que un ERP integra en una sola base de datos central la información de las diferentes funciones de una organización, de modo que un dato ingresado una sola vez en cualquier módulo del sistema queda disponible de forma inmediata para el resto de los procesos que lo requieran. Esta es precisamente la propiedad que distingue a un ERP de un conjunto de programas de gestión independientes: la integración, no la simple automatización de tareas aisladas.
+
+\subsubsection{Características de los sistemas ERP}
+
+De acuerdo con \citet{laudon2016} y \citet{monk2013}, los sistemas ERP presentan las siguientes características que los distinguen de otras herramientas de gestión empresarial:
+
+\begin{itemize}
+  \item \textbf{Integración.} Los módulos del sistema comparten una misma base de datos y se comunican entre sí en tiempo real, eliminando la necesidad de transferir información manualmente entre áreas.
+  \item \textbf{Modularidad.} El sistema puede implementarse por etapas, activando únicamente los módulos que la organización necesita en cada momento, sin que ello comprometa la coherencia del conjunto.
+  \item \textbf{Estandarización de procesos.} La adopción de un ERP obliga a la organización a definir y documentar sus procesos de negocio con un nivel de detalle que rara vez existe cuando estos se ejecutan de manera informal.
+  \item \textbf{Centralización de datos.} Toda la información generada por los distintos módulos se almacena en un repositorio único, lo que garantiza su integridad y evita las versiones contradictorias de un mismo dato.
+  \item \textbf{Trazabilidad.} El sistema permite reconstruir el historial completo de cada operación registrada, lo que facilita el control interno y el cumplimiento de obligaciones normativas.
+\end{itemize}
+
+\subsubsection{Módulos funcionales de un sistema ERP gastronómico}
+
+Para el caso concreto de Fusión San Roque, con su estructura multisede, el ERP incluye los siguientes módulos funcionales \citep{laudon2016, monk2013}:
+
+\begin{itemize}
+  \item \textbf{Módulo de inventarios.} Permite el registro, seguimiento y control de los productos e insumos disponibles, facilitando la gestión de entradas y salidas de stock en tiempo real con kardex digital. En negocios de alimentos, este módulo incorpora alertas de stock mínimo configuradas según los patrones de consumo de cada sede.
+  \item \textbf{Módulo de gestión de pedidos.} Automatiza el proceso de recepción, organización y seguimiento de los pedidos de los clientes mediante código QR con gestión de mesas, eliminando los tiempos de espera y reduciendo los errores de comunicación en la transmisión verbal del pedido.
+  \item \textbf{Módulo de producción.} Gestiona las órdenes de trabajo y el consumo de insumos, vinculando la producción con el inventario para registrar automáticamente cada salida de materia prima.
+  \item \textbf{Módulo de control de caja.} Gestiona los movimientos económicos diarios, registrando ingresos y egresos de manera ordenada. Su integración con el módulo de facturación electrónica asegura que cada transacción quede registrada contablemente en el momento mismo de su emisión fiscal.
+  \item \textbf{Módulo de facturación electrónica.} Permite la emisión de comprobantes electrónicos en cumplimiento de los requerimientos de la SUNAT, conectándose con su API para la validación y registro de comprobantes bajo el estándar UBL 2.1.
+  \item \textbf{Módulo de administración de roles y usuarios.} Gestiona el acceso y los permisos del personal dentro del sistema, garantizando la seguridad de la información y la trazabilidad de las operaciones por usuario en cada una de las ocho sedes.
+\end{itemize}
+
+\subsection{Eficiencia operativa}
+
+\subsubsection{Definición de eficiencia operativa}
+
+\citet{heizer2015} definen la productividad --concepto sobre el que se sustenta la eficiencia operativa-- como la razón entre las salidas (bienes y servicios) y las entradas (recursos como mano de obra y capital) de un proceso; para estos autores, la eficiencia consiste en hacer bien el trabajo con el mínimo de recursos, mientras que la eficacia es el logro de los objetivos. Esta distinción es relevante para una investigación que busca mejorar la razón entre lo que una empresa produce (pedidos atendidos, comprobantes emitidos, insumos correctamente controlados) y los recursos que consume para lograrlo (tiempo del personal, insumos, horas de atención).
+
+\citet{heizer2008}, en su análisis de las decisiones tácticas de la dirección de operaciones, sitúan la eficiencia operativa en la capacidad de un sistema productivo para ejecutar sus procesos --gestión de inventarios, programación de la producción, planificación de necesidades de materiales-- de forma que se minimicen los tiempos ociosos, los excesos de stock y los errores de coordinación entre áreas. Los autores destacan que los sistemas de planificación de recursos (MRP y, en su evolución, ERP) son la herramienta que permite sincronizar estas decisiones tácticas entre los distintos departamentos de la organización.
+
+\subsubsection{Dimensiones de la eficiencia operativa}
+
+En este trabajo, la eficiencia operativa se analiza a partir de tres dimensiones que corresponden directamente con los módulos del sistema ERP desarrollado:
+
+\paragraph{Control de inventarios.} \citet{heizer2008} definen la gestión de inventarios como el conjunto de decisiones orientadas a determinar cuánto y cuándo pedir o producir, de manera que se satisfaga la demanda sin incurrir en costos innecesarios de mantenimiento o en rupturas de stock. En el sector gastronómico, la gestión de inventarios adquiere una complejidad adicional debido a la perecibilidad de los insumos, lo que exige sistemas de control capaces de anticipar el punto de reorden antes de que se produzca el desabastecimiento.
+
+\paragraph{Gestión de pedidos.} \citet{heizer2015} enmarcan la gestión de pedidos dentro de la programación de operaciones, entendida como la asignación en el tiempo de los recursos disponibles para atender la demanda de los clientes en el menor tiempo posible y con el menor número de errores. En una cafetería con múltiples sedes, la eficiencia en este proceso determina directamente la velocidad de atención y la satisfacción del cliente.
+
+\paragraph{Control de caja y facturación electrónica.} El control de caja implica el registro y seguimiento sistemático de los movimientos económicos de la empresa, garantizando la exactitud de la información financiera \citep{heizer2015}. La facturación electrónica, por su parte, es el proceso de emisión de comprobantes de pago digitales validados por la SUNAT, obligatoria para el 100\% de los contribuyentes peruanos desde junio de 2022 \citep{edicom2024}. La integración de ambas funciones en un único sistema elimina la desconexión que suele existir entre el registro de una venta y la emisión del comprobante correspondiente.
+
+\subsubsection{Indicadores de eficiencia operativa}
+
+Para medir el impacto del sistema ERP sobre la eficiencia operativa, se consideran los siguientes indicadores por dimensión:
+
+\begin{itemize}
+  \item \textbf{Control de inventarios:} porcentaje de error en el registro de entradas y salidas de stock, tiempo promedio de actualización del inventario, y número de incidencias por desabastecimiento.
+  \item \textbf{Gestión de pedidos:} tiempo promedio de procesamiento de un pedido desde su recepción hasta su entrega, porcentaje de pedidos con errores, y número de pedidos atendidos por hora en periodos de alta demanda.
+  \item \textbf{Control de caja y facturación electrónica:} tiempo promedio de emisión de un comprobante electrónico, porcentaje de comprobantes emitidos dentro del plazo legal, y exactitud del cuadre de caja diario.
+\end{itemize}
+
+\subsection{Metodologías de desarrollo de software}
+
+En esta sección se revisan las principales metodologías de desarrollo de software reportadas en la literatura, contrastándolas con las necesidades del sistema ERP de Fusión San Roque.
+
+\subsubsection{A. Ciclo clásico (modelo en cascada)}
+
+El ciclo clásico organiza el desarrollo en una secuencia lineal de etapas: investigación preliminar y planificación, análisis de requisitos, diseño del sistema, implementación, integración y pruebas, y mantenimiento. Su ventaja es la simplicidad de gestión, ya que cada etapa tiene entregables claros. Su limitación principal es la rigidez frente a cambios de requerimientos, algo que en un sistema multisede como el de Fusión San Roque puede ser problemático, porque los requisitos se ajustan conforme se valida el sistema con los distintos actores.
+
+\subsubsection{B. Scrum (metodología ágil)}
+
+Scrum organiza el desarrollo en iteraciones cortas llamadas \textit{sprints}, con entregas incrementales de software funcional. Su fortaleza es la capacidad de adaptarse rápido a los cambios y mantener al cliente involucrado durante todo el desarrollo. Sin embargo, Scrum no prescribe cómo documentar la arquitectura ni cómo modelar el dominio del sistema. Para este proyecto, donde la integración entre seis módulos exige un diseño arquitectónico sólido definido con anticipación, eso es una limitación.
+
+\subsubsection{C. eXtreme Programming (XP)}
+
+XP es una metodología ágil centrada en prácticas como la programación en parejas, la integración continua y el desarrollo guiado por pruebas. Su enfoque es más técnico que gerencial y funciona bien en equipos pequeños. Al no enfatizar la fase de análisis arquitectónico previo, incrementa el riesgo de retrabajo cuando el sistema involucra múltiples módulos que deben integrarse de forma coherente desde el inicio.
+
+\subsubsection{D. Según Roger Pressman}
+
+Pressman clasifica los modelos de proceso en tres tipos: el modelo incremental, que combina elementos del modelo en cascada con la filosofía iterativa; el modelo de prototipado, que construye versiones preliminares del sistema para validar requerimientos; y el modelo en cascada. Todos comparten la dificultad de gestionar cambios de requerimientos una vez iniciada la construcción, y no incorporan de forma nativa una notación estándar como UML.
+
+\subsubsection{RUP como metodología seleccionada}
+
+RUP conserva la posibilidad de iterar frente a cambios de requerimientos (a diferencia del ciclo clásico y los modelos de Pressman), pero exige definir la arquitectura del sistema de forma explícita antes de la construcción masiva (a diferencia de Scrum y XP). Eso lo hace adecuado para un sistema donde seis módulos deben integrarse sobre una infraestructura multisede. El presente proyecto adopta RUP como metodología de desarrollo.
+
+\subsection{Rational Unified Process (RUP)}
+
+\subsubsection{Definición de RUP}
+
+El Proceso Unificado de Rational (RUP) es un marco de desarrollo de software de carácter iterativo e incremental que distribuye tareas y responsabilidades de forma ordenada, con el fin de producir software que realmente responda a las necesidades del usuario \citep{kruchten2004}. RUP es configurable y se ajusta a las características de cada proyecto, permitiendo reducir o ampliar el conjunto de artefactos según la complejidad del sistema y el tamaño del equipo de trabajo.
+
+\subsubsection{Historia de RUP}
+
+RUP fue desarrollado por Rational Software tomando como base tres fuentes principales: el Proceso Objectory de Ivar Jacobson, el método Booch de Grady Booch y el OMT de James Rumbaugh. Su primera versión formal apareció en 1998 y fue evolucionando a la par que se consolidaba el estándar UML, hasta convertirse en uno de los marcos de proceso más influyentes en ingeniería de software empresarial durante la primera década del siglo XXI.
+
+\subsubsection{Principios de RUP}
+
+RUP se sostiene sobre seis principios: desarrollo iterativo, gestión de requisitos, uso de arquitecturas basadas en componentes, modelado visual con UML, verificación continua de la calidad y control de cambios. Tomados en conjunto, estos principios buscan que el sistema madure de manera ordenada y que los riesgos se gestionen durante todo el proyecto, sin que se acumule deuda técnica hacia el final del desarrollo.
+
+\subsubsection{Características de RUP}
+
+Las tres características más relevantes de RUP son su orientación a casos de uso, su énfasis en la arquitectura y su naturaleza iterativa e incremental. La orientación a casos de uso garantiza que el desarrollo responda a las necesidades reales de los actores del sistema, evitando invertir tiempo en funcionalidades que nadie usará. El énfasis en la arquitectura, en cambio, busca que el sistema sea robusto y mantenible desde las primeras iteraciones, algo crítico en un ERP donde la integración entre módulos define si el conjunto funciona o no.
+
+\subsubsection{Disciplinas de RUP}
+
+RUP organiza el trabajo en nueve disciplinas que se ejecutan con distinta intensidad según la fase del proyecto:
+
+\begin{itemize}
+  \item \textbf{Modelado del negocio:} entiende y documenta los procesos de negocio que el sistema debe soportar.
+  \item \textbf{Requisitos:} captura y especifica las necesidades funcionales y no funcionales del sistema.
+  \item \textbf{Análisis y diseño:} transforma los requisitos en una arquitectura de software coherente y verificable.
+  \item \textbf{Implementación:} produce el código fuente y los componentes ejecutables del sistema.
+  \item \textbf{Pruebas:} verifica que el sistema cumple con lo especificado en cada iteración.
+  \item \textbf{Despliegue:} pone el sistema a disposición de los usuarios en el entorno de producción.
+  \item \textbf{Gestión de configuración:} controla los cambios sobre los artefactos del proyecto a lo largo del tiempo.
+  \item \textbf{Gestión del proyecto:} planifica, monitorea y controla el avance del desarrollo.
+  \item \textbf{Entorno:} provee las herramientas y procesos necesarios para el equipo de desarrollo.
+\end{itemize}
+
+\subsubsection{Fases de RUP}
+
+El ciclo de vida del software en RUP se organiza en cuatro fases secuenciales, cada una con hitos de control bien definidos:
+
+\begin{itemize}
+  \item \textbf{Inicio (\textit{Inception}):} delimita el alcance del proyecto, identifica los riesgos principales y establece los casos de uso críticos que justifican el desarrollo.
+  \item \textbf{Elaboración (\textit{Elaboration}):} define la arquitectura base del sistema, refina el plan de proyecto y detalla los requerimientos funcionales y no funcionales.
+  \item \textbf{Construcción (\textit{Construction}):} desarrolla el sistema de forma iterativa e incremental hasta contar con un producto listo para entregar.
+  \item \textbf{Transición (\textit{Transition}):} asegura que el software llegue a los usuarios finales en condiciones de ser operado correctamente, incluyendo pruebas de aceptación, capacitación y despliegue en producción.
+\end{itemize}
+
+\subsubsection{Ventajas de RUP}
+
+Para proyectos de mediana y alta complejidad, RUP ofrece ventajas concretas: permite detectar y gestionar riesgos temprano al priorizar los casos de uso críticos desde el inicio, facilita la comunicación con los \textit{stakeholders} gracias a los artefactos UML, y sostiene la calidad del producto mediante iteraciones con revisión continua.
+
+\subsubsection{Desventajas de RUP}
+
+RUP también tiene limitaciones. Si no se adapta bien al tamaño del proyecto, puede volverse excesivamente burocrático y consumir tiempo valioso en artefactos que no aportan valor real. Además, requiere que el equipo tenga experiencia en la elaboración de modelos UML, algo que no siempre está disponible. Para mitigar estos problemas, en el presente proyecto se aplica un RUP adaptado (\textit{tailored}): se conservan los artefactos que ayudan a gestionar el riesgo y a comunicarse con los \textit{stakeholders}.
+
+\subsubsection{Aplicación de RUP en sistemas ERP}
+
+La complejidad modular de un ERP, la diversidad de actores involucrados y la tendencia de los requisitos a cambiar durante el desarrollo hacen que RUP encaje bien con este tipo de proyectos. La fase de elaboración es especialmente útil porque permite definir cómo se integrarán los módulos antes de entrar al desarrollo masivo, reduciendo el riesgo de incompatibilidades que de otro modo solo aparecerían en etapas avanzadas de la construcción \citep{caceda2022}.
+
+\subsubsection{Justificación de la metodología RUP}
+
+El sistema ERP de Fusión San Roque tiene ocho actores con roles distintos (administrador, almacenero, cajero, mesero, cocina, barrista, cliente y repartidor), seis módulos que deben integrarse de forma coherente, requisitos que pueden evolucionar durante el desarrollo y una arquitectura multisede que exige decisiones de diseño sólidas desde el principio. RUP ofrece el marco estructural necesario para avanzar con orden y con calidad verificable en cada fase.
+
+\subsection{UML (Lenguaje Unificado de Modelado)}
+
+UML es el estándar de la industria para especificar, visualizar, construir y documentar los artefactos de un sistema de software \citep{rumbaugh2004}. En este proyecto se utilizan dos tipos de diagramas: los de casos de uso, para representar cómo interactúan los actores con el sistema, y los de clases, para describir la estructura estática del dominio. Ambos fueron elaborados en StarUML y revisados con los \textit{stakeholders} de la empresa antes de iniciar la construcción del sistema.
+
+\subsection{Arquitectura hexagonal}
+
+La arquitectura hexagonal, propuesta originalmente por Alistair Cockburn, separa el núcleo de la lógica de negocio de los mecanismos de entrada y salida mediante interfaces llamadas puertos. Esta separación tiene ventajas prácticas: simplifica las pruebas unitarias, permite cambiar la tecnología de persistencia o la interfaz de usuario sin tocar el dominio, y reduce el acoplamiento entre las capas del sistema. En el \textit{backend} del ERP, esta arquitectura se implementa en Go y el código se organiza en tres capas: dominio, aplicación e infraestructura.
+
+\subsection{Next.js}
+
+Next.js es un \textit{framework} de React orientado al desarrollo de aplicaciones web con renderizado del lado del servidor (SSR) y generación estática de páginas. Su capacidad de hidratación parcial y su sistema de enrutamiento basado en el sistema de archivos lo hacen una opción adecuada para interfaces que necesitan cargar rápido en dispositivos móviles, como la pantalla de pedidos QR del sistema ERP.
+
+\subsection{Go}
+
+Go es un lenguaje compilado, con tipado estático y soporte nativo para concurrencia mediante \textit{goroutines} y canales. Su bajo consumo de memoria, su velocidad de compilación y la solidez de su biblioteca estándar lo convierten en una opción adecuada para construir APIs REST de alto rendimiento en entornos con infraestructura limitada, que es exactamente el escenario del servidor VPS donde se desplegará el sistema ERP de Fusión San Roque.
+
+\subsection{PostgreSQL}
+
+PostgreSQL es un gestor de bases de datos relacional de código abierto que soporta transacciones ACID, tipos de datos avanzados como JSON, UUID y \textit{arrays}, y extensiones como \texttt{pg\_trgm} para búsquedas de texto. Una de sus características más útiles para este proyecto es la posibilidad de manejar múltiples esquemas dentro de una misma instancia, lo que permite administrar los datos de las ocho sedes del sistema manteniendo la información de cada local aislada lógicamente, sin necesidad de levantar instancias de base de datos separadas.

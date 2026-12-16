@@ -1,0 +1,89 @@
+@startuml DIAGRAMA_DE_CASOS_DE_USO_GENERAL
+skinparam backgroundColor #FEFEFE
+skinparam defaultTextAlignment center
+skinparam linetype polyline
+skinparam shadowing true
+skinparam roundcorner 12
+skinparam actorStyle awesome
+skinparam usecase {
+  BackgroundColor #E3F2FD
+  BorderColor #1565C0
+  FontSize 11
+  FontColor #0D47A1
+  BorderThickness 2
+}
+skinparam actor {
+  BorderColor #1565C0
+  FontColor #0D47A1
+  FontSize 13
+  FontStyle bold
+}
+skinparam rectangle {
+  BackgroundColor #F8F9FA
+  BorderColor #1565C0
+  BorderThickness 2
+  FontColor #0D47A1
+  FontSize 13
+  FontStyle bold
+}
+
+left to right direction
+
+actor Administrador as A1
+actor Almacenero as A2
+actor Cajero as A3
+actor Mesero as A4
+actor "Cocina" as A5
+actor Barrista as A6
+actor Cliente as A7
+actor Repartidor as A8
+
+rectangle "Sistema ERP\nFusion San Roque" as S {
+  usecase "Gestionar sedes,\npisos y mesas" as G1
+  usecase "Gestionar productos,\ninsumos y categorias" as G2
+  usecase "Gestionar usuarios\ny empleados" as G3
+  usecase "Gestionar compras,\nproveedores y recetas" as G4
+  usecase "Gestionar caja\ny boveda" as G5
+  usecase "Configurar parametros\ny reportes" as G6
+  usecase "Gestionar\ninventario" as I1
+  usecase "Gestionar\nkardex" as I2
+  usecase "Gestionar\nproduccion" as I3
+  usecase "Gestionar solicitudes" as I4
+  usecase "Atender pedidos\ny caja" as P1
+  usecase "Facturar\ny reportar" as P2
+  usecase "Gestionar mesas\ny pedidos" as M1
+  usecase "Consultar productos\ny menu" as M2
+  usecase "Gestionar comandas\nde cocina" as C1
+  usecase "Gestionar comandas\nde barra" as B1
+  usecase "Escanear QR\ny hacer pedido" as Q1
+  usecase "Trasladar\nproductos" as R1
+  usecase "Enviar ubicacion\nen tiempo real" as R2
+}
+
+A1 --> G1
+A1 --> G2
+A1 --> G3
+A1 --> G4
+A1 --> G5
+A1 --> G6
+
+A2 --> I1
+A2 --> I2
+A2 --> I3
+A2 --> I4
+
+A3 --> P1
+A3 --> P2
+
+A4 --> M1
+A4 --> M2
+
+A5 --> C1
+
+A6 --> B1
+
+A7 --> Q1
+
+A8 --> R1
+A8 --> R2
+@enduml

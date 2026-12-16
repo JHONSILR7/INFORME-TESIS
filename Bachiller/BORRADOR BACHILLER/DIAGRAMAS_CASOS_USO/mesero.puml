@@ -1,0 +1,65 @@
+@startuml MESERO
+skinparam backgroundColor #FEFEFE
+skinparam defaultTextAlignment center
+skinparam linetype polyline
+skinparam shadowing true
+skinparam roundcorner 12
+skinparam actorStyle awesome
+skinparam usecase {
+  BackgroundColor #F3E5F5
+  BorderColor #7B1FA2
+  FontSize 13
+  FontColor #4A148C
+  BorderThickness 2
+}
+skinparam actor {
+  BorderColor #7B1FA2
+  FontColor #4A148C
+  FontSize 16
+  FontStyle bold
+}
+skinparam rectangle {
+  BackgroundColor #F8F9FA
+  BorderColor #7B1FA2
+  BorderThickness 2
+  FontColor #4A148C
+  FontSize 14
+  FontStyle bold
+}
+
+left to right direction
+
+actor Mesero as A
+
+rectangle "Sistema ERP\nFusion San Roque" as S {
+  usecase "Gestionar\npedidos" as CU1
+  usecase "Gestionar\nmesas" as CU4
+  usecase "Consultar productos\ny menu" as CU2
+  usecase "Recibir\nnotificaciones" as CU3
+  usecase "Tomar pedido\nen mesa" as CU1a
+  usecase "Editar pedido\nde mesa" as CU1b
+  usecase "Confirmar\npedido" as CU1c
+  usecase "Ver comandas\npor area" as CU1d
+  usecase "Marcar productos\ncomo ENTREGADO" as CU1e
+  usecase "Ver mapa\nde mesas" as CU4a
+  usecase "Liberar\nmesa" as CU4b
+  usecase "Unir\nmesas" as CU4c
+  usecase "Separar\nmesas" as CU4d
+  usecase "Transferir pedidos\nentre mesas" as CU4e
+}
+
+A --> CU1
+A --> CU4
+A --> CU2
+A --> CU3
+CU1 <-- CU1a : <<include>>
+CU1a <-- CU1b : <<extend>>
+CU1 <-- CU1c : <<include>>
+CU1 <-- CU1d : <<include>>
+CU1 <-- CU1e : <<include>>
+CU4 <-- CU4a : <<include>>
+CU4 <-- CU4b : <<include>>
+CU4 <-- CU4c : <<extend>>
+CU4 <-- CU4d : <<extend>>
+CU4 <-- CU4e : <<extend>>
+@enduml

@@ -1,0 +1,22 @@
+@startuml actividad-ingreso-producto
+skinparam backgroundColor #FEFEFE
+skinparam defaultTextAlignment center
+
+|Almacenero|
+start
+:Selecciona «Registrar\nentrada de productos»;
+:Completa producto, cantidad,\ncosto unitario y proveedor;
+:Confirma el registro;
+
+|Sistema|
+:Valida los datos ingresados;
+if (Producto existe en\ncatálogo?) then (Sí)
+  :Actualiza stock\ndel producto;
+  :Genera movimiento\nen kardex digital;
+  :Muestra mensaje\nde confirmación;
+else (No)
+  :Muestra mensaje\ninformativo;
+  :Redirige al módulo\nde productos;
+endif
+stop
+@enduml

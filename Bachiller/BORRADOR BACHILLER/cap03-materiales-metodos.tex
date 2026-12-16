@@ -1,0 +1,182 @@
+%══════════════════════════════════════════════════════════════════════════════
+%  CAPÍTULO III: MATERIALES Y MÉTODOS
+%══════════════════════════════════════════════════════════════════════════════
+\chapter{MATERIALES Y MÉTODOS}
+
+\section{Metodología de desarrollo: RUP}
+
+Como se sustentó en el Capítulo II, el presente proyecto adopta el Proceso Unificado de Rational (RUP) como metodología de desarrollo, aplicada en sus cuatro fases: Inicio, Elaboración, Construcción y Transición. A continuación se describe cómo se aplica cada fase al desarrollo del sistema ERP de Fusión San Roque; los productos concretos generados en cada fase (diagramas, especificaciones, arquitectura y prototipos) se presentan en el Capítulo IV, sección de Análisis y Diseño.
+
+\subsection{Fase I: Inicio (\textit{Inception})}
+
+En esta fase se identificó a los \textit{stakeholders} del proyecto: el gerente general (administrador) de Fusión San Roque, el personal operativo de las ocho sedes (almaceneros, cajeros, meseros, cocineros y barristas), los repartidores y los clientes que interactúan con el menú digital QR. Se realizaron sesiones de levantamiento de información con el gerente general para entender la estructura organizacional, los procesos operativos de los ocho locales y las expectativas respecto al sistema. El levantamiento de requerimientos combinó entrevistas al personal de cada área, observación directa de los flujos de trabajo en horario pico y revisión de los registros actuales de inventario y ventas, lo que permitió delimitar con precisión el alcance del sistema.
+
+El análisis de la situación actual confirmó que la principal debilidad operativa de Fusión San Roque está en la falta de integración entre los procesos de sus ocho sedes, lo que impide que la administración central tenga visibilidad en tiempo real sobre la operación de la empresa. A partir de este análisis se definió el alcance: el sistema ERP cubrirá los módulos de usuarios y roles, inventario con kardex digital, pedidos con código QR y gestión de mesas, producción con órdenes y consumo de insumos, caja, y facturación electrónica con integración a la API de SUNAT. Los módulos de recursos humanos, contabilidad general y gestión avanzada de proveedores quedan fuera del alcance de la versión 1.0.
+
+\subsubsection{Matriz de riesgos}
+
+RUP está orientado a la gestión de riesgos, por lo que desde la fase de Inicio se identificaron y priorizaron los principales riesgos del proyecto. La siguiente matriz presenta cada riesgo identificado, su probabilidad de ocurrencia, el impacto esperado y las estrategias de mitigación planificadas.
+
+\begin{table}[H]
+\caption{Matriz de riesgos del proyecto}
+\label{tab:riesgos}
+\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{>{\bfseries}p{1.2cm} J p{2.5cm} p{1.8cm} J}
+\toprule
+\textbf{ID} & \textbf{Riesgo} & \textbf{Probabilidad} & \textbf{Impacto} & \textbf{Mitigación} \\
+\midrule
+R-01 & Cambios en los requerimientos durante el desarrollo por parte del gerente general. & Media & Alto & Sesiones de validación al finalizar Elaboración; acta de requerimientos aprobados como línea base. \\
+R-02 & Baja adopción del sistema por parte del personal operativo (resistencia al cambio). & Alta & Alto & Capacitación por rol; implementación piloto en una sede; retroalimentación temprana. \\
+R-03 & Disponibilidad limitada de los \textit{stakeholders} para las entrevistas y validaciones. & Media & Medio & Agenda flexible; sesiones virtuales; coordinación anticipada con el gerente general. \\
+R-04 & Problemas de conectividad a Internet en algunas sedes para el acceso al sistema. & Alta & Medio & Diseñar funcionalidad \textit{offline} parcial para pedidos; sincronización diferida. \\
+R-05 & Retrasos en el desarrollo por dependencias externas (API SUNAT, Cloudinary). & Baja & Alto & Prototipado temprano de integraciones; \textit{stubs} y simuladores durante la construcción. \\
+R-06 & Curva de aprendizaje de la arquitectura hexagonal y Go por parte del desarrollador. & Media & Medio & Plan de capacitación inicial; revisión de código (\textit{code review}) por pares externos. \\
+R-07 & Desplazamiento del alcance (\textit{scope creep}) por solicitudes no planificadas. & Alta & Alto & Documentar y priorizar solicitudes; evaluar impacto antes de incluirlas; reservar un \textit{sprint} de holgura. \\
+R-08 & Fuga de información confidencial (contraseñas, datos de clientes, claves SUNAT). & Baja & Alto & Cifrado bcrypt, HTTPS, roles y permisos RBAC; revisión de seguridad antes del despliegue. \\
+\bottomrule
+\end{tabularx}
+\normalsize
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.45}
+\end{table}
+\notaTabla{Elaboración propia basada en la guía de gestión de riesgos de RUP.}
+
+\subsection{Fase II: Elaboración (\textit{Elaboration})}
+
+En esta fase se especificaron los requerimientos funcionales y no funcionales del sistema a partir de los diagramas de casos de uso de cada actor, se elaboraron los diagramas UML (casos de uso y clases) en StarUML, se definió la arquitectura general del sistema (\textit{frontend} en Next.js, \textit{backend} en Go con arquitectura hexagonal y base de datos PostgreSQL) y se construyeron los prototipos de interfaz en Figma. Todos estos artefactos fueron validados con los \textit{stakeholders} de la empresa antes de iniciar la construcción, y se presentan de forma completa en el Capítulo IV (Análisis y Diseño), dado que constituyen los resultados de esta fase.
+
+Una vez concluidos los diagramas de casos de uso, el diagrama de clases y los prototipos, se realizará una sesión formal de validación con el gerente general de Fusión San Roque, con el objetivo de confirmar que lo capturado durante el levantamiento refleja fielmente las necesidades operativas de los ocho locales y que el alcance definido es viable dentro del cronograma y el presupuesto disponibles. Los acuerdos y observaciones de esta sesión quedarán registrados en un acta de requerimientos aprobados, que servirá como línea base para iniciar la fase de construcción.
+
+\subsection{Fase III: Construcción (\textit{Construction})}
+
+El desarrollo se va a organizar en iteraciones de dos semanas, abordando los módulos en el orden que se describe a continuación.
+
+\subsubsection{Desarrollo del módulo de usuarios y roles}
+
+Se va a implementar el sistema de autenticación con JWT, la gestión de usuarios, la asignación de roles (administrador, almacenero, cajero, mesero, cocina, barrista y repartidor) y el control de acceso basado en roles (RBAC). Este módulo es prerequisito de todos los demás porque define quién puede ejecutar cada operación en el sistema y desde qué sede.
+
+\subsubsection{Desarrollo del módulo de clientes}
+
+Se va a implementar el registro y consulta de clientes, incluyendo la identificación opcional desde la interfaz QR. La información del cliente queda vinculada a los pedidos generados durante su visita, lo que permite hacer consultas históricas por cliente y sede cuando sea necesario.
+
+\subsubsection{Desarrollo del módulo de productos}
+
+Se va a desarrollar el catálogo de productos con categorías, precios, imágenes, estado de activación y recetas asociadas. El catálogo es compartido entre sedes, pero el stock se administra de forma independiente por local a través del módulo de inventario.
+
+\subsubsection{Desarrollo del módulo de inventario}
+
+Se va a implementar el control de stock por sede, con registro de entradas, salidas y ajustes, generación automática del kardex digital, alertas de stock mínimo y consulta del historial de movimientos por producto y sede. Las operaciones de almacén son frecuentes y críticas en cualquier negocio gastronómico.
+
+\subsubsection{Desarrollo del módulo de compras}
+
+Se va a implementar el registro de órdenes de compra a proveedores, vinculadas directamente a las entradas de inventario. Esto aporta trazabilidad completa desde la orden de compra hasta el ingreso físico del producto al almacén de cada sede, facilitando la conciliación entre lo que se solicitó y lo que realmente se recibió.
+
+\subsubsection{Desarrollo del módulo de ventas y pedidos}
+
+Se va a implementar el flujo completo de pedidos: escaneo del código QR por el cliente, gestión de mesas por el mesero, envío de órdenes a cocina, actualización de estados en tiempo real y atención en caja. Incluye el submódulo de producción con órdenes de producción, consumo de insumos y registro de productos terminados.
+
+\subsubsection{Desarrollo del módulo de reportes}
+
+Se van a implementar reportes operativos y gerenciales: ventas por sede y período, rotación de inventario, producción diaria, rendimiento por producto y resumen de caja. Los reportes se pueden exportar en formato PDF y Excel para facilitar su uso en reuniones de gestión.
+
+\subsubsection{Integración de módulos}
+
+Esta etapa va a integrar el sistema completo, verificando que los datos sean coherentes entre módulos y que la facturación electrónica funcione correctamente con la API de SUNAT. Se va a poner especial atención a los flujos que atraviesan varios módulos a la vez, como el proceso pedido-cocina-caja-comprobante. Los resultados obtenidos de las pruebas de esta integración se presentan en el Capítulo IV, sección de Pruebas de funcionamiento.
+
+Las tecnologías seleccionadas para la construcción son: \textit{backend} en Go 1.22 con arquitectura hexagonal y \textit{framework} Gin; \textit{frontend} en Next.js 14 con TypeScript y Tailwind CSS; base de datos PostgreSQL 15; y contenedores Docker para el despliegue y la orquestación de servicios.
+
+\subsection{Fase IV: Transición (\textit{Transition})}
+
+En esta fase se van a ejecutar las pruebas del sistema (unitarias, de integración y funcionales, detalladas en el Capítulo IV), se va a realizar la capacitación de los usuarios y se va a llevar a cabo la implementación y validación final del sistema, conforme se describe a continuación.
+
+\subsubsection{Capacitación de usuarios}
+
+Se van a realizar tres sesiones de capacitación de cuatro horas cada una, organizadas por perfil de usuario: una para el personal de almacén y producción (almaceneros, cocina y barristas), otra para el personal de atención al cliente (cajeros, meseros y repartidores) y una tercera para el administrador y el gerente. El material incluye un manual de usuario por rol, redactado con lenguaje accesible y capturas de pantalla del sistema real.
+
+\subsubsection{Implementación del sistema}
+
+El sistema se va a desplegar en un servidor VPS con Ubuntu 22.04 LTS (8 vCPU, 16 GB RAM, 200 GB SSD), accesible para las ocho sedes mediante conexión a Internet. La puesta en producción se va a hacer de forma escalonada: primero se va a trabajar con una sede piloto durante una semana con datos reales, y recién después se va a hacer el despliegue general. Esto va a permitir detectar y corregir incidencias en un entorno controlado antes de comprometer a todas las sedes.
+
+\subsubsection{Validación y aceptación por el gerente}
+
+El gerente general de Fusión San Roque va a realizar la aceptación formal del sistema verificando los criterios definidos en la fase de inicio. La conformidad va a quedar registrada en un acta firmada que certifica que el sistema cumple con los requerimientos especificados y está en condiciones de operar de manera continua en las ocho sedes de la empresa.
+
+\subsection{Artefactos generados por fase (RUP adaptado)}
+
+RUP define un conjunto extenso de artefactos que pueden generarse a lo largo del ciclo de vida del proyecto. Para el contexto de un trabajo de investigación de pregrado como el presente, se ha realizado una adaptación (\textit{tailored RUP}) que selecciona los artefactos esenciales para cada fase, priorizando aquellos que aportan valor directo a la documentación del sistema y que son viables de generar con los recursos disponibles. La Tabla~\ref{tab:artefactos} resume los artefactos generados en cada fase y su ubicación en este documento.
+
+\begin{table}[H]
+\caption{Artefactos generados por fase - RUP adaptado}
+\label{tab:artefactos}
+\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{p{2.5cm} J p{3.2cm}}
+\toprule
+\textbf{Fase} & \textbf{Artefactos generados} & \textbf{Ubicación en el documento} \\
+\midrule
+Inicio & Visión del proyecto, identificación de \textit{stakeholders}, matriz de riesgos, alcance del sistema, glosario de términos. & Capítulo I (Introducción), Capítulo III (sección 1.1), matriz de riesgos (sección 1.1.1). \\
+Elaboración & Especificación de actores, requerimientos funcionales y no funcionales, diagramas de casos de uso UML, especificaciones textuales de casos de uso (plantilla RUP), diagrama de clases UML, diagramas de secuencia y actividad, matriz de trazabilidad, definición de arquitectura, prototipos de interfaz (Figma). & Capítulo IV (Análisis y Diseño: secciones 1.1 a 1.8). \\
+Construcción & Código fuente del sistema (módulos implementados), resultados de pruebas unitarias y de integración. & Capítulo IV (Pruebas de funcionamiento: sección 2). \\
+Transición & Resultados de pruebas funcionales, manuales de usuario por rol, acta de aceptación del sistema. & Capítulo IV (secciones 2 y 3). \\
+\bottomrule
+\end{tabularx}
+\normalsize
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.45}
+\end{table}
+\notaTabla{Elaboración propia basada en la propuesta de Kruchten (2004) y adaptada al contexto de bachillerato en ingeniería de sistemas.}
+
+Los artefactos marcados en la fase de Elaboración se documentan de forma completa en el Capítulo IV de este trabajo, mientras que los artefactos de las fases de Construcción y Transición se presentan de manera resumida, ya que su desarrollo y ejecución se realizaron como parte de la implementación práctica del sistema y no como productos de investigación documental.
+
+\begin{table}[H]
+\caption{Técnicas e instrumentos de recolección de datos}
+\label{tab:tecnicas}
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{p{3.4cm} p{3.4cm} J}
+\toprule
+\textbf{Técnica} & \textbf{Instrumento} & \textbf{Objetivo} \\
+\midrule
+Entrevista semiestructurada & Guía de entrevista & Conocer los procesos actuales, los problemas operativos y las expectativas de los \textit{stakeholders} en las ocho sedes. \\
+Observación directa & Ficha de registro de tiempos & Medir los tiempos de atención, la frecuencia de errores y el flujo de trabajo en horario pico en cada área operativa. \\
+Revisión documental & Ficha de análisis documental & Analizar los registros de inventario, los reportes de ventas y los comprobantes de pago utilizados actualmente. \\
+\bottomrule
+\end{tabularx}
+\normalsize
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.45}
+\end{table}
+\notaTabla{Elaboración propia.}
+
+\section{Herramientas y materiales}
+
+\begin{table}[H]
+\caption{Herramientas y materiales del proyecto}
+\label{tab:herramientas}
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{p{2.8cm} p{3.2cm} J}
+\toprule
+\textbf{Categoría} & \textbf{Herramienta} & \textbf{Uso en el proyecto} \\
+\midrule
+IDE & Visual Studio Code & Desarrollo de código \textit{backend} y \textit{frontend}. \\
+\textit{Backend} & Go 1.22 + Gin + GORM & API REST del sistema ERP. \\
+\textit{Frontend} & Next.js 14 + TypeScript + Tailwind CSS & Interfaz web para todos los roles del sistema. \\
+Base de datos & PostgreSQL 15 & Persistencia de datos de las ocho sedes. \\
+Contenerización & Docker + Docker Compose & Despliegue y orquestación de los servicios del sistema. \\
+Control de versiones & Git + GitHub & Versionamiento del código fuente y colaboración. \\
+Pruebas & Postman + JMeter & Pruebas de integración y rendimiento de la API. \\
+Modelado UML & StarUML & Elaboración de diagramas de casos de uso y clases. \\
+Infraestructura & Servidor VPS (8 vCPU, 16~GB RAM, 200~GB SSD) & Alojamiento del sistema para las ocho sedes. \\
+\bottomrule
+\end{tabularx}
+\normalsize
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.45}
+\end{table}
+\notaTabla{Elaboración propia.}

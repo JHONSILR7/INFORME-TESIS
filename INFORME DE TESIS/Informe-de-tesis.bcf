@@ -2387,22 +2387,36 @@
     <bcf:citekey order="12" intorder="1">cordovaGil2023</bcf:citekey>
     <bcf:citekey order="13" intorder="1">orozco2024</bcf:citekey>
     <bcf:citekey order="14" intorder="1">marroquinValverde2023</bcf:citekey>
-    <bcf:citekey order="15" intorder="1">ultrerasEtAl2024</bcf:citekey>
-    <bcf:citekey order="15" intorder="2">joPark2023</bcf:citekey>
-    <bcf:citekey order="16" intorder="1">prihartonoUtami2023</bcf:citekey>
-    <bcf:citekey order="17" intorder="1">isoIec25010_2023</bcf:citekey>
-    <bcf:citekey order="18" intorder="1">morilloZavaleta2023</bcf:citekey>
-    <bcf:citekey order="18" intorder="2">leeEtAl2024</bcf:citekey>
-    <bcf:citekey order="19" intorder="1">hernandezMendoza2018</bcf:citekey>
-    <bcf:citekey order="20" intorder="1">nianogoEtAl2023</bcf:citekey>
-    <bcf:citekey order="21" intorder="1">ranganathanEtAl2024</bcf:citekey>
-    <bcf:citekey order="22" intorder="1">ghasemiZahediasl2012</bcf:citekey>
-    <bcf:citekey order="23" intorder="1">delacreEtAl2017</bcf:citekey>
-    <bcf:citekey order="24" intorder="1">fagerlandEtAl2013</bcf:citekey>
-    <bcf:citekey order="25" intorder="1">ungerEtAl2025</bcf:citekey>
+    <bcf:citekey order="15" intorder="1">fieldingEtAl2022</bcf:citekey>
+    <bcf:citekey order="16" intorder="1">klausEtAl2000</bcf:citekey>
+    <bcf:citekey order="17" intorder="1">joPark2023</bcf:citekey>
+    <bcf:citekey order="18" intorder="1">kruchten2004</bcf:citekey>
+    <bcf:citekey order="19" intorder="1">goSpec</bcf:citekey>
+    <bcf:citekey order="20" intorder="1">postgresqlDocs</bcf:citekey>
+    <bcf:citekey order="21" intorder="1">nextjsDocs</bcf:citekey>
+    <bcf:citekey order="22" intorder="1">fielding2000</bcf:citekey>
+    <bcf:citekey order="23" intorder="1">sunatLeyComprobantes</bcf:citekey>
+    <bcf:citekey order="23" intorder="2">sunatResolucion097</bcf:citekey>
+    <bcf:citekey order="24" intorder="1">isoIec25010_2023</bcf:citekey>
+    <bcf:citekey order="25" intorder="1">morilloZavaleta2023</bcf:citekey>
     <bcf:citekey order="26" intorder="1">orozco2024</bcf:citekey>
-    <bcf:citekey order="27" intorder="1">marroquinValverde2023</bcf:citekey>
-    <bcf:citekey order="28" intorder="1">ultrerasEtAl2024</bcf:citekey>
+    <bcf:citekey order="26" intorder="2">marroquinValverde2023</bcf:citekey>
+    <bcf:citekey order="27" intorder="1">kwak2025</bcf:citekey>
+    <bcf:citekey order="28" intorder="1">leeEtAl2024</bcf:citekey>
+    <bcf:citekey order="29" intorder="1">martinez2024</bcf:citekey>
+    <bcf:citekey order="30" intorder="1">hernandezMendoza2018</bcf:citekey>
+    <bcf:citekey order="31" intorder="1">nianogoEtAl2023</bcf:citekey>
+    <bcf:citekey order="32" intorder="1">ranganathanEtAl2024</bcf:citekey>
+    <bcf:citekey order="33" intorder="1">ghasemiZahediasl2012</bcf:citekey>
+    <bcf:citekey order="34" intorder="1">delacreEtAl2017</bcf:citekey>
+    <bcf:citekey order="35" intorder="1">fagerlandEtAl2013</bcf:citekey>
+    <bcf:citekey order="36" intorder="1">ungerEtAl2025</bcf:citekey>
+    <bcf:citekey order="37" intorder="1">joPark2023</bcf:citekey>
+    <bcf:citekey order="38" intorder="1">orozco2024</bcf:citekey>
+    <bcf:citekey order="39" intorder="1">marroquinValverde2023</bcf:citekey>
+    <bcf:citekey order="40" intorder="1">ultrerasEtAl2024</bcf:citekey>
+    <bcf:citekey order="41" intorder="1">leeEtAl2024</bcf:citekey>
+    <bcf:citekey order="42" intorder="1">cordovaGil2023</bcf:citekey>
   </bcf:section>
   <!-- SORTING TEMPLATES -->
   <bcf:sortingtemplate name="nyt">

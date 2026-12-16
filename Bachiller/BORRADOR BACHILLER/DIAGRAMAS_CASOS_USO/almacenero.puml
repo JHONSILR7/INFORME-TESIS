@@ -1,0 +1,61 @@
+@startuml ALMACENERO
+skinparam backgroundColor #FEFEFE
+skinparam defaultTextAlignment center
+skinparam linetype polyline
+skinparam shadowing true
+skinparam roundcorner 12
+skinparam actorStyle awesome
+skinparam usecase {
+  BackgroundColor #E8F5E9
+  BorderColor #2E7D32
+  FontSize 13
+  FontColor #1B5E20
+  BorderThickness 2
+}
+skinparam actor {
+  BorderColor #2E7D32
+  FontColor #1B5E20
+  FontSize 16
+  FontStyle bold
+}
+skinparam rectangle {
+  BackgroundColor #F8F9FA
+  BorderColor #2E7D32
+  BorderThickness 2
+  FontColor #1B5E20
+  FontSize 14
+  FontStyle bold
+}
+
+left to right direction
+
+actor Almacenero as A
+
+rectangle "Sistema ERP\nFusion San Roque" as S {
+  usecase "Gestionar\ninventario" as CU1
+  usecase "Gestionar\nkardex" as CU2
+  usecase "Gestionar\nproduccion" as CU3
+  usecase "Gestionar compras\ny solicitudes" as CU4
+  usecase "Registrar entrada\nde productos" as CU1a
+  usecase "Registrar salida\nde productos" as CU1b
+  usecase "Registrar merma\nde insumo" as CU1c
+  usecase "Registrar merma\nde receta" as CU1d
+  usecase "Crear orden\nde produccion" as CU3a
+  usecase "Registrar compra\ndirecta" as CU4a
+  usecase "Gestionar solicitudes\nde inventario" as CU4b
+}
+
+A --> CU1
+A --> CU2
+A --> CU3
+A --> CU4
+CU1 <-- CU1a : <<include>>
+CU1 <-- CU1b : <<include>>
+CU1 <-- CU1c : <<include>>
+CU1 <-- CU1d : <<include>>
+CU2 ..> CU1 : <<extend>>
+CU3 <-- CU3a : <<include>>
+CU4 <-- CU4a : <<include>>
+CU4 <-- CU4b : <<include>>
+
+@enduml

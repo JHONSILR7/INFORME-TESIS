@@ -1,0 +1,21 @@
+@startuml secuencia-procesar-pago
+skinparam backgroundColor #FEFEFE
+skinparam defaultTextAlignment center
+
+actor "Cajero" as C
+participant "Sistema\nERP" as S
+participant "API\nSUNAT" as A
+
+C -> S: Selecciona venta finalizada
+activate S
+S --> C: Solicita tipo de comprobante\ny datos del receptor
+C -> S: Ingresa datos y confirma
+S -> S: Genera XML firmado\ncon certificado digital
+S -> A: Envía comprobante\na SUNAT
+activate A
+A --> S: Devuelve CDR\nde aceptación
+deactivate A
+S -> S: Almacena XML y CDR\nvinculados a la venta
+S --> C: Presenta comprobante\npara entrega al cliente
+deactivate S
+@enduml

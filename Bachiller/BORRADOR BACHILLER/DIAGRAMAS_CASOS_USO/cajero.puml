@@ -1,0 +1,68 @@
+@startuml CAJERO
+skinparam backgroundColor #FEFEFE
+skinparam defaultTextAlignment center
+skinparam linetype polyline
+skinparam shadowing true
+skinparam roundcorner 12
+skinparam actorStyle awesome
+skinparam usecase {
+  BackgroundColor #FFF3E0
+  BorderColor #E65100
+  FontSize 13
+  FontColor #BF360C
+  BorderThickness 2
+}
+skinparam actor {
+  BorderColor #E65100
+  FontColor #BF360C
+  FontSize 16
+  FontStyle bold
+}
+skinparam rectangle {
+  BackgroundColor #F8F9FA
+  BorderColor #E65100
+  BorderThickness 2
+  FontColor #BF360C
+  FontSize 14
+  FontStyle bold
+}
+
+left to right direction
+
+skinparam pageMargin 30
+
+actor Cajero as A
+
+rectangle "Sistema ERP\nFusion San Roque" as S {
+  usecase "Gestionar\npedidos" as CU1
+  usecase "Gestionar\nsesiones de caja" as CU2
+  usecase "Facturar\ny reportar" as CU3
+  usecase "Consultar\ninventario" as CU4
+  usecase "Gestionar solicitudes\nde inventario" as CU6
+  usecase "Crear\npedido" as CU1a
+  usecase "Editar\npedido" as CU1b
+  usecase "Gestionar pedidos\npersonalizados" as CU1c
+  usecase "Transferir pedidos\nentre mesas" as CU1d
+  usecase "Abrir sesion\nde caja" as CU2a
+  usecase "Cerrar sesion\nde caja" as CU2b
+  usecase "Procesar\npago" as CU2c
+  usecase "Emitir comprobante\nelectronico" as CU3a
+  usecase "Consultar reportes\nde caja" as CU3b
+}
+
+A --> CU1
+A --> CU2
+A --> CU3
+A --> CU4
+A --> CU6
+CU1 <-- CU1a : <<include>>
+CU1 <-- CU1c : <<extend>>
+CU1 <-- CU1d : <<extend>>
+CU1a <-- CU1b : <<extend>>
+CU2 <-- CU2a : <<include>>
+CU2 <-- CU2b : <<include>>
+CU2 <-- CU2c : <<include>>
+CU3 <-- CU3a : <<include>>
+CU3 <-- CU3b : <<include>>
+
+@enduml

@@ -199,6 +199,96 @@
       \verb 10.1186/1471-2288-13-91
       \endverb
     \endentry
+    \entry{fieldingEtAl2022}{online}{}{}
+      \name{author}{3}{}{%
+        {{un=2,uniquepart=given,hash=489e3655cdca151facfb40953b9759f8}{%
+           family={Fielding},
+           familyi={F\bibinitperiod},
+           given={Roy\bibnamedelima T.},
+           giveni={R\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=2}}%
+        {{un=0,uniquepart=base,hash=7d1635d30c3304a4da18074b0201f6b0}{%
+           family={Nottingham},
+           familyi={N\bibinitperiod},
+           given={Mark},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c07b881ce18f1c139ec16860aa2c8dad}{%
+           family={Reschke},
+           familyi={R\bibinitperiod},
+           given={Julian},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{organization}{1}{%
+        {RFC Editor}%
+      }
+      \strng{namehash}{271c5a6a26b3553f28977dea98a3de8c}
+      \strng{fullhash}{71f5c2585c576fd9af736848fe11bc35}
+      \strng{fullhashraw}{71f5c2585c576fd9af736848fe11bc35}
+      \strng{bibnamehash}{71f5c2585c576fd9af736848fe11bc35}
+      \strng{authorbibnamehash}{71f5c2585c576fd9af736848fe11bc35}
+      \strng{authornamehash}{271c5a6a26b3553f28977dea98a3de8c}
+      \strng{authorfullhash}{71f5c2585c576fd9af736848fe11bc35}
+      \strng{authorfullhashraw}{71f5c2585c576fd9af736848fe11bc35}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{6}
+      \field{number}{RFC 9110}
+      \field{title}{{HTTP} Semantics}
+      \field{year}{2022}
+      \field{dateera}{ce}
+      \verb{doi}
+      \verb 10.17487/RFC9110
+      \endverb
+      \verb{urlraw}
+      \verb https://www.rfc-editor.org/rfc/rfc9110
+      \endverb
+      \verb{url}
+      \verb https://www.rfc-editor.org/rfc/rfc9110
+      \endverb
+    \endentry
+    \entry{fielding2000}{thesis}{}{}
+      \name{author}{1}{}{%
+        {{un=2,uniquepart=given,hash=87dbbd44b3977c28b71d826a931add3e}{%
+           family={Fielding},
+           familyi={F\bibinitperiod},
+           given={Roy\bibnamedelima Thomas},
+           giveni={R\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=2}}%
+      }
+      \list{institution}{1}{%
+        {University of California, Irvine}%
+      }
+      \strng{namehash}{87dbbd44b3977c28b71d826a931add3e}
+      \strng{fullhash}{87dbbd44b3977c28b71d826a931add3e}
+      \strng{fullhashraw}{87dbbd44b3977c28b71d826a931add3e}
+      \strng{bibnamehash}{87dbbd44b3977c28b71d826a931add3e}
+      \strng{authorbibnamehash}{87dbbd44b3977c28b71d826a931add3e}
+      \strng{authornamehash}{87dbbd44b3977c28b71d826a931add3e}
+      \strng{authorfullhash}{87dbbd44b3977c28b71d826a931add3e}
+      \strng{authorfullhashraw}{87dbbd44b3977c28b71d826a931add3e}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Architectural Styles and the Design of Network-based Software Architectures}
+      \field{type}{Doctoral dissertation}
+      \field{year}{2000}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.ics.uci.edu/~fielding/pubs/dissertation/top.htm
+      \endverb
+      \verb{url}
+      \verb https://www.ics.uci.edu/~fielding/pubs/dissertation/top.htm
+      \endverb
+    \endentry
     \entry{ghasemiZahediasl2012}{article}{}{}
       \name{author}{2}{}{%
         {{un=0,uniquepart=base,hash=8f787200f0416a639f86e32e443107c0}{%
@@ -367,6 +457,85 @@
       \verb 10.1038/s41598-023-39787-y
       \endverb
     \endentry
+    \entry{klausEtAl2000}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=e3088d19c5ab2bb007567c6823aa28c7}{%
+           family={Klaus},
+           familyi={K\bibinitperiod},
+           given={Helmut},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cc4cef41bd47844b9236401db548216f}{%
+           family={Rosemann},
+           familyi={R\bibinitperiod},
+           given={Michael},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=43953a483bc5286e402bbd5f1dec6dc6}{%
+           family={Gable},
+           familyi={G\bibinitperiod},
+           given={Guy\bibnamedelima G.},
+           giveni={G\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{d42905939941220ec9ec9899eb232073}
+      \strng{fullhash}{dffab4cac4652bd6b9c97389e0dcb3a5}
+      \strng{fullhashraw}{dffab4cac4652bd6b9c97389e0dcb3a5}
+      \strng{bibnamehash}{dffab4cac4652bd6b9c97389e0dcb3a5}
+      \strng{authorbibnamehash}{dffab4cac4652bd6b9c97389e0dcb3a5}
+      \strng{authornamehash}{d42905939941220ec9ec9899eb232073}
+      \strng{authorfullhash}{dffab4cac4652bd6b9c97389e0dcb3a5}
+      \strng{authorfullhashraw}{dffab4cac4652bd6b9c97389e0dcb3a5}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Information Systems Frontiers}
+      \field{number}{2}
+      \field{title}{What is {ERP}?}
+      \field{volume}{2}
+      \field{year}{2000}
+      \field{dateera}{ce}
+      \field{pages}{141\bibrangedash 162}
+      \range{pages}{22}
+      \verb{doi}
+      \verb 10.1023/A:1026543906354
+      \endverb
+    \endentry
+    \entry{kruchten2004}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=1d00515fe991ba26ce9b4c5ca06934fa}{%
+           family={Kruchten},
+           familyi={K\bibinitperiod},
+           given={Philippe},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Addison-Wesley}%
+      }
+      \strng{namehash}{1d00515fe991ba26ce9b4c5ca06934fa}
+      \strng{fullhash}{1d00515fe991ba26ce9b4c5ca06934fa}
+      \strng{fullhashraw}{1d00515fe991ba26ce9b4c5ca06934fa}
+      \strng{bibnamehash}{1d00515fe991ba26ce9b4c5ca06934fa}
+      \strng{authorbibnamehash}{1d00515fe991ba26ce9b4c5ca06934fa}
+      \strng{authornamehash}{1d00515fe991ba26ce9b4c5ca06934fa}
+      \strng{authorfullhash}{1d00515fe991ba26ce9b4c5ca06934fa}
+      \strng{authorfullhashraw}{1d00515fe991ba26ce9b4c5ca06934fa}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{3}
+      \field{isbn}{978-0-321-19770-2}
+      \field{title}{The Rational Unified Process: An Introduction}
+      \field{year}{2004}
+      \field{dateera}{ce}
+    \endentry
     \entry{kwak2025}{article}{}{}
       \name{author}{1}{}{%
         {{un=0,uniquepart=base,hash=4356bc747c9f7718fa56da992782e8bf}{%
@@ -491,6 +660,44 @@
       \endverb
       \verb{url}
       \verb https://hdl.handle.net/20.500.12692/113093
+      \endverb
+    \endentry
+    \entry{martinez2024}{thesis}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=7ac7c7c3004ccb67b625b3beaf115f87}{%
+           family={Martinez\bibnamedelima Avellaneda},
+           familyi={M\bibinitperiod\bibinitdelim A\bibinitperiod},
+           given={Aracely\bibnamedelimb del\bibnamedelima Rocio},
+           giveni={A\bibinitperiod\bibinitdelim d\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {Universidad César Vallejo}%
+      }
+      \strng{namehash}{7ac7c7c3004ccb67b625b3beaf115f87}
+      \strng{fullhash}{7ac7c7c3004ccb67b625b3beaf115f87}
+      \strng{fullhashraw}{7ac7c7c3004ccb67b625b3beaf115f87}
+      \strng{bibnamehash}{7ac7c7c3004ccb67b625b3beaf115f87}
+      \strng{authorbibnamehash}{7ac7c7c3004ccb67b625b3beaf115f87}
+      \strng{authornamehash}{7ac7c7c3004ccb67b625b3beaf115f87}
+      \strng{authorfullhash}{7ac7c7c3004ccb67b625b3beaf115f87}
+      \strng{authorfullhashraw}{7ac7c7c3004ccb67b625b3beaf115f87}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Control financiero y su incidencia en la gestión de tesorería, sector restaurante, Lince, 2023}
+      \field{type}{Tesis de licenciatura}
+      \field{usera}{Martinez Avellaneda, A. del R.}
+      \field{year}{2024}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://hdl.handle.net/20.500.12692/140943
+      \endverb
+      \verb{url}
+      \verb https://hdl.handle.net/20.500.12692/140943
       \endverb
     \endentry
     \entry{morilloZavaleta2023}{thesis}{}{}
@@ -623,46 +830,39 @@
       \verb https://hdl.handle.net/20.500.11818/7788
       \endverb
     \endentry
-    \entry{prihartonoUtami2023}{article}{}{}
-      \name{author}{2}{}{%
-        {{un=0,uniquepart=base,hash=80fa98ada14b043442825bfa8560f764}{%
-           family={Prihartono},
-           familyi={P\bibinitperiod},
-           given={Willy},
-           giveni={W\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=4567f90e5ed5348da87e20f07cedbb6a}{%
-           family={Utami},
-           familyi={U\bibinitperiod},
-           given={Sri\bibnamedelima Farida},
-           giveni={S\bibinitperiod\bibinitdelim F\bibinitperiod},
-           givenun=0}}%
+    \entry{postgresqlDocs}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=36423acfb135ffe286ea438eafcb0bc6}{%
+           family={{PostgreSQL Global Development Group}},
+           familyi={P\bibinitperiod}}}%
       }
-      \strng{namehash}{791419e7e019018d2cc77cf51383010a}
-      \strng{fullhash}{791419e7e019018d2cc77cf51383010a}
-      \strng{fullhashraw}{791419e7e019018d2cc77cf51383010a}
-      \strng{bibnamehash}{791419e7e019018d2cc77cf51383010a}
-      \strng{authorbibnamehash}{791419e7e019018d2cc77cf51383010a}
-      \strng{authornamehash}{791419e7e019018d2cc77cf51383010a}
-      \strng{authorfullhash}{791419e7e019018d2cc77cf51383010a}
-      \strng{authorfullhashraw}{791419e7e019018d2cc77cf51383010a}
+      \list{organization}{1}{%
+        {PostgreSQL Documentation}%
+      }
+      \strng{namehash}{36423acfb135ffe286ea438eafcb0bc6}
+      \strng{fullhash}{36423acfb135ffe286ea438eafcb0bc6}
+      \strng{fullhashraw}{36423acfb135ffe286ea438eafcb0bc6}
+      \strng{bibnamehash}{36423acfb135ffe286ea438eafcb0bc6}
+      \strng{authorbibnamehash}{36423acfb135ffe286ea438eafcb0bc6}
+      \strng{authornamehash}{36423acfb135ffe286ea438eafcb0bc6}
+      \strng{authorfullhash}{36423acfb135ffe286ea438eafcb0bc6}
+      \strng{authorfullhashraw}{36423acfb135ffe286ea438eafcb0bc6}
       \field{sortinit}{P}
       \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
       \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
+      \field{labeldatesource}{url}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{journaltitle}{Jurnal Sisfotek Global}
-      \field{number}{2}
-      \field{title}{Rational Unified Process as a software development method in decision support systems design with simple additive weighting in determining priority rehabilitations of classrooms}
-      \field{usera}{Prihartono, W., \& Utami, S. F.}
-      \field{volume}{13}
-      \field{year}{2023}
-      \field{dateera}{ce}
-      \field{pages}{121\bibrangedash 129}
-      \range{pages}{9}
-      \verb{doi}
-      \verb 10.38101/sisfotek.v13i2.9678
+      \field{title}{What is {PostgreSQL}?}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.postgresql.org/docs/current/intro-whatis.html
+      \endverb
+      \verb{url}
+      \verb https://www.postgresql.org/docs/current/intro-whatis.html
       \endverb
     \endentry
     \entry{ranganathanEtAl2024}{article}{}{}
@@ -711,6 +911,113 @@
       \range{pages}{5}
       \verb{doi}
       \verb 10.4103/picr.picr_100_24
+      \endverb
+    \endentry
+    \entry{sunatLeyComprobantes}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=7bbeb0bc95d433d3ef3ee10eba4d6e31}{%
+           family={{Superintendencia Nacional de Aduanas y de Administración Tributaria}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {SUNAT}%
+      }
+      \strng{namehash}{7bbeb0bc95d433d3ef3ee10eba4d6e31}
+      \strng{fullhash}{7bbeb0bc95d433d3ef3ee10eba4d6e31}
+      \strng{fullhashraw}{7bbeb0bc95d433d3ef3ee10eba4d6e31}
+      \strng{bibnamehash}{7bbeb0bc95d433d3ef3ee10eba4d6e31}
+      \strng{authorbibnamehash}{7bbeb0bc95d433d3ef3ee10eba4d6e31}
+      \strng{authornamehash}{7bbeb0bc95d433d3ef3ee10eba4d6e31}
+      \strng{authorfullhash}{7bbeb0bc95d433d3ef3ee10eba4d6e31}
+      \strng{authorfullhashraw}{7bbeb0bc95d433d3ef3ee10eba4d6e31}
+      \field{extraname}{1}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{24}
+      \field{month}{7}
+      \field{title}{Decreto Ley N.º 25632: Ley Marco de Comprobantes de Pago}
+      \field{year}{1992}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.sunat.gob.pe/legislacion/comprob/ley/fdetalle.htm
+      \endverb
+      \verb{url}
+      \verb https://www.sunat.gob.pe/legislacion/comprob/ley/fdetalle.htm
+      \endverb
+    \endentry
+    \entry{sunatResolucion097}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=7bbeb0bc95d433d3ef3ee10eba4d6e31}{%
+           family={{Superintendencia Nacional de Aduanas y de Administración Tributaria}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {SUNAT}%
+      }
+      \strng{namehash}{7bbeb0bc95d433d3ef3ee10eba4d6e31}
+      \strng{fullhash}{7bbeb0bc95d433d3ef3ee10eba4d6e31}
+      \strng{fullhashraw}{7bbeb0bc95d433d3ef3ee10eba4d6e31}
+      \strng{bibnamehash}{7bbeb0bc95d433d3ef3ee10eba4d6e31}
+      \strng{authorbibnamehash}{7bbeb0bc95d433d3ef3ee10eba4d6e31}
+      \strng{authornamehash}{7bbeb0bc95d433d3ef3ee10eba4d6e31}
+      \strng{authorfullhash}{7bbeb0bc95d433d3ef3ee10eba4d6e31}
+      \strng{authorfullhashraw}{7bbeb0bc95d433d3ef3ee10eba4d6e31}
+      \field{extraname}{2}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{29}
+      \field{month}{4}
+      \field{title}{Resolución de Superintendencia N.º 097-2012/SUNAT}
+      \field{year}{2012}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.sunat.gob.pe/legislacion/superin/2012/097-2012.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.sunat.gob.pe/legislacion/superin/2012/097-2012.pdf
+      \endverb
+    \endentry
+    \entry{goSpec}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=fd8d286ba5df2d959dd78d365c991289}{%
+           family={{The Go Authors}},
+           familyi={T\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {The Go Programming Language}%
+      }
+      \strng{namehash}{fd8d286ba5df2d959dd78d365c991289}
+      \strng{fullhash}{fd8d286ba5df2d959dd78d365c991289}
+      \strng{fullhashraw}{fd8d286ba5df2d959dd78d365c991289}
+      \strng{bibnamehash}{fd8d286ba5df2d959dd78d365c991289}
+      \strng{authorbibnamehash}{fd8d286ba5df2d959dd78d365c991289}
+      \strng{authornamehash}{fd8d286ba5df2d959dd78d365c991289}
+      \strng{authorfullhash}{fd8d286ba5df2d959dd78d365c991289}
+      \strng{authorfullhashraw}{fd8d286ba5df2d959dd78d365c991289}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{url}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{The {Go} Programming Language Specification}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://go.dev/ref/spec
+      \endverb
+      \verb{url}
+      \verb https://go.dev/ref/spec
       \endverb
     \endentry
     \entry{ultrerasEtAl2024}{article}{}{}
@@ -843,6 +1150,41 @@
       \range{pages}{7}
       \verb{doi}
       \verb 10.1093/jncimonographs/lgae051
+      \endverb
+    \endentry
+    \entry{nextjsDocs}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=dc173d57136dbe619cbccee88ee6421c}{%
+           family={{Vercel}},
+           familyi={V\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Next.js Documentation}%
+      }
+      \strng{namehash}{dc173d57136dbe619cbccee88ee6421c}
+      \strng{fullhash}{dc173d57136dbe619cbccee88ee6421c}
+      \strng{fullhashraw}{dc173d57136dbe619cbccee88ee6421c}
+      \strng{bibnamehash}{dc173d57136dbe619cbccee88ee6421c}
+      \strng{authorbibnamehash}{dc173d57136dbe619cbccee88ee6421c}
+      \strng{authornamehash}{dc173d57136dbe619cbccee88ee6421c}
+      \strng{authorfullhash}{dc173d57136dbe619cbccee88ee6421c}
+      \strng{authorfullhashraw}{dc173d57136dbe619cbccee88ee6421c}
+      \field{sortinit}{V}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{url}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{What is {Next.js}?}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://nextjs.org/docs
+      \endverb
+      \verb{url}
+      \verb https://nextjs.org/docs
       \endverb
     \endentry
   \enddatalist

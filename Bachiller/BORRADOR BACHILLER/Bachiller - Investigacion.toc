@@ -1,0 +1,108 @@
+\babel@toc {spanish}{}\relax 
+\contentsline {chapter}{DATOS GENERALES}{1}{chapter*.1}%
+\contentsline {chapter}{\numberline {1}INTRODUCCIÓN}{2}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Realidad Problemática}{2}{section.1.1}%
+\contentsline {subsection}{\numberline {1.1.1}Situación actual de la empresa}{2}{subsection.1.1.1}%
+\contentsline {subsection}{\numberline {1.1.2}Identificación del problema}{2}{subsection.1.1.2}%
+\contentsline {subsection}{\numberline {1.1.3}Causas del problema}{3}{subsection.1.1.3}%
+\contentsline {subsection}{\numberline {1.1.4}Consecuencias del problema}{3}{subsection.1.1.4}%
+\contentsline {subsection}{\numberline {1.1.5}Formulación del problema}{3}{subsection.1.1.5}%
+\contentsline {subsubsection}{Problema general}{3}{subsubsection*.3}%
+\contentsline {subsubsection}{Problemas específicos}{3}{subsubsection*.4}%
+\contentsline {section}{\numberline {1.2}Justificación}{4}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Objetivos}{5}{section.1.3}%
+\contentsline {subsection}{\numberline {1.3.1}Objetivo general}{5}{subsection.1.3.1}%
+\contentsline {subsection}{\numberline {1.3.2}Objetivos específicos}{5}{subsection.1.3.2}%
+\contentsline {chapter}{\numberline {2}MARCO TEÓRICO}{6}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Antecedentes de investigación}{6}{section.2.1}%
+\contentsline {subsection}{\numberline {2.1.1}Antecedentes internacionales}{6}{subsection.2.1.1}%
+\contentsline {subsection}{\numberline {2.1.2}Antecedentes nacionales}{6}{subsection.2.1.2}%
+\contentsline {subsection}{\numberline {2.1.3}Antecedentes locales}{7}{subsection.2.1.3}%
+\contentsline {section}{\numberline {2.2}Bases teóricas}{8}{section.2.2}%
+\contentsline {subsection}{\numberline {2.2.1}Sistemas ERP}{8}{subsection.2.2.1}%
+\contentsline {subsubsection}{Definición de sistema ERP}{8}{subsubsection*.5}%
+\contentsline {subsubsection}{Características de los sistemas ERP}{9}{subsubsection*.6}%
+\contentsline {subsubsection}{Módulos funcionales de un sistema ERP gastronómico}{9}{subsubsection*.7}%
+\contentsline {subsection}{\numberline {2.2.2}Eficiencia operativa}{10}{subsection.2.2.2}%
+\contentsline {subsubsection}{Definición de eficiencia operativa}{10}{subsubsection*.8}%
+\contentsline {subsubsection}{Dimensiones de la eficiencia operativa}{11}{subsubsection*.9}%
+\contentsline {paragraph}{Control de inventarios.}{11}{paragraph*.10}%
+\contentsline {paragraph}{Gestión de pedidos.}{11}{paragraph*.11}%
+\contentsline {paragraph}{Control de caja y facturación electrónica.}{11}{paragraph*.12}%
+\contentsline {subsubsection}{Indicadores de eficiencia operativa}{11}{subsubsection*.13}%
+\contentsline {subsection}{\numberline {2.2.3}Metodologías de desarrollo de software}{12}{subsection.2.2.3}%
+\contentsline {subsubsection}{A. Ciclo clásico (modelo en cascada)}{12}{subsubsection*.14}%
+\contentsline {subsubsection}{B. Scrum (metodología ágil)}{12}{subsubsection*.15}%
+\contentsline {subsubsection}{C. eXtreme Programming (XP)}{12}{subsubsection*.16}%
+\contentsline {subsubsection}{D. Según Roger Pressman}{12}{subsubsection*.17}%
+\contentsline {subsubsection}{RUP como metodología seleccionada}{13}{subsubsection*.18}%
+\contentsline {subsection}{\numberline {2.2.4}Rational Unified Process (RUP)}{13}{subsection.2.2.4}%
+\contentsline {subsubsection}{Definición de RUP}{13}{subsubsection*.19}%
+\contentsline {subsubsection}{Historia de RUP}{13}{subsubsection*.20}%
+\contentsline {subsubsection}{Principios de RUP}{13}{subsubsection*.21}%
+\contentsline {subsubsection}{Características de RUP}{13}{subsubsection*.22}%
+\contentsline {subsubsection}{Disciplinas de RUP}{14}{subsubsection*.23}%
+\contentsline {subsubsection}{Fases de RUP}{14}{subsubsection*.24}%
+\contentsline {subsubsection}{Ventajas de RUP}{15}{subsubsection*.25}%
+\contentsline {subsubsection}{Desventajas de RUP}{15}{subsubsection*.26}%
+\contentsline {subsubsection}{Aplicación de RUP en sistemas ERP}{15}{subsubsection*.27}%
+\contentsline {subsubsection}{Justificación de la metodología RUP}{15}{subsubsection*.28}%
+\contentsline {subsection}{\numberline {2.2.5}UML (Lenguaje Unificado de Modelado)}{15}{subsection.2.2.5}%
+\contentsline {subsection}{\numberline {2.2.6}Arquitectura hexagonal}{16}{subsection.2.2.6}%
+\contentsline {subsection}{\numberline {2.2.7}Next.js}{16}{subsection.2.2.7}%
+\contentsline {subsection}{\numberline {2.2.8}Go}{16}{subsection.2.2.8}%
+\contentsline {subsection}{\numberline {2.2.9}PostgreSQL}{16}{subsection.2.2.9}%
+\contentsline {chapter}{\numberline {3}MATERIALES Y MÉTODOS}{17}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Metodología de desarrollo: RUP}{17}{section.3.1}%
+\contentsline {subsection}{\numberline {3.1.1}Fase I: Inicio (\textit {Inception})}{17}{subsection.3.1.1}%
+\contentsline {subsubsection}{Matriz de riesgos}{17}{subsubsection*.29}%
+\contentsline {subsection}{\numberline {3.1.2}Fase II: Elaboración (\textit {Elaboration})}{19}{subsection.3.1.2}%
+\contentsline {subsection}{\numberline {3.1.3}Fase III: Construcción (\textit {Construction})}{19}{subsection.3.1.3}%
+\contentsline {subsubsection}{Desarrollo del módulo de usuarios y roles}{19}{subsubsection*.31}%
+\contentsline {subsubsection}{Desarrollo del módulo de clientes}{19}{subsubsection*.32}%
+\contentsline {subsubsection}{Desarrollo del módulo de productos}{19}{subsubsection*.33}%
+\contentsline {subsubsection}{Desarrollo del módulo de inventario}{20}{subsubsection*.34}%
+\contentsline {subsubsection}{Desarrollo del módulo de compras}{20}{subsubsection*.35}%
+\contentsline {subsubsection}{Desarrollo del módulo de ventas y pedidos}{20}{subsubsection*.36}%
+\contentsline {subsubsection}{Desarrollo del módulo de reportes}{20}{subsubsection*.37}%
+\contentsline {subsubsection}{Integración de módulos}{20}{subsubsection*.38}%
+\contentsline {subsection}{\numberline {3.1.4}Fase IV: Transición (\textit {Transition})}{20}{subsection.3.1.4}%
+\contentsline {subsubsection}{Capacitación de usuarios}{21}{subsubsection*.39}%
+\contentsline {subsubsection}{Implementación del sistema}{21}{subsubsection*.40}%
+\contentsline {subsubsection}{Validación y aceptación por el gerente}{21}{subsubsection*.41}%
+\contentsline {subsection}{\numberline {3.1.5}Artefactos generados por fase (RUP adaptado)}{21}{subsection.3.1.5}%
+\contentsline {section}{\numberline {3.2}Herramientas y materiales}{23}{section.3.2}%
+\contentsline {chapter}{\numberline {4}RESULTADOS Y DISCUSIÓN}{25}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Análisis y diseño}{25}{section.4.1}%
+\contentsline {subsection}{\numberline {4.1.1}Actores del sistema}{25}{subsection.4.1.1}%
+\contentsline {subsection}{\numberline {4.1.2}Matriz de trazabilidad: actores, casos de uso y requerimientos funcionales}{27}{subsection.4.1.2}%
+\contentsline {subsection}{\numberline {4.1.3}Especificación de requerimientos funcionales}{29}{subsection.4.1.3}%
+\contentsline {subsection}{\numberline {4.1.4}Especificación de requerimientos no funcionales}{36}{subsection.4.1.4}%
+\contentsline {subsection}{\numberline {4.1.5}Diagramas de casos de uso}{38}{subsection.4.1.5}%
+\contentsline {subsection}{\numberline {4.1.6}Especificaciones textuales de casos de uso}{43}{subsection.4.1.6}%
+\contentsline {paragraph}{CU-01: Registrar entrada de productos}{44}{paragraph*.54}%
+\contentsline {paragraph}{CU-02: Realizar pedido desde mesa}{45}{paragraph*.56}%
+\contentsline {paragraph}{CU-03: Emitir comprobante electrónico}{46}{paragraph*.58}%
+\contentsline {paragraph}{CU-04: Gestionar comandas de barra}{47}{paragraph*.60}%
+\contentsline {paragraph}{CU-05: Enviar ubicación de repartidor}{48}{paragraph*.62}%
+\contentsline {subsection}{\numberline {4.1.7}Diagramas de secuencia}{48}{subsection.4.1.7}%
+\contentsline {subsection}{\numberline {4.1.8}Diagramas de actividad}{53}{subsection.4.1.8}%
+\contentsline {subsection}{\numberline {4.1.9}Diagrama de clases}{56}{subsection.4.1.9}%
+\contentsline {subsection}{\numberline {4.1.10}Arquitectura del sistema}{58}{subsection.4.1.10}%
+\contentsline {subsection}{\numberline {4.1.11}Prototipos de interfaces}{60}{subsection.4.1.11}%
+\contentsline {subsubsection}{Interfaz de autenticación}{60}{subsubsection*.76}%
+\contentsline {subsubsection}{Interfaz principal (\textit {Dashboard})}{60}{subsubsection*.78}%
+\contentsline {subsubsection}{Módulo de sedes, pisos y mesas}{61}{subsubsection*.80}%
+\contentsline {subsubsection}{Módulo de empleados}{62}{subsubsection*.84}%
+\contentsline {subsubsection}{Módulo de productos}{63}{subsubsection*.86}%
+\contentsline {subsubsection}{Módulo de reportes}{63}{subsubsection*.88}%
+\contentsline {section}{\numberline {4.2}Pruebas de funcionamiento}{64}{section.4.2}%
+\contentsline {subsection}{\numberline {4.2.1}Pruebas unitarias}{64}{subsection.4.2.1}%
+\contentsline {subsection}{\numberline {4.2.2}Pruebas de integración}{64}{subsection.4.2.2}%
+\contentsline {subsection}{\numberline {4.2.3}Pruebas funcionales}{64}{subsection.4.2.3}%
+\contentsline {section}{\numberline {4.3}Discusión de resultados}{64}{section.4.3}%
+\contentsline {chapter}{\numberline {5}ADMINISTRACIÓN DEL PROYECTO}{66}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Cronograma de Actividades}{66}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Presupuesto}{68}{section.5.2}%
+\contentsline {subsection}{\numberline {5.2.1}Fuente de Financiamiento}{70}{subsection.5.2.1}%
+\contentsline {chapter}{ANEXOS}{73}{chapter*.96}%

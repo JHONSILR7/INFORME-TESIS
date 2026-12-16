@@ -1,0 +1,26 @@
+@startuml secuencia-ubicacion-repartidor
+skinparam backgroundColor #FEFEFE
+skinparam defaultTextAlignment center
+
+actor "Repartidor" as R
+participant "Sistema\nERP" as S
+actor "Administrador" as A
+
+R -> S: Inicia sesión desde\ndispositivo móvil
+activate S
+S --> R: Solicita permiso\nde ubicación
+R --> S: Otorga permiso GPS
+deactivate S
+
+loop Cada 30 segundos\ndurante el traslado
+  R -> S: Envía coordenadas\n(latitud, longitud)
+  activate S
+  S -> S: Almacena punto con\nmarca de tiempo
+  deactivate S
+end
+
+A -> S: Consulta ubicación\ndel repartidor
+activate S
+S --> A: Muestra posición\nen mapa en tiempo real
+deactivate S
+@enduml

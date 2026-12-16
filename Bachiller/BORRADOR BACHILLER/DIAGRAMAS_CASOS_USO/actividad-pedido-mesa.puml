@@ -1,0 +1,38 @@
+@startuml actividad-pedido-mesa
+skinparam backgroundColor #FEFEFE
+skinparam defaultTextAlignment center
+
+|Cliente|
+start
+:Escanea código QR\nde la mesa;
+:Visualiza menú digital;
+:Selecciona productos\ny se identifica;
+:Confirma el pedido;
+
+|Sistema|
+:Registra pedido asociado\na mesa y sede;
+fork
+  :Notifica al mesero\n(tiempo real);
+fork again
+  :Envía comandas\na cocina/barra;
+end fork
+
+|Mesero|
+:Recibe notificación\nde nuevo pedido;
+:Verifica pedido\ncon el cliente;
+:Confirma atención\nen mesa;
+
+|Cocina/Barra|
+:Recibe comanda;
+:Inicia preparación;
+
+|Sistema|
+:Actualiza estado\na EN_PREPARACION;
+
+:Cocina/Barra marca\ncomo LISTO;
+:Notifica al mesero\nproducto listo (SSE);
+
+|Mesero|
+:Servir producto\nal cliente;
+stop
+@enduml

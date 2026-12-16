@@ -1,0 +1,70 @@
+@startuml ADMIN
+skinparam backgroundColor #FEFEFE
+skinparam defaultTextAlignment center
+skinparam linetype polyline
+skinparam shadowing true
+skinparam roundcorner 12
+skinparam actorStyle awesome
+skinparam usecase {
+  BackgroundColor #E3F2FD
+  BorderColor #1565C0
+  FontSize 13
+  FontColor #0D47A1
+  BorderThickness 2
+}
+skinparam actor {
+  BorderColor #1565C0
+  FontColor #0D47A1
+  FontSize 16
+  FontStyle bold
+}
+skinparam rectangle {
+  BackgroundColor #F8F9FA
+  BorderColor #1565C0
+  BorderThickness 2
+  FontColor #0D47A1
+  FontSize 14
+  FontStyle bold
+}
+
+left to right direction
+
+actor Administrador as A
+
+rectangle "Sistema ERP\nFusion San Roque" as S {
+  usecase "Gestionar\nsedes" as CU1
+  usecase "Gestionar\nproductos e insumos" as CU2
+  usecase "Gestionar compras\ny proveedores" as CU3
+  usecase "Gestionar caja\ny boveda" as CU4
+  usecase "Configurar parametros\ny reportes" as CU5
+  usecase "Gestionar\nnotificaciones" as CU6
+  usecase "Gestionar pisos\ny mesas" as CU1a
+  usecase "Gestionar usuarios\ny empleados" as CU1b
+  usecase "Gestionar categorias\nde producto" as CU2a
+  usecase "Gestionar categorias\nde insumo" as CU2b
+  usecase "Gestionar\nrecetas" as CU3a
+  usecase "Gestionar ordenes\nde compra" as CU3b
+  usecase "Consultar reportes\nconsolidados" as CU5a
+  usecase "Ver ubicacion de\nrepartidores" as CU5b
+}
+
+A --> CU1
+A --> CU2
+A --> CU3
+A --> CU4
+A --> CU5
+A --> CU6
+CU1 <-- CU1a : <<include>>
+CU1 <-- CU1b : <<include>>
+CU2 <-- CU2a : <<include>>
+CU2 <-- CU2b : <<include>>
+CU3 <-- CU3a : <<include>>
+CU3 <-- CU3b : <<include>>
+CU5 <-- CU5a : <<include>>
+CU5 <-- CU5b : <<extend>>
+
+CU1a -[hidden]- CU1b
+CU2a -[hidden]- CU2b
+CU3a -[hidden]- CU3b
+CU5a -[hidden]- CU5b
+@enduml

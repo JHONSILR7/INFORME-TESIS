@@ -1,0 +1,2115 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023) (preloaded format=pdflatex 2026.5.25)  21 JUL 2026 10:49
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**"Bachiller - Investigacion.tex"
+(./Bachiller - Investigacion.tex
+LaTeX2e <2022-11-01> patch level 1
+L3 programming layer <2023-02-22>
+(/usr/share/texlive/texmf-dist/tex/latex/base/report.cls
+Document Class: report 2022/07/02 v1.4n Standard LaTeX document class
+(/usr/share/texlive/texmf-dist/tex/latex/base/size12.clo
+File: size12.clo 2022/07/02 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count185
+\c@chapter=\count186
+\c@section=\count187
+\c@subsection=\count188
+\c@subsubsection=\count189
+\c@paragraph=\count190
+\c@subparagraph=\count191
+\c@figure=\count192
+\c@table=\count193
+\abovecaptionskip=\skip48
+\belowcaptionskip=\skip49
+\bibindent=\dimen140
+)
+(/usr/share/texlive/texmf-dist/tex/latex/base/inputenc.sty
+Package: inputenc 2021/02/14 v1.3d Input encoding file
+\inpenc@prehook=\toks16
+\inpenc@posthook=\toks17
+)
+(/usr/share/texlive/texmf-dist/tex/latex/base/fontenc.sty
+Package: fontenc 2021/04/29 v2.0v Standard LaTeX package
+)
+(/usr/share/texlive/texmf-dist/tex/generic/babel/babel.sty
+Package: babel 2023/02/13 3.86 The Babel package
+\babel@savecnt=\count194
+\U@D=\dimen141
+\l@unhyphenated=\language4
+
+(/usr/share/texlive/texmf-dist/tex/generic/babel/txtbabel.def)
+\bbl@readstream=\read2
+\bbl@dirlevel=\count195
+
+(/usr/share/texlive/texmf-dist/tex/generic/babel-spanish/spanish.ldf
+Language: spanish.ldf 2021/05/27 v5.0q Spanish support from the babel system
+
+
+Package babel Warning: No hyphenation patterns were preloaded for
+(babel)                the language 'Spanish' into the format.
+(babel)                Please, configure your TeX system to add them and
+(babel)                rebuild the format. Now I will use the patterns
+(babel)                preloaded for \language=0 instead on input line 51.
+
+Package babel Info: Hyphen rules for 'spanish' set to \l@english
+(babel)             (\language0). Reported on input line 52.
+\es@quottoks=\toks18
+\es@quotdepth=\count196
+Package babel Info: Making " an active character on input line 570.
+Package babel Info: Making . an active character on input line 675.
+Package babel Info: Making < an active character on input line 722.
+Package babel Info: Making > an active character on input line 722.
+)) (/usr/share/texlive/texmf-dist/tex/generic/babel/locale/es/babel-spanish.tex
+Package babel Info: Importing font and identification data for spanish
+(babel)             from babel-es.ini. Reported on input line 11.
+) (/usr/share/texlive/texmf-dist/tex/latex/psnfss/helvet.sty
+Package: helvet 2020/03/25 PSNFSS-v9.3 (WaS) 
+
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty
+Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
+\KV@toks@=\toks19
+))
+(/usr/share/texlive/texmf-dist/tex/latex/geometry/geometry.sty
+Package: geometry 2020/01/02 v5.9 Page Geometry
+
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/ifvtex.sty
+Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
+
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty
+Package: iftex 2022/02/03 v1.0f TeX engine tests
+))
+\Gm@cnth=\count197
+\Gm@cntv=\count198
+\c@Gm@tempcnt=\count199
+\Gm@bindingoffset=\dimen142
+\Gm@wd@mp=\dimen143
+\Gm@odd@mp=\dimen144
+\Gm@even@mp=\dimen145
+\Gm@layoutwidth=\dimen146
+\Gm@layoutheight=\dimen147
+\Gm@layouthoffset=\dimen148
+\Gm@layoutvoffset=\dimen149
+\Gm@dimlist=\toks20
+)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
+Package: graphicx 2021/09/16 v1.2d Enhanced LaTeX Graphics (DPC,SPQR)
+
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
+Package: graphics 2022/03/10 v1.4e Standard LaTeX Graphics (DPC,SPQR)
+
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty
+Package: trig 2021/08/11 v1.11 sin cos tan (DPC)
+)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 107.
+
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-def/pdftex.def
+File: pdftex.def 2022/09/22 v1.2b Graphics/color driver for pdftex
+))
+\Gin@req@height=\dimen150
+\Gin@req@width=\dimen151
+)
+(/usr/share/texlive/texmf-dist/tex/latex/setspace/setspace.sty
+Package: setspace 2022/12/04 v6.7b set line spacing
+)
+(/usr/share/texlive/texmf-dist/tex/latex/tools/indentfirst.sty
+Package: indentfirst 1995/11/23 v1.03 Indent first paragraph (DPC)
+)
+(/usr/share/texlive/texmf-dist/tex/latex/titlesec/titlesec.sty
+Package: titlesec 2021/07/05 v2.14 Sectioning titles
+\ttl@box=\box51
+\beforetitleunit=\skip50
+\aftertitleunit=\skip51
+\ttl@plus=\dimen152
+\ttl@minus=\dimen153
+\ttl@toksa=\toks21
+\titlewidth=\dimen154
+\titlewidthlast=\dimen155
+\titlewidthfirst=\dimen156
+)
+(/usr/share/texlive/texmf-dist/tex/latex/tocloft/tocloft.sty
+Package: tocloft 2017/08/31 v2.3i parameterised ToC, etc., typesetting
+Package tocloft Info: The document has chapter divisions on input line 51.
+\cftparskip=\skip52
+\cftbeforetoctitleskip=\skip53
+\cftaftertoctitleskip=\skip54
+\cftbeforepartskip=\skip55
+\cftpartnumwidth=\skip56
+\cftpartindent=\skip57
+\cftbeforechapskip=\skip58
+\cftchapindent=\skip59
+\cftchapnumwidth=\skip60
+\cftbeforesecskip=\skip61
+\cftsecindent=\skip62
+\cftsecnumwidth=\skip63
+\cftbeforesubsecskip=\skip64
+\cftsubsecindent=\skip65
+\cftsubsecnumwidth=\skip66
+\cftbeforesubsubsecskip=\skip67
+\cftsubsubsecindent=\skip68
+\cftsubsubsecnumwidth=\skip69
+\cftbeforeparaskip=\skip70
+\cftparaindent=\skip71
+\cftparanumwidth=\skip72
+\cftbeforesubparaskip=\skip73
+\cftsubparaindent=\skip74
+\cftsubparanumwidth=\skip75
+\cftbeforeloftitleskip=\skip76
+\cftafterloftitleskip=\skip77
+\cftbeforefigskip=\skip78
+\cftfigindent=\skip79
+\cftfignumwidth=\skip80
+\c@lofdepth=\count266
+\c@lotdepth=\count267
+\cftbeforelottitleskip=\skip81
+\cftafterlottitleskip=\skip82
+\cftbeforetabskip=\skip83
+\cfttabindent=\skip84
+\cfttabnumwidth=\skip85
+)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
+Package: hyperref 2023-02-07 v7.00v Hypertext links for LaTeX
+
+(/usr/share/texlive/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty
+Package: ltxcmds 2020-05-10 v1.25 LaTeX kernel commands for general use (HO)
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
+)
+
+(/usr/share/texlive/texmf-dist/tex/generic/infwarerr/infwarerr.sty
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+)
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode found.
+)
+(/usr/share/texlive/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty
+Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
+)
+(/usr/share/texlive/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty
+Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
+)
+(/usr/share/texlive/texmf-dist/tex/latex/hycolor/hycolor.sty
+Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
+)
+(/usr/share/texlive/texmf-dist/tex/latex/letltxmacro/letltxmacro.sty
+Package: letltxmacro 2019/12/03 v1.6 Let assignment for LaTeX macros (HO)
+)
+(/usr/share/texlive/texmf-dist/tex/latex/auxhook/auxhook.sty
+Package: auxhook 2019-12-17 v1.6 Hooks for auxiliary files (HO)
+)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
+Package: nameref 2022-05-17 v2.50 Cross-referencing by name of section
+
+(/usr/share/texlive/texmf-dist/tex/latex/refcount/refcount.sty
+Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
+)
+(/usr/share/texlive/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
+
+(/usr/share/texlive/texmf-dist/tex/latex/kvoptions/kvoptions.sty
+Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
+))
+\c@section@level=\count268
+)
+\@linkdim=\dimen157
+\Hy@linkcounter=\count269
+\Hy@pagecounter=\count270
+
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/pd1enc.def
+File: pd1enc.def 2023-02-07 v7.00v Hyperref: PDFDocEncoding definition (HO)
+Now handling font encoding PD1 ...
+... no UTF-8 mapping file for font encoding PD1
+)
+(/usr/share/texlive/texmf-dist/tex/generic/intcalc/intcalc.sty
+Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
+)
+(/usr/share/texlive/texmf-dist/tex/generic/etexcmds/etexcmds.sty
+Package: etexcmds 2019/12/15 v1.7 Avoid name clashes with e-TeX commands (HO)
+)
+\Hy@SavedSpaceFactor=\count271
+
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/puenc.def
+File: puenc.def 2023-02-07 v7.00v Hyperref: PDF Unicode definition (HO)
+Now handling font encoding PU ...
+... no UTF-8 mapping file for font encoding PU
+)
+Package hyperref Info: Hyper figures OFF on input line 4177.
+Package hyperref Info: Link nesting OFF on input line 4182.
+Package hyperref Info: Hyper index ON on input line 4185.
+Package hyperref Info: Plain pages OFF on input line 4192.
+Package hyperref Info: Backreferencing OFF on input line 4197.
+Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
+Package hyperref Info: Bookmarks ON on input line 4425.
+\c@Hy@tempcnt=\count272
+
+(/usr/share/texlive/texmf-dist/tex/latex/url/url.sty
+\Urlmuskip=\muskip16
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+LaTeX Info: Redefining \url on input line 4763.
+\XeTeXLinkMargin=\dimen158
+
+(/usr/share/texlive/texmf-dist/tex/generic/bitset/bitset.sty
+Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
+
+(/usr/share/texlive/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty
+Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
+)
+))
+\Fld@menulength=\count273
+\Field@Width=\dimen159
+\Fld@charsize=\dimen160
+Package hyperref Info: Hyper figures OFF on input line 6042.
+Package hyperref Info: Link nesting OFF on input line 6047.
+Package hyperref Info: Hyper index ON on input line 6050.
+Package hyperref Info: backreferencing OFF on input line 6057.
+Package hyperref Info: Link coloring OFF on input line 6062.
+Package hyperref Info: Link coloring with OCG OFF on input line 6067.
+Package hyperref Info: PDF/A mode OFF on input line 6072.
+
+(/usr/share/texlive/texmf-dist/tex/latex/base/atbegshi-ltx.sty
+Package: atbegshi-ltx 2021/01/10 v1.0c Emulation of the original atbegshi
+package with kernel methods
+)
+\Hy@abspage=\count274
+\c@Item=\count275
+\c@Hfootnote=\count276
+)
+Package hyperref Info: Driver (autodetected): hpdftex.
+
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hpdftex.def
+File: hpdftex.def 2023-02-07 v7.00v Hyperref driver for pdfTeX
+
+(/usr/share/texlive/texmf-dist/tex/latex/base/atveryend-ltx.sty
+Package: atveryend-ltx 2020/08/19 v1.0a Emulation of the original atveryend pac
+kage
+with kernel methods
+)
+\Fld@listcount=\count277
+\c@bookmark@seq@number=\count278
+
+(/usr/share/texlive/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+Package: rerunfilecheck 2022-07-10 v1.10 Rerun checks for auxiliary files (HO)
+
+(/usr/share/texlive/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty
+Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
+)
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
+85.
+)
+\Hy@SectionHShift=\skip86
+)
+(/usr/share/texlive/texmf-dist/tex/latex/natbib/natbib.sty
+Package: natbib 2010/09/13 8.31b (PWD, AO)
+\bibhang=\skip87
+\bibsep=\skip88
+LaTeX Info: Redefining \cite on input line 694.
+\c@NAT@ctr=\count279
+)
+(/usr/share/texlive/texmf-dist/tex/latex/booktabs/booktabs.sty
+Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
+\heavyrulewidth=\dimen161
+\lightrulewidth=\dimen162
+\cmidrulewidth=\dimen163
+\belowrulesep=\dimen164
+\belowbottomsep=\dimen165
+\aboverulesep=\dimen166
+\abovetopsep=\dimen167
+\cmidrulesep=\dimen168
+\cmidrulekern=\dimen169
+\defaultaddspace=\dimen170
+\@cmidla=\count280
+\@cmidlb=\count281
+\@aboverulesep=\dimen171
+\@belowrulesep=\dimen172
+\@thisruleclass=\count282
+\@lastruleclass=\count283
+\@thisrulewidth=\dimen173
+)
+(/usr/share/texlive/texmf-dist/tex/latex/tools/array.sty
+Package: array 2022/09/04 v2.5g Tabular extension package (FMi)
+\col@sep=\dimen174
+\ar@mcellbox=\box52
+\extrarowheight=\dimen175
+\NC@list=\toks22
+\extratabsurround=\skip89
+\backup@length=\skip90
+\ar@cellbox=\box53
+)
+(/usr/share/texlive/texmf-dist/tex/latex/multirow/multirow.sty
+Package: multirow 2021/03/15 v2.8 Span multiple rows of a table
+\multirow@colwidth=\skip91
+\multirow@cntb=\count284
+\multirow@dima=\skip92
+\bigstrutjot=\dimen176
+)
+(/usr/share/texlive/texmf-dist/tex/latex/caption/caption.sty
+Package: caption 2023/03/12 v3.6j Customizing captions (AR)
+
+(/usr/share/texlive/texmf-dist/tex/latex/caption/caption3.sty
+Package: caption3 2023/03/12 v2.4 caption3 kernel (AR)
+\caption@tempdima=\dimen177
+\captionmargin=\dimen178
+\caption@leftmargin=\dimen179
+\caption@rightmargin=\dimen180
+\caption@width=\dimen181
+\caption@indent=\dimen182
+\caption@parindent=\dimen183
+\caption@hangindent=\dimen184
+Package caption Info: Standard document class detected.
+)
+\c@caption@flags=\count285
+\c@continuedfloat=\count286
+Package caption Info: hyperref package is loaded.
+)
+(/usr/share/texlive/texmf-dist/tex/latex/fancyhdr/fancyhdr.sty
+Package: fancyhdr 2022/11/09 v4.1 Extensive control of page headers and footers
+
+\f@nch@headwidth=\skip93
+\f@nch@O@elh=\skip94
+\f@nch@O@erh=\skip95
+\f@nch@O@olh=\skip96
+\f@nch@O@orh=\skip97
+\f@nch@O@elf=\skip98
+\f@nch@O@erf=\skip99
+\f@nch@O@olf=\skip100
+\f@nch@O@orf=\skip101
+)
+(/usr/share/texlive/texmf-dist/tex/latex/emptypage/emptypage.sty
+Package: emptypage 2010/05/30 v1.2 Suppress page numbers and headings on empty 
+pages
+)
+(/usr/share/texlive/texmf-dist/tex/latex/tools/longtable.sty
+Package: longtable 2021-09-01 v4.17 Multi-page Table package (DPC)
+\LTleft=\skip102
+\LTright=\skip103
+\LTpre=\skip104
+\LTpost=\skip105
+\LTchunksize=\count287
+\LTcapwidth=\dimen185
+\LT@head=\box54
+\LT@firsthead=\box55
+\LT@foot=\box56
+\LT@lastfoot=\box57
+\LT@gbox=\box58
+\LT@cols=\count288
+\LT@rows=\count289
+\c@LT@tables=\count290
+\c@LT@chunks=\count291
+\LT@p@ftn=\toks23
+)
+(/usr/share/texlive/texmf-dist/tex/latex/float/float.sty
+Package: float 2001/11/08 v1.3d Float enhancements (AL)
+\c@float@type=\count292
+\float@exts=\toks24
+\float@box=\box59
+\@float@everytoks=\toks25
+\@floatcapt=\box60
+)
+(/usr/share/texlive/texmf-dist/tex/latex/xcolor/xcolor.sty
+Package: xcolor 2022/06/12 v2.14 LaTeX color extensions (UK)
+
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: pdftex.def on input line 227.
+
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/mathcolor.ltx)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1353.
+Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1357.
+Package xcolor Info: Model `RGB' extended on input line 1369.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1371.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1372.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1373.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1374.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1375.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1376.
+)
+(/usr/share/texlive/texmf-dist/tex/latex/enumitem/enumitem.sty
+Package: enumitem 2019/06/20 v3.9 Customized lists
+\labelindent=\skip106
+\enit@outerparindent=\dimen186
+\enit@toks=\toks26
+\enit@inbox=\box61
+\enit@count@id=\count293
+\enitdp@description=\count294
+)
+(/usr/share/texlive/texmf-dist/tex/latex/tools/tabularx.sty
+Package: tabularx 2020/01/15 v2.11c `tabularx' package (DPC)
+\TX@col@width=\dimen187
+\TX@old@table=\dimen188
+\TX@old@col=\dimen189
+\TX@target=\dimen190
+\TX@delta=\dimen191
+\TX@cols=\count295
+\TX@ftn=\toks27
+)
+(/usr/share/texlive/texmf-dist/tex/latex/colortbl/colortbl.sty
+Package: colortbl 2022/06/20 v1.0f Color table columns (DPC)
+\everycr=\toks28
+\minrowclearance=\skip107
+\rownum=\count296
+)
+(/usr/share/texlive/texmf-dist/tex/latex/pdflscape/pdflscape.sty
+Package: pdflscape 2022-10-27 v0.13 Display of landscape pages in PDF
+
+(/usr/share/texlive/texmf-dist/tex/latex/pdflscape/pdflscape-nometadata.sty
+Package: pdflscape-nometadata 2022-10-28 v0.13 Display of landscape pages in PD
+F (HO)
+
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/lscape.sty
+Package: lscape 2020/05/28 v3.02 Landscape Pages (DPC)
+)
+Package pdflscape Info: Auto-detected driver: pdftex on input line 81.
+))
+(/usr/share/texlive/texmf-dist/tex/latex/ragged2e/ragged2e.sty
+Package: ragged2e 2023/02/25 v3.4 ragged2e Package
+\CenteringLeftskip=\skip108
+\RaggedLeftLeftskip=\skip109
+\RaggedRightLeftskip=\skip110
+\CenteringRightskip=\skip111
+\RaggedLeftRightskip=\skip112
+\RaggedRightRightskip=\skip113
+\CenteringParfillskip=\skip114
+\RaggedLeftParfillskip=\skip115
+\RaggedRightParfillskip=\skip116
+\JustifyingParfillskip=\skip117
+\CenteringParindent=\skip118
+\RaggedLeftParindent=\skip119
+\RaggedRightParindent=\skip120
+\JustifyingParindent=\skip121
+)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype.sty
+Package: microtype 2023/03/13 v3.1a Micro-typographical refinements (RS)
+
+(/usr/share/texlive/texmf-dist/tex/latex/etoolbox/etoolbox.sty
+Package: etoolbox 2020/10/05 v2.5k e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count297
+)
+\MT@toks=\toks29
+\MT@tempbox=\box62
+\MT@count=\count298
+LaTeX Info: Redefining \noprotrusionifhmode on input line 1059.
+LaTeX Info: Redefining \leftprotrusion on input line 1060.
+\MT@prot@toks=\toks30
+LaTeX Info: Redefining \rightprotrusion on input line 1078.
+LaTeX Info: Redefining \textls on input line 1368.
+\MT@outer@kern=\dimen192
+LaTeX Info: Redefining \textmicrotypecontext on input line 1988.
+\MT@listname@count=\count299
+
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype-pdftex.def
+File: microtype-pdftex.def 2023/03/13 v3.1a Definitions specific to pdftex (RS)
+
+LaTeX Info: Redefining \lsstyle on input line 902.
+LaTeX Info: Redefining \lslig on input line 902.
+\MT@outer@space=\skip122
+)
+Package microtype Info: Loading configuration file microtype.cfg.
+
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype.cfg
+File: microtype.cfg 2023/03/13 v3.1a microtype main configuration file (RS)
+))
+Package hyperref Info: Option `colorlinks' set `true' on input line 88.
+LaTeX Font Info:    Trying to load font information for T1+phv on input line 12
+7.
+
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/t1phv.fd
+File: t1phv.fd 2020/03/25 scalable font definitions for T1/phv.
+)
+(/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
+File: l3backend-pdftex.def 2023-01-16 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count300
+\l__pdf_internal_box=\box63
+)
+(./Bachiller - Investigacion.aux
+LaTeX Info: Redefining \. on input line 22.
+LaTeX Info: Redefining \% on input line 22.
+)
+\openout1 = `"Bachiller - Investigacion.aux"'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 127.
+LaTeX Font Info:    ... okay on input line 127.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 127.
+LaTeX Font Info:    ... okay on input line 127.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 127.
+LaTeX Font Info:    ... okay on input line 127.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 127.
+LaTeX Font Info:    ... okay on input line 127.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 127.
+LaTeX Font Info:    ... okay on input line 127.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 127.
+LaTeX Font Info:    ... okay on input line 127.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 127.
+LaTeX Font Info:    ... okay on input line 127.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 127.
+LaTeX Font Info:    ... okay on input line 127.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 127.
+LaTeX Font Info:    ... okay on input line 127.
+LaTeX Info: Redefining \. on input line 127.
+LaTeX Info: Redefining \% on input line 127.
+
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+*geometry* verbose mode - [ preamble ] result:
+* driver: pdftex
+* paper: a4paper
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(85.35826pt, 439.8798pt, 72.2698pt)
+* v-part:(T,H,B)=(72.2698pt, 700.50723pt, 72.2698pt)
+* \paperwidth=597.50787pt
+* \paperheight=845.04684pt
+* \textwidth=439.8798pt
+* \textheight=700.50723pt
+* \oddsidemargin=13.08827pt
+* \evensidemargin=13.08827pt
+* \topmargin=-37.00018pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=12.0pt
+* \footskip=30.0pt
+* \marginparwidth=35.0pt
+* \marginparsep=10.0pt
+* \columnsep=10.0pt
+* \skip\footins=10.8pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+(/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count301
+\scratchdimen=\dimen193
+\scratchbox=\box64
+\nofMPsegments=\count302
+\nofMParguments=\count303
+\everyMPshowfont=\toks31
+\MPscratchCnt=\count304
+\MPscratchDim=\dimen194
+\MPnumerator=\count305
+\makeMPintoPDFobject=\count306
+\everyMPtoPDFconversion=\toks32
+) (/usr/share/texlive/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
+85.
+
+(/usr/share/texlive/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Liv
+e
+))
+Package hyperref Info: Link coloring ON on input line 127.
+
+(./Bachiller - Investigacion.out) (./Bachiller - Investigacion.out)
+\@outlinefile=\write3
+\openout3 = `"Bachiller - Investigacion.out"'.
+
+Package caption Info: Begin \AtBeginDocument code.
+Package caption Info: float package is loaded.
+Package caption Info: longtable package is loaded.
+
+(/usr/share/texlive/texmf-dist/tex/latex/caption/ltcaption.sty
+Package: ltcaption 2021/01/08 v1.4c longtable captions (AR)
+)
+Package caption Info: End \AtBeginDocument code.
+LaTeX Info: Redefining \microtypecontext on input line 127.
+Package microtype Info: Applying patch `item' on input line 127.
+Package microtype Info: Applying patch `toc' on input line 127.
+Package microtype Info: Applying patch `eqnum' on input line 127.
+Package microtype Info: Applying patch `footnote' on input line 127.
+Package microtype Info: Applying patch `verbatim' on input line 127.
+Package microtype Info: Generating PDF output.
+Package microtype Info: Character protrusion enabled (level 2).
+Package microtype Info: Using default protrusion set `alltext'.
+Package microtype Info: Automatic font expansion enabled (level 2),
+(microtype)             stretch: 20, shrink: 20, step: 1, non-selected.
+Package microtype Info: Using default expansion set `alltext-nott'.
+LaTeX Info: Redefining \showhyphens on input line 127.
+Package microtype Info: No adjustment of tracking.
+Package microtype Info: No adjustment of interword spacing.
+Package microtype Info: No adjustment of character kerning.
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `phv' (encoding: T1).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+<logo.jpg, id=237, 225.84375pt x 225.84375pt>
+File: logo.jpg Graphic file (type jpg)
+<use logo.jpg>
+Package pdftex.def Info: logo.jpg  used on input line 139.
+(pdftex.def)             Requested size: 170.71652pt x 170.72636pt.
+
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-cmr.cfg
+File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman 
+(RS)
+)
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <12> on input line 150.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <8> on input line 150.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <6> on input line 150.
+ [1
+
+{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texlive/texmf-di
+st/fonts/enc/dvips/base/8r.enc} <./logo.jpg>] (./Bachiller - Investigacion.toc
+LaTeX Info: Redefining \. on input line 1.
+LaTeX Info: Redefining \% on input line 1.
+LaTeX Font Info:    Font shape `T1/phv/m/it' in size <12> not available
+(Font)              Font shape `T1/phv/m/sl' tried instead on input line 57.
+ [1])
+\tf@toc=\write4
+\openout4 = `"Bachiller - Investigacion.toc"'.
+
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[2] (./Bachiller - Investigacion.lot
+LaTeX Info: Redefining \. on input line 1.
+LaTeX Info: Redefining \% on input line 1.
+)
+\tf@lot=\write5
+\openout5 = `"Bachiller - Investigacion.lot"'.
+
+ [3] (./Bachiller - Investigacion.lof
+LaTeX Info: Redefining \. on input line 1.
+LaTeX Info: Redefining \% on input line 1.
+)
+\tf@lof=\write6
+\openout6 = `"Bachiller - Investigacion.lof"'.
+
+
+[4] (./datos-generales.tex
+Underfull \hbox (badness 10000) in paragraph at lines 28--32
+
+ []
+
+LaTeX Font Info:    Font shape `T1/phv/m/it' in size <10> not available
+(Font)              Font shape `T1/phv/m/sl' tried instead on input line 33.
+) (./cap01-introduccion.tex
+pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has 
+been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.4 \chapter
+            {INTRODUCCIÃ“N} [1
+
+]
+Cap\'{\i }tulo 1.
+LaTeX Font Info:    Trying to load font information for T1+cmtt on input line 1
+2.
+(/usr/share/texlive/texmf-dist/tex/latex/base/t1cmtt.fd
+File: t1cmtt.fd 2022/07/10 v2.5l Standard LaTeX font definitions
+)
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `cmtt' (encoding: T1).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+ [2
+
+{/usr/share/texlive/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc}]
+LaTeX Font Info:    Font shape `T1/phv/b/it' in size <12> not available
+(Font)              Font shape `T1/phv/b/sl' tried instead on input line 38.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[3]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[4]) (./cap02-marco-teorico.tex
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[5]
+Cap\'{\i }tulo 2.
+[6
+
+]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[7]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[8]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[9]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[10]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[11]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[12]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[13]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[14]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[15]) (./cap03-materiales-metodos.tex
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[16]
+Cap\'{\i }tulo 3.
+
+Underfull \hbox (badness 10000) in paragraph at lines 39--43
+
+ []
+
+[17
+
+]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[18]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[19]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[20]
+Underfull \hbox (badness 1635) in paragraph at lines 125--125
+[]|\T1/phv/b/n/10.95 (+20) Ubicación en el
+ []
+
+
+Underfull \hbox (badness 3861) in paragraph at lines 125--125
+[]|\T1/phv/m/n/10.95 (+20) Capítulo I (In-tro-
+ []
+
+
+Underfull \hbox (badness 4832) in paragraph at lines 125--125
+\T1/phv/m/n/10.95 (+20) III (sec-ción 1.1),
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 125--125
+[]|\T1/phv/m/n/10.95 (+20) Capítulo IV
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 125--125
+\T1/phv/m/n/10.95 (+20) (Prue-bas de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 125--125
+\T1/phv/m/n/10.95 (+20) fun-cionamien-to:
+ []
+
+
+Underfull \hbox (badness 1968) in paragraph at lines 125--125
+[]|\T1/phv/m/n/10.95 (+20) Capítulo IV (sec-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 125--129
+
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[21]
+Underfull \hbox (badness 10000) in paragraph at lines 148--148
+[]|\T1/phv/m/n/10.95 (+20) Entrevista
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 148--148
+\T1/phv/m/n/10.95 (+20) semiestruc-tura-
+ []
+
+
+Underfull \hbox (badness 5331) in paragraph at lines 148--148
+[]|\T1/phv/m/n/10.95 (+20) Ficha de análi-sis
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 148--152
+
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[22]
+Underfull \hbox (badness 2126) in paragraph at lines 177--177
+\T1/phv/m/n/10.95 (+20) Script + Tail-wind
+ []
+
+
+Underfull \hbox (badness 1394) in paragraph at lines 177--177
+[]|\T1/phv/m/n/10.95 (+20) Docker + Dock-er
+ []
+
+
+Underfull \hbox (badness 1072) in paragraph at lines 177--177
+[]|\T1/phv/m/n/10.95 (+20) Control de ver-
+ []
+
+
+Underfull \hbox (badness 2600) in paragraph at lines 177--177
+[]|\T1/phv/m/n/10.95 (+20) Servidor VPS (8
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 177--181
+
+ []
+
+) (./cap04-resultados-discusion.tex
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[23]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[24]
+Cap\'{\i }tulo 4.
+
+Overfull \hbox (10.0pt too wide) in alignment at lines 34--34
+[][][] 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 34--38
+
+ []
+
+[25
+
+]
+Overfull \hbox (10.0pt too wide) in alignment at lines 50--58
+ [] [] [] [] 
+ []
+
+
+Overfull \hbox (10.0pt too wide) in alignment at lines 58--62
+ [] [] [] [] 
+ []
+
+
+Overfull \hbox (10.0pt too wide) in alignment at lines 62--65
+ [] [] [] [] 
+ []
+
+
+Overfull \hbox (10.0pt too wide) in alignment at lines 65--67
+ [] [] [] [] 
+ []
+
+
+Overfull \hbox (2.2029pt too wide) in paragraph at lines 68--68
+[]|\T1/phv/b/n/10.95 (-20) Administrador| 
+ []
+
+
+Overfull \hbox (2.2029pt too wide) in paragraph at lines 69--69
+[]|\T1/phv/b/n/10.95 (-20) Administrador| 
+ []
+
+
+Overfull \hbox (2.2029pt too wide) in paragraph at lines 70--70
+[]|\T1/phv/b/n/10.95 (-20) Administrador| 
+ []
+
+
+Overfull \hbox (2.2029pt too wide) in paragraph at lines 71--71
+[]|\T1/phv/b/n/10.95 (-20) Administrador| 
+ []
+
+
+Overfull \hbox (2.2029pt too wide) in paragraph at lines 72--72
+[]|\T1/phv/b/n/10.95 (-20) Administrador| 
+ []
+
+
+Overfull \hbox (2.2029pt too wide) in paragraph at lines 73--73
+[]|\T1/phv/b/n/10.95 (-20) Administrador| 
+ []
+
+
+Overfull \hbox (2.2029pt too wide) in paragraph at lines 74--74
+[]|\T1/phv/b/n/10.95 (-20) Administrador| 
+ []
+
+
+Overfull \hbox (10.0pt too wide) in alignment at lines 67--87
+ [] [] [] [] 
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[26]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[27]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[28]
+Overfull \hbox (10.0pt too wide) in alignment at lines 105--113
+ [] [] [] 
+ []
+
+
+Overfull \hbox (10.0pt too wide) in alignment at lines 113--118
+ [] [] [] 
+ []
+
+
+Overfull \hbox (10.0pt too wide) in alignment at lines 118--122
+ [] [] [] 
+ []
+
+
+Overfull \hbox (10.0pt too wide) in alignment at lines 122--125
+ [] [] [] 
+ []
+
+
+Overfull \hbox (10.0pt too wide) in alignment at lines 125--147
+ [] [] [] 
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[29]
+Overfull \hbox (10.0pt too wide) in alignment at lines 156--164
+ [] [] [] 
+ []
+
+
+Overfull \hbox (10.0pt too wide) in alignment at lines 164--169
+ [] [] [] 
+ []
+
+
+Overfull \hbox (10.0pt too wide) in alignment at lines 169--173
+ [] [] [] 
+ []
+
+
+Overfull \hbox (10.0pt too wide) in alignment at lines 173--176
+ [] [] [] 
+ []
+
+
+Overfull \hbox (10.0pt too wide) in alignment at lines 176--192
+ [] [] [] 
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[30]
+Overfull \hbox (10.0pt too wide) in alignment at lines 201--209
+ [] [] [] 
+ []
+
+
+Overfull \hbox (10.0pt too wide) in alignment at lines 209--214
+ [] [] [] 
+ []
+
+
+Overfull \hbox (10.0pt too wide) in alignment at lines 214--218
+ [] [] [] 
+ []
+
+
+Overfull \hbox (10.0pt too wide) in alignment at lines 218--221
+ [] [] [] 
+ []
+
+
+Overfull \hbox (10.0pt too wide) in alignment at lines 221--241
+ [] [] [] 
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[31]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[32]
+Overfull \hbox (10.0pt too wide) in alignment at lines 250--258
+ [] [] [] 
+ []
+
+
+Overfull \hbox (10.0pt too wide) in alignment at lines 258--263
+ [] [] [] 
+ []
+
+
+Overfull \hbox (10.0pt too wide) in alignment at lines 263--267
+ [] [] [] 
+ []
+
+
+Overfull \hbox (10.0pt too wide) in alignment at lines 267--270
+ [] [] [] 
+ []
+
+
+Overfull \hbox (10.0pt too wide) in alignment at lines 270--285
+ [] [] [] 
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[33]
+Overfull \hbox (10.0pt too wide) in alignment at lines 294--302
+ [] [] [] 
+ []
+
+
+Overfull \hbox (10.0pt too wide) in alignment at lines 302--307
+ [] [] [] 
+ []
+
+
+Overfull \hbox (10.0pt too wide) in alignment at lines 307--311
+ [] [] [] 
+ []
+
+
+Overfull \hbox (10.0pt too wide) in alignment at lines 311--314
+ [] [] [] 
+ []
+
+
+Overfull \hbox (10.0pt too wide) in alignment at lines 314--328
+ [] [] [] 
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[34]
+Overfull \hbox (10.0pt too wide) in alignment at lines 337--345
+ [] [] [] 
+ []
+
+
+Overfull \hbox (10.0pt too wide) in alignment at lines 345--350
+ [] [] [] 
+ []
+
+
+Overfull \hbox (10.0pt too wide) in alignment at lines 350--354
+ [] [] [] 
+ []
+
+
+Overfull \hbox (10.0pt too wide) in alignment at lines 354--357
+ [] [] [] 
+ []
+
+
+Overfull \hbox (10.0pt too wide) in alignment at lines 357--371
+ [] [] [] 
+ []
+
+
+Overfull \hbox (10.0pt too wide) in alignment at lines 380--388
+ [] [] [] 
+ []
+
+
+Overfull \hbox (10.0pt too wide) in alignment at lines 388--393
+ [] [] [] 
+ []
+
+
+Overfull \hbox (10.0pt too wide) in alignment at lines 393--397
+ [] [] [] 
+ []
+
+
+Overfull \hbox (10.0pt too wide) in alignment at lines 397--400
+ [] [] [] 
+ []
+
+
+Overfull \hbox (10.0pt too wide) in alignment at lines 400--406
+ [] [] [] 
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[35]
+Overfull \hbox (10.0pt too wide) in alignment at lines 415--423
+ [] [] [] 
+ []
+
+
+Overfull \hbox (10.0pt too wide) in alignment at lines 423--428
+ [] [] [] 
+ []
+
+
+Overfull \hbox (10.0pt too wide) in alignment at lines 428--432
+ [] [] [] 
+ []
+
+
+Overfull \hbox (10.0pt too wide) in alignment at lines 432--435
+ [] [] [] 
+ []
+
+
+Overfull \hbox (10.0pt too wide) in alignment at lines 435--441
+ [] [] [] 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 458--459
+[]|\T1/phv/b/n/10.95 (+20) Métrica de
+ []
+
+
+Overfull \hbox (12.0pt too wide) in alignment at lines 452--460
+ [] [] [] [] 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 462--463
+[]|\T1/phv/b/n/10.95 (+20) Métrica de
+ []
+
+
+Overfull \hbox (12.0pt too wide) in alignment at lines 460--464
+ [] [] [] [] 
+ []
+
+
+Overfull \hbox (12.0pt too wide) in alignment at lines 464--467
+ [] [] [] [] 
+ []
+
+
+Overfull \hbox (12.0pt too wide) in alignment at lines 467--469
+ [] [] [] [] 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 470--470
+[]|\T1/phv/m/n/10.95 (+20) Prueba de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 470--470
+\T1/phv/m/n/10.95 (+20) car-ga con
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 470--470
+\T1/phv/m/n/10.95 (+20) 50 usuar-ios
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 473--473
+[]|\T1/phv/m/n/10.95 (+20) Comunicación cifra-da me-di-ante
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 473--473
+[]|\T1/phv/m/n/10.95 (+20) Verificación
+ []
+
+
+Underfull \hbox (badness 1354) in paragraph at lines 473--473
+\T1/phv/m/n/10.95 (+20) de cer-ti-fi-ca-do
+ []
+
+
+Underfull \hbox (badness 3240) in paragraph at lines 474--474
+[]|\T1/phv/m/n/10.95 (+20) Prueba Light-
+ []
+
+
+Underfull \hbox (badness 4859) in paragraph at lines 474--474
+\T1/phv/m/n/10.95 (+20) house (\T1/phv/m/sl/10.95 (+20) score
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 475--475
+[]|\T1/phv/m/n/10.95 (+20) Prueba con
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 476--476
+[]|\T1/phv/m/n/10.95 (+20) Revisión de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 477--477
+[]|\T1/phv/m/n/10.95 (+20) Revisión del
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 478--478
+[]|\T1/phv/m/n/10.95 (+20) Prueba fun-
+ []
+
+
+Overfull \hbox (12.0pt too wide) in alignment at lines 469--479
+ [] [] [] [] 
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[36]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[37]
+<DIAGRAMAS_CASOS_USO/ALMACENERO.png, id=695, 1003.75pt x 422.57875pt>
+File: DIAGRAMAS_CASOS_USO/ALMACENERO.png Graphic file (type png)
+<use DIAGRAMAS_CASOS_USO/ALMACENERO.png>
+Package pdftex.def Info: DIAGRAMAS_CASOS_USO/ALMACENERO.png  used on input line
+ 489.
+(pdftex.def)             Requested size: 387.09637pt x 162.96736pt.
+<DIAGRAMAS_CASOS_USO/ADMIN.png, id=696, 1028.84375pt x 778.91pt>
+File: DIAGRAMAS_CASOS_USO/ADMIN.png Graphic file (type png)
+<use DIAGRAMAS_CASOS_USO/ADMIN.png>
+Package pdftex.def Info: DIAGRAMAS_CASOS_USO/ADMIN.png  used on input line 497.
+
+(pdftex.def)             Requested size: 387.09637pt x 293.06512pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[38 <./DIAGRAMAS_CASOS_USO/ALMACENERO.png (PNG copy)> <./DIAGRAMAS_CASOS_USO/AD
+MIN.png (PNG copy)>]
+<DIAGRAMAS_CASOS_USO/CAJERO.png, id=702, 876.27374pt x 787.94376pt>
+File: DIAGRAMAS_CASOS_USO/CAJERO.png Graphic file (type png)
+<use DIAGRAMAS_CASOS_USO/CAJERO.png>
+Package pdftex.def Info: DIAGRAMAS_CASOS_USO/CAJERO.png  used on input line 505
+.
+(pdftex.def)             Requested size: 387.09637pt x 348.07898pt.
+<DIAGRAMAS_CASOS_USO/CLIENTE.png, id=703, 588.1975pt x 421.575pt>
+File: DIAGRAMAS_CASOS_USO/CLIENTE.png Graphic file (type png)
+<use DIAGRAMAS_CASOS_USO/CLIENTE.png>
+Package pdftex.def Info: DIAGRAMAS_CASOS_USO/CLIENTE.png  used on input line 51
+3.
+(pdftex.def)             Requested size: 285.91917pt x 204.92677pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[39 <./DIAGRAMAS_CASOS_USO/CAJERO.png (PNG copy)>]
+<DIAGRAMAS_CASOS_USO/MESERO.png, id=708, 920.43875pt x 878.28125pt>
+File: DIAGRAMAS_CASOS_USO/MESERO.png Graphic file (type png)
+<use DIAGRAMAS_CASOS_USO/MESERO.png>
+Package pdftex.def Info: DIAGRAMAS_CASOS_USO/MESERO.png  used on input line 521
+.
+(pdftex.def)             Requested size: 387.09637pt x 369.37146pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[40 <./DIAGRAMAS_CASOS_USO/CLIENTE.png (PNG copy)> <./DIAGRAMAS_CASOS_USO/MESER
+O.png (PNG copy)>]
+<DIAGRAMAS_CASOS_USO/COCINA.png, id=713, 683.55376pt x 512.91624pt>
+File: DIAGRAMAS_CASOS_USO/COCINA.png Graphic file (type png)
+<use DIAGRAMAS_CASOS_USO/COCINA.png>
+Package pdftex.def Info: DIAGRAMAS_CASOS_USO/COCINA.png  used on input line 529
+.
+(pdftex.def)             Requested size: 387.09637pt x 290.4713pt.
+<DIAGRAMAS_CASOS_USO/BARRISTA.png, id=714, 692.5875pt x 512.91624pt>
+File: DIAGRAMAS_CASOS_USO/BARRISTA.png Graphic file (type png)
+<use DIAGRAMAS_CASOS_USO/BARRISTA.png>
+Package pdftex.def Info: DIAGRAMAS_CASOS_USO/BARRISTA.png  used on input line 5
+37.
+(pdftex.def)             Requested size: 387.09637pt x 286.68329pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[41 <./DIAGRAMAS_CASOS_USO/COCINA.png (PNG copy)>]
+<DIAGRAMAS_CASOS_USO/REPARTIDOR.png, id=719, 609.27625pt x 421.575pt>
+File: DIAGRAMAS_CASOS_USO/REPARTIDOR.png Graphic file (type png)
+<use DIAGRAMAS_CASOS_USO/REPARTIDOR.png>
+Package pdftex.def Info: DIAGRAMAS_CASOS_USO/REPARTIDOR.png  used on input line
+ 545.
+(pdftex.def)             Requested size: 387.09637pt x 267.85153pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[42 <./DIAGRAMAS_CASOS_USO/BARRISTA.png (PNG copy)> <./DIAGRAMAS_CASOS_USO/REPA
+RTIDOR.png (PNG copy)>]
+Underfull \hbox (badness 10000) in paragraph at lines 594--598
+
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[43]
+Underfull \hbox (badness 10000) in paragraph at lines 628--632
+
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[44]
+Underfull \hbox (badness 10000) in paragraph at lines 663--667
+
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[45]
+Underfull \hbox (badness 1755) in paragraph at lines 698--698
+\T1/phv/m/n/10.95 (+20) 3. El bar-rista se-lec-ciona un pro-duc-to y mar-ca ^^S
+Ini-ciar 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 698--702
+
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[46]
+Underfull \hbox (badness 10000) in paragraph at lines 733--737
+
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[47]
+<secuencia-ingreso-producto.png, id=749, 565.11125pt x 592.2125pt>
+File: secuencia-ingreso-producto.png Graphic file (type png)
+<use secuencia-ingreso-producto.png>
+Package pdftex.def Info: secuencia-ingreso-producto.png  used on input line 746
+.
+(pdftex.def)             Requested size: 387.09637pt x 405.66312pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[48]
+<secuencia-tomar-pedido.png, id=755, 486.81876pt x 666.49pt>
+File: secuencia-tomar-pedido.png Graphic file (type png)
+<use secuencia-tomar-pedido.png>
+Package pdftex.def Info: secuencia-tomar-pedido.png  used on input line 754.
+(pdftex.def)             Requested size: 387.09637pt x 529.95872pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[49 <./secuencia-ingreso-producto.png (PNG copy)>]
+<secuencia-procesar-pago.png, id=760, 434.62375pt x 574.145pt>
+File: secuencia-procesar-pago.png Graphic file (type png)
+<use secuencia-procesar-pago.png>
+Package pdftex.def Info: secuencia-procesar-pago.png  used on input line 762.
+(pdftex.def)             Requested size: 387.09637pt x 511.39044pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[50 <./secuencia-tomar-pedido.png (PNG copy)>]
+<secuencia-comanda-barra.png, id=766, 432.61626pt x 590.205pt>
+File: secuencia-comanda-barra.png Graphic file (type png)
+<use secuencia-comanda-barra.png>
+Package pdftex.def Info: secuencia-comanda-barra.png  used on input line 770.
+(pdftex.def)             Requested size: 387.09637pt x 528.12662pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[51 <./secuencia-procesar-pago.png (PNG copy)>]
+<secuencia-ubicacion-repartidor.png, id=771, 438.63875pt x 578.16pt>
+File: secuencia-ubicacion-repartidor.png Graphic file (type png)
+<use secuencia-ubicacion-repartidor.png>
+Package pdftex.def Info: secuencia-ubicacion-repartidor.png  used on input line
+ 778.
+(pdftex.def)             Requested size: 387.09637pt x 510.22917pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[52 <./secuencia-comanda-barra.png (PNG copy)>]
+<actividad-ingreso-producto.png, id=776, 520.94624pt x 664.4825pt>
+File: actividad-ingreso-producto.png Graphic file (type png)
+<use actividad-ingreso-producto.png>
+Package pdftex.def Info: actividad-ingreso-producto.png  used on input line 790
+.
+(pdftex.def)             Requested size: 373.90051pt x 476.92642pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[53 <./secuencia-ubicacion-repartidor.png (PNG copy)>]
+<actividad-pedido-mesa.png, id=781, 751.80875pt x 1197.47375pt>
+File: actividad-pedido-mesa.png Graphic file (type png)
+<use actividad-pedido-mesa.png>
+Package pdftex.def Info: actividad-pedido-mesa.png  used on input line 798.
+(pdftex.def)             Requested size: 373.90051pt x 595.55609pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[54 <./actividad-ingreso-producto.png (PNG copy)>]
+<actividad-procesar-pago.png, id=786, 895.345pt x 1005.7575pt>
+File: actividad-procesar-pago.png Graphic file (type png)
+<use actividad-procesar-pago.png>
+Package pdftex.def Info: actividad-procesar-pago.png  used on input line 806.
+(pdftex.def)             Requested size: 373.90051pt x 420.0212pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[55 <./actividad-pedido-mesa.png (PNG copy)>]
+Overfull \hbox (2.0893pt too wide) in paragraph at lines 814--826
+\T1/cmtt/m/n/12 Pago\T1/phv/m/n/12 (-20) , \T1/cmtt/m/n/12 Caja\T1/phv/m/n/12 (
+-20) , \T1/cmtt/m/n/12 Comprobante\T1/phv/m/n/12 (-20) , \T1/cmtt/m/n/12 Produc
+to\T1/phv/m/n/12 (-20) , \T1/cmtt/m/n/12 Receta\T1/phv/m/n/12 (-20) , \T1/cmtt/
+m/n/12 Insumo\T1/phv/m/n/12 (-20) , \T1/cmtt/m/n/12 OrdenProduccion\T1/phv/m/n/
+12 (-20) , \T1/cmtt/m/n/12 OrdenCompra
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[56 <./actividad-procesar-pago.png (PNG copy)>]
+<DIAGRAMA DE CLASES.png, id=796, 1541.76pt x 980.66376pt>
+File: DIAGRAMA DE CLASES.png Graphic file (type png)
+<use DIAGRAMA DE CLASES.png>
+Package pdftex.def Info: DIAGRAMA DE CLASES.png  used on input line 830.
+(pdftex.def)             Requested size: 700.50723pt x 445.55927pt.
+
+
+LaTeX Warning: Float too large for page by 43.28348pt on input line 833.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[57 <./DIAGRAMA DE CLASES.png (PNG copy)>]
+<Arquitectura General.png, id=802, 1541.76pt x 1027.84pt>
+File: Arquitectura General.png Graphic file (type png)
+<use Arquitectura General.png>
+Package pdftex.def Info: Arquitectura General.png  used on input line 845.
+(pdftex.def)             Requested size: 395.88913pt x 263.92287pt.
+<Arquitectura Backend.png, id=804, 1541.76pt x 1027.84pt>
+File: Arquitectura Backend.png Graphic file (type png)
+<use Arquitectura Backend.png>
+Package pdftex.def Info: Arquitectura Backend.png  used on input line 857.
+(pdftex.def)             Requested size: 373.90051pt x 249.25874pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[58
+
+
+ <./Arquitectura General.png (PNG copy)>]
+<Arquitectura Frontend.png, id=811, 1541.76pt x 1027.84pt>
+File: Arquitectura Frontend.png Graphic file (type png)
+<use Arquitectura Frontend.png>
+Package pdftex.def Info: Arquitectura Frontend.png  used on input line 869.
+(pdftex.def)             Requested size: 373.90051pt x 249.25874pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[59 <./Arquitectura Backend.png (PNG copy)> <./Arquitectura Frontend.png (PNG c
+opy)>]
+<CAPTURAS_INTERFAZ/login.png, id=816, 1371.1225pt x 651.43375pt>
+File: CAPTURAS_INTERFAZ/login.png Graphic file (type png)
+<use CAPTURAS_INTERFAZ/login.png>
+Package pdftex.def Info: CAPTURAS_INTERFAZ/login.png  used on input line 884.
+(pdftex.def)             Requested size: 351.90518pt x 167.1919pt.
+<CAPTURAS_INTERFAZ/dashboard.png, id=818, 1371.1225pt x 651.43375pt>
+File: CAPTURAS_INTERFAZ/dashboard.png Graphic file (type png)
+<use CAPTURAS_INTERFAZ/dashboard.png>
+Package pdftex.def Info: CAPTURAS_INTERFAZ/dashboard.png  used on input line 89
+3.
+(pdftex.def)             Requested size: 395.88913pt x 188.08592pt.
+<CAPTURAS_INTERFAZ/sedes.png, id=819, 1371.1225pt x 651.43375pt>
+File: CAPTURAS_INTERFAZ/sedes.png Graphic file (type png)
+<use CAPTURAS_INTERFAZ/sedes.png>
+Package pdftex.def Info: CAPTURAS_INTERFAZ/sedes.png  used on input line 902.
+(pdftex.def)             Requested size: 395.88913pt x 188.08592pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[60 <./CAPTURAS_INTERFAZ/login.png> <./CAPTURAS_INTERFAZ/dashboard.png>]
+<CAPTURAS_INTERFAZ/pisos.png, id=828, 1371.1225pt x 651.43375pt>
+File: CAPTURAS_INTERFAZ/pisos.png Graphic file (type png)
+<use CAPTURAS_INTERFAZ/pisos.png>
+Package pdftex.def Info: CAPTURAS_INTERFAZ/pisos.png  used on input line 910.
+(pdftex.def)             Requested size: 395.88913pt x 188.08592pt.
+<CAPTURAS_INTERFAZ/mesas.png, id=829, 1371.1225pt x 651.43375pt>
+File: CAPTURAS_INTERFAZ/mesas.png Graphic file (type png)
+<use CAPTURAS_INTERFAZ/mesas.png>
+Package pdftex.def Info: CAPTURAS_INTERFAZ/mesas.png  used on input line 918.
+(pdftex.def)             Requested size: 395.88913pt x 188.08592pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[61 <./CAPTURAS_INTERFAZ/sedes.png> <./CAPTURAS_INTERFAZ/pisos.png>]
+<CAPTURAS_INTERFAZ/empleados.png, id=837, 1371.1225pt x 651.43375pt>
+File: CAPTURAS_INTERFAZ/empleados.png Graphic file (type png)
+<use CAPTURAS_INTERFAZ/empleados.png>
+Package pdftex.def Info: CAPTURAS_INTERFAZ/empleados.png  used on input line 92
+7.
+(pdftex.def)             Requested size: 395.88913pt x 188.08592pt.
+<CAPTURAS_INTERFAZ/productos.png, id=838, 1371.1225pt x 651.43375pt>
+File: CAPTURAS_INTERFAZ/productos.png Graphic file (type png)
+<use CAPTURAS_INTERFAZ/productos.png>
+Package pdftex.def Info: CAPTURAS_INTERFAZ/productos.png  used on input line 93
+6.
+(pdftex.def)             Requested size: 395.88913pt x 188.08592pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[62 <./CAPTURAS_INTERFAZ/mesas.png> <./CAPTURAS_INTERFAZ/empleados.png>]
+<CAPTURAS_INTERFAZ/reportes.png, id=847, 1371.1225pt x 651.43375pt>
+File: CAPTURAS_INTERFAZ/reportes.png Graphic file (type png)
+<use CAPTURAS_INTERFAZ/reportes.png>
+Package pdftex.def Info: CAPTURAS_INTERFAZ/reportes.png  used on input line 945
+.
+(pdftex.def)             Requested size: 395.88913pt x 188.08592pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 968--972
+
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[63 <./CAPTURAS_INTERFAZ/productos.png> <./CAPTURAS_INTERFAZ/reportes.png>]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[64]) (./cap05-administracion.tex
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[65]
+Cap\'{\i }tulo 5.
+
+Overfull \hbox (6.0pt too wide) in alignment at lines 54--54
+[][][][][][] 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 54--58
+
+ []
+
+[66
+
+]
+Underfull \hbox (badness 10000) in paragraph at lines 78--82
+
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[67]
+Overfull \hbox (10.0pt too wide) in alignment at lines 117--117
+[][][][][] 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 117--121
+
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[68]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[69]
+Underfull \hbox (badness 10000) in paragraph at lines 144--148
+
+ []
+
+) (./referencias.tex
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[70]
+Underfull \hbox (badness 3482) in paragraph at lines 7--8
+[]\T1/phv/m/n/12 (+20) EDICOM. (2024). \T1/phv/m/sl/12 (+20) Fac-tura elec-trón
+i-ca en Perú: Guía com-ple-ta\T1/phv/m/n/12 (+20) . [][]$\T1/cmtt/m/n/12 https 
+: / /
+ []
+
+
+Underfull \hbox (badness 2671) in paragraph at lines 28--29
+[]\T1/phv/m/n/12 (+20) Machuca Mur-ru-gar-ra, J. R., & Ro-jas Ocaris, J. A. (20
+23). \T1/phv/m/sl/12 (+20) Op-ti-mización
+ []
+
+
+Underfull \hbox (badness 4505) in paragraph at lines 28--29
+\T1/phv/m/sl/12 (+20) de pro-ce-sos com-er-ciales y logís-ti-cos a través de la
+ im-ple-mentación
+ []
+
+
+Underfull \hbox (badness 1635) in paragraph at lines 28--29
+\T1/phv/m/sl/12 (+20) de un sis-tema ERP en la em-pre-sa Map-ping Pro-fes-sion-
+al S.R.L. \T1/phv/m/n/12 (+20) [Tesis
+ []
+
+
+Underfull \hbox (badness 7397) in paragraph at lines 28--29
+\T1/phv/m/n/12 (+20) de pre-gra-do, Uni-ver-si-dad Pe-ru-a-na de Cien-cias Apli
+-cadas]. Repos-i-to-
+ []
+
+LaTeX Font Info:    Trying to load font information for TS1+phv on input line 3
+4.
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/ts1phv.fd
+File: ts1phv.fd 2020/03/25 scalable font definitions for TS1/phv.
+)
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `phv' (encoding: TS1).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+ [71
+
+]
+Underfull \hbox (badness 1910) in paragraph at lines 43--44
+[]\T1/phv/m/n/12 (+20) Universidad Rey Juan Car-los. (2024). \T1/phv/m/sl/12 (+
+20) Mi-gración de un ERP para la efi-
+ []
+
+
+Underfull \hbox (badness 4846) in paragraph at lines 43--44
+\T1/phv/m/sl/12 (+20) cien-cia em-pre-sar-i-al\T1/phv/m/n/12 (+20) . Bur-jc Dig
+-i-tal. [][]$\T1/cmtt/m/n/12 https : / / burjcdigital . urjc . es / items /
+ []
+
+) (./anexos.tex
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[72]) [73
+
+] (./Bachiller - Investigacion.aux
+LaTeX Info: Redefining \. on input line 22.
+LaTeX Info: Redefining \% on input line 22.
+)
+Package rerunfilecheck Info: File `"Bachiller - Investigacion".out' has not cha
+nged.
+(rerunfilecheck)             Checksum: FEB7A3005CE5FD6D930A519AC8692169;10764.
+ ) 
+Here is how much of TeX's memory you used:
+ 17854 strings out of 477950
+ 290772 string characters out of 5838504
+ 1886388 words of memory out of 6000000
+ 36942 multiletter control sequences out of 15000+600000
+ 593168 words of font info for 412 fonts, out of 8000000 for 9000
+ 34 hyphenation exceptions out of 8191
+ 75i,12n,98p,1083b,793s stack positions out of 10000i,1000n,20000p,200000b,200000s
+</usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr
+/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/share
+/texlive/texmf-dist/fonts/type1/public/cm-super/sftt1200.pfb></usr/share/texliv
+e/texmf-dist/fonts/type1/urw/helvetic/uhvb8a.pfb></usr/share/texlive/texmf-dist
+/fonts/type1/urw/helvetic/uhvbo8a.pfb></usr/share/texlive/texmf-dist/fonts/type
+1/urw/helvetic/uhvr8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/helvet
+ic/uhvro8a.pfb>
+Output written on "Bachiller - Investigacion.pdf" (78 pages, 6909455 bytes).
+PDF statistics:
+ 1016 PDF objects out of 1200 (max. 8388607)
+ 874 compressed objects within 9 object streams
+ 270 named destinations out of 1000 (max. 500000)
+ 76898 words of extra memory for PDF output out of 89155 (max. 10000000)
+

@@ -1,0 +1,747 @@
+% Copiado y adaptado del Capitulo IV de Bachiller (Analisis y diseno, artefactos RUP y pruebas).
+% Se excluye la Discusion de Bachiller porque el informe conserva su seccion 4.4.
+\subsection{Fase I: Inicio}
+
+En esta fase se definió el problema que debía atender ERP VS y se delimitó el trabajo. Se identificaron ocho tipos de usuario y se estableció que la plataforma debía apoyar los pedidos, inventarios, producción y cajas de las sedes de Fusión San Roque.
+
+También se fijó como objetivo reunir la información de las distintas áreas en una sola plataforma. Con este alcance se evitó incorporar tareas ajenas al estudio y se estableció una base para definir los requerimientos de la versión 1.0.0.
+
+\subsection{Fase II: Elaboración}
+
+En esta fase se organizaron los requerimientos, se representaron los principales procesos y se definió cómo funcionaría la plataforma antes de construirla. Los resultados obtenidos se presentan a continuación.
+
+\subsubsection{Actores del sistema}
+
+Los actores del sistema ERP de Fusión San Roque son el Administrador, el Almacenero, el Cajero, el Mesero, el personal de Cocina, el Barrista, el Repartidor y el Cliente externo. La Tabla \ref{tab:actores} describe los actores identificados y sus responsabilidades principales en el sistema.
+
+\begin{table}[H]
+\caption{Actores del sistema ERP Fusión San Roque}
+\label{tab:actores}
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{>{\bfseries}p{2.6cm}>{\raggedright\arraybackslash}p{3cm} J}
+\hline
+\multicolumn{3}{p{\dimexpr\textwidth-2\tabcolsep\relax}}{\centering\textbf{ACTORES DEL SISTEMA}} \\
+\hline
+\textbf{Actor} & \textbf{Tipo} & \textbf{Descripción} \\
+\hline
+Administrador & Primario interno & Gestiona usuarios, sedes, pisos, mesas, productos, categorías, insumos, proveedores, parámetros globales del sistema y consulta reportes consolidados de todas las sedes. \\ \hline
+Almacenero & Primario interno & Administra el inventario de su sede, registra entradas, salidas, mermas, traspasos y compras directas; gestiona el kardex digital y las solicitudes de inventario. \\ \hline
+Cajero & Primario interno & Atiende ventas presenciales, procesa pagos con múltiples formas de pago, abre y cierra sesiones de caja, emite comprobantes electrónicos y gestiona pedidos personalizados. \\ \hline
+Mesero & Primario interno & Toma pedidos en mesa, gestiona el estado de las mesas, consulta el menú, confirma la atención y deriva el cobro al cajero. \\ \hline
+Cocina & Primario interno & Consulta y gestiona comandas de cocina, inicia y actualiza el estado de preparación de los pedidos, registra consumo de insumos y gestiona órdenes de producción. \\ \hline
+Barrista & Primario interno & Consulta y gestiona comandas de barra, prepara bebidas, registra mermas y gestiona órdenes de producción de la línea de barra. \\ \hline
+Cliente & Primario externo & Escanea el código QR de la mesa, consulta el menú digital, selecciona y personaliza productos, y envía el pedido desde su dispositivo móvil. \\ \hline
+Repartidor & Primario interno & Traslada productos e insumos entre las distintas sedes de la empresa; envía su ubicación en tiempo real para el rastreo y consulta productos y sedes del sistema. \\ \hline
+\end{tabularx}
+\normalsize
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.45}
+\end{table}
+\notaTabla{Elaboración propia basada en los diagramas de casos de uso del sistema.}
+
+\subsubsection{Matriz de trazabilidad: módulos, actores y requerimientos funcionales}
+
+El catálogo consolidado M-01 está conformado por 60 requerimientos funcionales (RF-01 a RF-60), organizados en 12 módulos. Es el mismo catálogo registrado en la ficha VI-1A del Anexo 2, por lo que la especificación del sistema y la evaluación técnica de la variable independiente trabajan con un único catálogo de requerimientos.
+
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{longtable}{
+>{\bfseries\arraybackslash}p{3.0cm} >{\raggedright\arraybackslash}p{3.2cm} >{\raggedright\arraybackslash}p{3.4cm} >{\raggedright\arraybackslash}p{\dimexpr\textwidth-3.0cm-3.2cm-3.4cm-8\tabcolsep\relax}
+}
+\caption{Matriz de trazabilidad módulos, actores y requerimientos funcionales}
+\label{tab:trazabilidad}\\
+\hline
+\multicolumn{4}{p{\dimexpr\textwidth-2\tabcolsep\relax}}{\centering\textbf{MATRIZ DE TRAZABILIDAD MÓDULOS - ACTORES - REQUERIMIENTOS}} \\
+\hline
+\textbf{Módulo} & \textbf{Requerimientos funcionales} & \textbf{Actores principales} & \textbf{Alcance} \\
+\hline
+\endfirsthead
+\hline
+\textbf{Módulo} & \textbf{Requerimientos funcionales} & \textbf{Actores principales} & \textbf{Alcance} \\
+\hline
+\endhead
+\hline
+\multicolumn{4}{r}{\textit{Continúa en la siguiente página}} \\
+\endfoot
+\hline
+\endlastfoot
+Pedidos y mesas & RF-01 a RF-12 & Mesero, Cajero, Cliente & Registro, atención, entrega y traslado de pedidos en mesa o para llevar. \\ \hline
+Caja y cobros & RF-13 a RF-20 & Cajero, Administrador & Apertura y arqueo de caja, cobro de pedidos, movimientos, bóveda y recepción de cierres. \\ \hline
+Facturación SUNAT & RF-21 a RF-25 & Cajero & Emisión, consulta y trámite de comprobantes electrónicos ante SUNAT. \\ \hline
+Inventario y kárdex & RF-26 a RF-32 & Almacenero, Administrador & Consulta y corrección de existencias, catálogos, porcionado y registro de mermas. \\ \hline
+Compras y logística & RF-33 a RF-39 & Almacenero, Administrador & Proveedores, órdenes de compra, recepción de mercadería y reposiciones. \\ \hline
+Producción & RF-40 a RF-45 & Cocina, Barrista, Almacenero & Monitor de comandas, estados de preparación, recetas, costos y órdenes de producción. \\ \hline
+Reparto & RF-46 a RF-47 & Repartidor, Administrador & Seguimiento de ubicación de repartidores y detalle de traslados entre sedes. \\ \hline
+Menú público & RF-48 a RF-49 & Cliente & Consulta de la carta digital y envío de pedidos desde la carta. \\ \hline
+Personal, asistencia y planilla & RF-50 a RF-53 & Administrador & Fichas del personal, asistencia, periodos y nóminas de planilla. \\ \hline
+Seguridad y accesos & RF-54 a RF-55 & Todos los perfiles internos & Inicio y cierre de sesión, cuentas internas y catálogo de roles. \\ \hline
+Reportes e inteligencia artificial & RF-56 a RF-58 & Administrador & Comparación de producción y ventas, desempeño por responsable y asistente de consulta. \\ \hline
+Configuración y sedes & RF-59 a RF-60 & Administrador & Sedes, puntos de caja, series, pisos, mesas y códigos QR. \\
+\end{longtable}
+\normalsize
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.45}
+\notaTabla{Elaboración propia a partir del catálogo consolidado M-01 (RF-01 a RF-60) registrado en la ficha VI-1A del Anexo 2.}
+
+\subsubsection{Especificación de requerimientos funcionales}
+
+Los requerimientos funcionales se presentan organizados por módulo, con el código y la descripción del catálogo consolidado M-01. El catálogo no asigna prioridades, por lo que no se incluye una columna de prioridad.
+
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{longtable}{
+>{\bfseries}p{2.0cm} >{\raggedright\arraybackslash}p{4.2cm} >{\raggedright\arraybackslash}p{\dimexpr\textwidth-2.0cm-4.2cm-6\tabcolsep\relax}
+}
+\caption{Requerimientos funcionales del catálogo consolidado M-01}
+\label{tab:rf_m01}\\
+\hline
+\multicolumn{3}{p{\dimexpr\textwidth-2\tabcolsep\relax}}{\centering\textbf{CATÁLOGO CONSOLIDADO M-01: RF-01 A RF-60}} \\
+\hline
+\textbf{Código} & \textbf{Módulo} & \textbf{Requerimiento funcional} \\
+\hline
+\endfirsthead
+\hline
+\textbf{Código} & \textbf{Módulo} & \textbf{Requerimiento funcional} \\
+\hline
+\endhead
+\hline
+\multicolumn{3}{r}{\textit{Continúa en la siguiente página}} \\
+\endfoot
+\hline
+\endlastfoot
+RF-01 & Pedidos y mesas & Catálogo de venta de la sede \\ \hline
+RF-02 & Pedidos y mesas & Registro de pedidos de mesa \\ \hline
+RF-03 & Pedidos y mesas & Consulta y edición de pedidos de mesa \\ \hline
+RF-04 & Pedidos y mesas & Validación de pedidos recibidos por QR \\ \hline
+RF-05 & Pedidos y mesas & Entrega de productos en mesa \\ \hline
+RF-06 & Pedidos y mesas & Cancelación de productos y pedidos pendientes \\ \hline
+RF-07 & Pedidos y mesas & Reposición de un producto servido \\ \hline
+RF-08 & Pedidos y mesas & Mapa de mesas y traslado de pedidos \\ \hline
+RF-09 & Pedidos y mesas & Agrupación de mesas \\ \hline
+RF-10 & Pedidos y mesas & Atención de pedidos para llevar \\ \hline
+RF-11 & Pedidos y mesas & Gestión de pedidos personalizados \\ \hline
+RF-12 & Pedidos y mesas & Avisos operativos en pantalla \\ \hline
+RF-13 & Caja y cobros & Apertura y arqueo de caja \\ \hline
+RF-14 & Caja y cobros & Consumo y saldo de mesas por cobrar \\ \hline
+RF-15 & Caja y cobros & Cobro de pedidos ordinarios \\ \hline
+RF-16 & Caja y cobros & Cobro de pedidos personalizados \\ \hline
+RF-17 & Caja y cobros & Movimientos y saldo de caja de sede \\ \hline
+RF-18 & Caja y cobros & Recepción de cierres en tesorería \\ \hline
+RF-19 & Caja y cobros & Gestión de bóveda y periodos de tesorería \\ \hline
+RF-20 & Caja y cobros & Pagos a proveedores desde la bóveda \\ \hline
+RF-21 & Facturación SUNAT & Emisión de comprobantes de venta \\ \hline
+RF-22 & Facturación SUNAT & Consulta y documentación de comprobantes \\ \hline
+RF-23 & Facturación SUNAT & Canje de notas de venta \\ \hline
+RF-24 & Facturación SUNAT & Notas de crédito y solicitudes de anulación \\ \hline
+RF-25 & Facturación SUNAT & Reintento de trámite ante SUNAT \\ \hline
+RF-26 & Inventario y kárdex & Consulta y corrección de existencias \\ \hline
+RF-27 & Inventario y kárdex & Consulta del historial de kárdex \\ \hline
+RF-28 & Inventario y kárdex & Catálogo de insumos \\ \hline
+RF-29 & Inventario y kárdex & Catálogo de productos \\ \hline
+RF-30 & Inventario y kárdex & Porcionado en el punto de venta \\ \hline
+RF-31 & Inventario y kárdex & Registro de mermas de Vitrina \\ \hline
+RF-32 & Inventario y kárdex & Registro de mermas de Cocina y Barra \\ \hline
+RF-33 & Compras y logística & Padrón de proveedores \\ \hline
+RF-34 & Compras y logística & Órdenes de compra y borradores \\ \hline
+RF-35 & Compras y logística & Envío y cancelación de órdenes de compra \\ \hline
+RF-36 & Compras y logística & Recepción de mercadería comprada \\ \hline
+RF-37 & Compras y logística & Solicitudes de reposición y devoluciones \\ \hline
+RF-38 & Compras y logística & Aprobación y despacho de reposiciones \\ \hline
+RF-39 & Compras y logística & Recepción de reposiciones y devoluciones \\ \hline
+RF-40 & Producción & Monitor de comandas \\ \hline
+RF-41 & Producción & Estados de preparación por artículo \\ \hline
+RF-42 & Producción & Disponibilidad de venta por área \\ \hline
+RF-43 & Producción & Recetas y costo estimado \\ \hline
+RF-44 & Producción & Órdenes de producción de Cocina \\ \hline
+RF-45 & Producción & Supervisión y fichas de producción \\ \hline
+RF-46 & Reparto & Seguimiento de ubicación de repartidores \\ \hline
+RF-47 & Reparto & Bandejas de distribución y detalle de traslados \\ \hline
+RF-48 & Menú público & Consulta de la carta digital \\ \hline
+RF-49 & Menú público & Envío de pedidos desde la carta \\ \hline
+RF-50 & Personal, asistencia y planilla & Fichas del personal \\ \hline
+RF-51 & Personal, asistencia y planilla & Registro y consulta de asistencia \\ \hline
+RF-52 & Personal, asistencia y planilla & Periodos y nóminas de planilla \\ \hline
+RF-53 & Personal, asistencia y planilla & Adelantos y pagos de planilla \\ \hline
+RF-54 & Seguridad y accesos & Inicio y cierre de sesión \\ \hline
+RF-55 & Seguridad y accesos & Cuentas internas y catálogo de roles \\ \hline
+RF-56 & Reportes e inteligencia artificial & Comparación de producción y ventas \\ \hline
+RF-57 & Reportes e inteligencia artificial & Desempeño por responsable \\ \hline
+RF-58 & Reportes e inteligencia artificial & Asistente de consulta y conversaciones \\ \hline
+RF-59 & Configuración y sedes & Sedes, puntos de caja y series \\ \hline
+RF-60 & Configuración y sedes & Pisos, mesas y códigos QR \\
+\end{longtable}
+\normalsize
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.45}
+\notaTabla{Catálogo consolidado M-01 (RF-01 a RF-60) utilizado en la ficha VI-1A del Anexo 2 (revisión documental del 11/12/2026). La aprobación funcional de la ficha VI-1B se calculó sobre los casos ejecutados, no sobre este catálogo.}
+
+\subsubsection{Especificación de requerimientos no funcionales}
+
+\small
+\begin{longtable}{>{\bfseries}p{2cm} p{3cm} p{\dimexpr\textwidth-2cm-3cm-2.5cm-5\arrayrulewidth-8\tabcolsep\relax} p{2.5cm}}
+\caption{Requerimientos no funcionales del sistema ERP}
+\label{tab:rnf}\\
+\hline
+\multicolumn{4}{p{\dimexpr\textwidth-2\tabcolsep\relax}}{\centering\textbf{REQUERIMIENTOS NO FUNCIONALES}} \\
+\hline
+\textbf{Código} & \textbf{Categoría} & \textbf{Descripción} & \textbf{Métrica de verificación} \\
+\hline
+\endfirsthead
+\hline
+\textbf{Código} & \textbf{Categoría} & \textbf{Descripción} & \textbf{Métrica de verificación} \\
+\hline
+\endhead
+\hline
+\multicolumn{4}{r}{\textit{Continúa en la siguiente página}}
+\endfoot
+\hline
+\endlastfoot
+RNF-01 & Rendimiento & Respuesta a consultas frecuentes en menos de 2 segundos bajo carga normal. & Prueba de carga con 50 usuarios concurrentes \\ \hline
+RNF-02 & Disponibilidad & 99\,\% de disponibilidad en horario laboral (8:00 a 22:00 h). & Monitoreo con Uptime Robot \\ \hline
+RNF-03 & Seguridad & Contraseñas almacenadas con \textit{hash} bcrypt (factor $\geq 12$). & Inspección de base de datos \\ \hline
+RNF-04 & Seguridad & Comunicación cifrada mediante HTTPS con TLS 1.2 o superior. & Verificación de certificado SSL \\ \hline
+RNF-05 & Usabilidad & Interfaz QR del cliente carga en menos de 3 segundos en conexión 4G. & Prueba Lighthouse (\textit{score} $\geq 85$) \\ \hline
+RNF-06 & Escalabilidad & Soporte para hasta 50 usuarios concurrentes por sede. & Prueba con JMeter \\ \hline
+RNF-07 & Mantenibilidad & Código versionado en Git con \textit{commits} descriptivos y cobertura de pruebas $\geq 80$\,\%. & Revisión de repositorio en GitHub \\ \hline
+RNF-08 & Trazabilidad & El kardex registra usuario, fecha, tipo de movimiento, cantidad, saldo anterior y saldo nuevo. & Revisión del kardex digital \\ \hline
+RNF-09 & Integración & Emisión de comprobante electrónico completada satisfactoriamente con respuesta CDR. & Prueba funcional con API SUNAT \\ \hline
+\end{longtable}
+\normalsize
+\notaTabla{Elaboración propia.}
+
+\subsubsection{Diagramas de casos de uso}
+
+Los siguientes diagramas presentan los casos de uso de cada actor del sistema ERP, elaborados con notación UML estándar: asociación (línea continua), inclusión obligatoria (\textit{include}, línea discontinua con punta de flecha sólida) y extensión opcional (\textit{extend}, línea discontinua con punta de flecha abierta).
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.88\textwidth]{figuras-resultados/bachiller/ALMACENERO.png}
+\caption{Diagrama de casos de uso - Actor Almacenero}
+\label{fig:cu_almacenero}
+\end{figure}
+\notaTabla{Elaboración propia mediante StarUML.}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.88\textwidth]{figuras-resultados/bachiller/ADMIN.png}
+\caption{Diagrama de casos de uso - Actor Administrador}
+\label{fig:cu_admin}
+\end{figure}
+\notaTabla{Elaboración propia mediante StarUML.}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.88\textwidth]{figuras-resultados/bachiller/CAJERO.png}
+\caption{Diagrama de casos de uso - Actor Cajero}
+\label{fig:cu_cajero}
+\end{figure}
+\notaTabla{Elaboración propia mediante StarUML.}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.65\textwidth]{figuras-resultados/bachiller/CLIENTE.png}
+\caption{Diagrama de casos de uso - Actor Cliente}
+\label{fig:cu_cliente}
+\end{figure}
+\notaTabla{Elaboración propia mediante StarUML.}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.88\textwidth]{figuras-resultados/bachiller/MESERO.png}
+\caption{Diagrama de casos de uso - Actor Mesero}
+\label{fig:cu_mesero}
+\end{figure}
+\notaTabla{Elaboración propia mediante StarUML.}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.88\textwidth]{figuras-resultados/bachiller/COCINA.png}
+\caption{Diagrama de casos de uso - Actor Cocina}
+\label{fig:cu_cocina}
+\end{figure}
+\notaTabla{Elaboración propia mediante StarUML.}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.88\textwidth]{figuras-resultados/bachiller/BARRISTA.png}
+\caption{Diagrama de casos de uso - Actor Barrista}
+\label{fig:cu_barrista}
+\end{figure}
+\notaTabla{Elaboración propia mediante StarUML.}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.88\textwidth]{figuras-resultados/bachiller/REPARTIDOR.png}
+\caption{Diagrama de casos de uso - Actor Repartidor}
+\label{fig:cu_repartidor}
+\end{figure}
+\notaTabla{Elaboración propia mediante StarUML.}
+
+\subsubsection{Especificaciones textuales de casos de uso}
+
+El modelo de casos de uso del sistema ERP Fusión San Roque comprende un total de 19 casos de uso distribuidos entre los 8 actores identificados. Se han seleccionado para su especificación detallada los casos de uso que corresponden a los procesos de negocio más críticos del sistema, siguiendo un criterio de criticidad operativa dentro del catálogo consolidado M-01. Los casos de uso seleccionados son:
+
+\begin{itemize}
+\item \textbf{CU-01: Registrar entrada de productos} (almacenero) - proceso medular del módulo de inventario y kardex digital.
+\item \textbf{CU-02: Realizar pedido desde mesa} (cliente) - proceso principal del módulo de pedidos y atención al cliente.
+\item \textbf{CU-03: Emitir comprobante electrónico} (cajero) - proceso crítico del módulo de caja y facturación electrónica SUNAT.
+\item \textbf{CU-04: Gestionar comandas de barra} (barrista) - proceso clave del módulo de producción y consumo de insumos.
+\item \textbf{CU-05: Enviar ubicación de repartidor} (repartidor) - proceso diferenciador del módulo de traspasos entre sedes.
+\end{itemize}
+
+Cada especificación sigue la plantilla estándar de RUP, incluyendo código, nombre, actor principal, descripción, precondiciones, postcondiciones, flujo básico, flujos alternativos y extensiones. Los casos de uso restantes se documentan a través de los requerimientos funcionales del catálogo consolidado M-01 (RF-01 a RF-60) y de los diagramas de casos de uso incluidos en esta sección.
+
+%── CU-01
+\paragraph{CU-01: Registrar entrada de productos}
+
+\begin{table}[H]
+\caption{Especificación del caso de uso CU-01 - Registrar entrada de productos}
+\label{tab:cu01}
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{>{\bfseries}p{3.4cm} J}
+\toprule
+\textbf{Campo} & \textbf{Descripción} \\
+\midrule
+Código & CU-01 \\
+Nombre & Registrar entrada de productos \\
+Actor principal & Almacenero \\
+Descripción & Permite al almacenero registrar el ingreso de nuevos productos o insumos al inventario de su sede, actualizando el stock y generando automáticamente el movimiento correspondiente en el kardex digital. \\
+Precondiciones & El almacenero ha iniciado sesión con rol de almacenero. El producto existe en el catálogo del sistema. \\
+Postcondiciones & El stock del producto se incrementa en la cantidad registrada. Se genera un registro en el kardex con usuario, fecha, tipo de movimiento, cantidad, saldo anterior y saldo nuevo. \\
+Flujo básico &
+1. El almacenero selecciona «Registrar entrada de productos».\newline
+2. El sistema muestra el formulario de entrada.\newline
+3. El almacenero completa los campos: producto, cantidad, costo unitario y proveedor.\newline
+4. El almacenero confirma el registro.\newline
+5. El sistema actualiza el stock y genera el movimiento en el kardex.\newline
+6. El sistema muestra mensaje de confirmación. \\
+Flujos alternativos & Si el producto no existe en el catálogo, el sistema muestra un mensaje informativo y el almacenero puede redirigirse al módulo de productos. Si la cantidad ingresada es inválida (cero o negativa), el sistema muestra un error de validación y solicita corrección antes de continuar. \\
+Extensión & \textit{Adjuntar comprobante de compra} (\textit{extend}): el almacenero puede cargar el comprobante digital de forma opcional antes de confirmar el registro. \\
+\bottomrule
+\end{tabularx}
+\normalsize
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.45}
+\end{table}
+\notaTabla{Elaboración propia a partir del diagrama de casos de uso del almacenero.}
+
+%── CU-02
+\paragraph{CU-02: Realizar pedido desde mesa}
+
+\begin{table}[H]
+\caption{Especificación del caso de uso CU-02 - Realizar pedido desde mesa}
+\label{tab:cu02}
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{>{\bfseries}p{3.4cm} J}
+\toprule
+\textbf{Campo} & \textbf{Descripción} \\
+\midrule
+Código & CU-02 \\
+Nombre & Realizar pedido desde mesa \\
+Actor principal & Cliente \\
+Descripción & El cliente escanea el código QR de su mesa, accede al menú digital de la sede, selecciona y personaliza los productos que desea, y envía el pedido directamente desde su dispositivo móvil. \\
+Precondiciones & La mesa tiene un código QR activo y se encuentra en estado disponible u ocupada. El módulo de pedidos está operativo. \\
+Postcondiciones & Se registra un nuevo pedido asociado a la mesa y la sede correspondiente. El mesero y el personal de cocina reciben la notificación del pedido en tiempo real. \\
+Flujo básico &
+1. El cliente escanea el código QR de la mesa con su dispositivo móvil.\newline
+2. El sistema identifica la mesa y la sede, y muestra el menú digital actualizado.\newline
+3. El cliente selecciona los productos de su preferencia.\newline
+4. El cliente se identifica con su nombre y apellidos.\newline
+5. El cliente revisa el carrito y confirma el pedido.\newline
+6. El sistema registra el pedido y notifica al mesero y a la cocina. \\
+\bottomrule
+\end{tabularx}
+\normalsize
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.45}
+\end{table}
+\notaTabla{Elaboración propia a partir del diagrama de casos de uso del cliente.}
+
+%── CU-03
+\paragraph{CU-03: Emitir comprobante electrónico}
+
+\begin{table}[H]
+\caption{Especificación del caso de uso CU-03 - Emitir comprobante electrónico}
+\label{tab:cu03}
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{>{\bfseries}p{3.4cm} J}
+\toprule
+\textbf{Campo} & \textbf{Descripción} \\
+\midrule
+Código & CU-03 \\
+Nombre & Emitir comprobante electrónico \\
+Actor principal & Cajero \\
+Descripción & El cajero genera y envía a SUNAT el comprobante electrónico correspondiente a una venta procesada, obteniendo la constancia de recepción (CDR) de aceptación. \\
+Precondiciones & La venta ha sido registrada y el pago ha sido procesado correctamente. La empresa cuenta con certificado digital vigente y RUC activo en el sistema. \\
+Postcondiciones & Se genera el XML firmado digitalmente, se envía a SUNAT y se recibe la CDR de aceptación. El comprobante queda almacenado en el sistema vinculado a la venta y la sede correspondiente. \\
+Flujo básico &
+1. El cajero selecciona la venta finalizada.\newline
+2. El sistema solicita el tipo de comprobante (boleta o factura) y los datos del receptor.\newline
+3. El cajero ingresa los datos requeridos y confirma.\newline
+4. El sistema genera el XML, lo firma con el certificado digital y lo envía a la API de SUNAT.\newline
+5. SUNAT devuelve la CDR de aceptación.\newline
+6. El sistema almacena el XML y la CDR, y presenta el comprobante al cajero para su entrega al cliente. \\
+Flujos alternativos & Si SUNAT rechaza el comprobante, el sistema muestra el código de error y permite al cajero corregir los datos antes de reenviar. En caso de falla en la comunicación con la API, el sistema reintenta automáticamente hasta tres veces antes de registrar el comprobante en modo contingencia. \\
+\bottomrule
+\end{tabularx}
+\normalsize
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.45}
+\end{table}
+\notaTabla{Elaboración propia a partir del diagrama de casos de uso del cajero.}
+
+%── CU-04
+\paragraph{CU-04: Gestionar comandas de barra}
+
+\begin{table}[H]
+\caption{Especificación del caso de uso CU-04 - Gestionar comandas de barra}
+\label{tab:cu04}
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{>{\bfseries}p{3.4cm} J}
+\toprule
+\textbf{Campo} & \textbf{Descripción} \\
+\midrule
+Código & CU-04 \\
+Nombre & Gestionar comandas de barra \\
+Actor principal & Barrista \\
+Descripción & El barrista consulta los pedidos de barra (bebidas, tragos, cafés) pendientes de preparación, inicia la preparación de cada producto y los marca como listos una vez terminados, notificando al mesero para su servicio. \\
+Precondiciones & El barrista ha iniciado sesión con rol de barrista. Existen pedidos confirmados con productos del área de barra. \\
+Postcondiciones & Los productos de barra se marcan como LISTO. El mesero recibe la notificación para servir al cliente. Se registra el tiempo de preparación. \\
+Flujo básico &
+1. El barrista consulta la lista de comandas pendientes.\newline
+2. El sistema muestra los pedidos agrupados con tiempo transcurrido.\newline
+3. El barrista selecciona un producto y marca «Iniciar preparación».\newline
+4. El sistema actualiza el estado a EN\_PREPARACION.\newline
+5. El barrista prepara la bebida y marca «Listo».\newline
+6. El sistema actualiza el estado a LISTO y notifica al mesero mediante SSE. \\
+Flujos alternativos & Si no hay insumos suficientes, el barrista marca el producto como SIN\_STOCK y el sistema notifica al almacén. Si el pedido incluye múltiples productos, el barrista puede gestionar cada uno de forma independiente. \\
+\bottomrule
+\end{tabularx}
+\normalsize
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.45}
+\end{table}
+\notaTabla{Elaboración propia a partir del diagrama de casos de uso del barrista.}
+
+%── CU-05
+\paragraph{CU-05: Enviar ubicación de repartidor}
+
+\begin{table}[H]
+\caption{Especificación del caso de uso CU-05 - Enviar ubicación de repartidor}
+\label{tab:cu05}
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{>{\bfseries}p{3.4cm} J}
+\toprule
+\textbf{Campo} & \textbf{Descripción} \\
+\midrule
+Código & CU-05 \\
+Nombre & Enviar ubicación de repartidor \\
+Actor principal & Repartidor \\
+Descripción & El repartidor envía periódicamente sus coordenadas geográficas al sistema durante el traslado de productos entre sedes, permitiendo a los administradores rastrear su posición en tiempo real y conocer el estado de los traspasos de inventario. \\
+Precondiciones & El repartidor ha iniciado sesión en el sistema. El dispositivo móvil tiene habilitado el GPS. Existe un traspaso de productos asignado entre dos sedes. \\
+Postcondiciones & La ubicación del repartidor queda registrada en el sistema con marca de tiempo durante el trayecto. El administrador puede consultar la ubicación en tiempo real y el historial de posiciones para dar seguimiento a los traspasos entre sedes. \\
+Flujo básico &
+1. El repartidor inicia sesión en el sistema desde su dispositivo móvil.\newline
+2. El sistema solicita permiso de ubicación.\newline
+3. El repartidor otorga el permiso.\newline
+4. La aplicación envía automáticamente las coordenadas cada 30 segundos durante el traslado.\newline
+5. El sistema almacena cada punto con latitud, longitud y marca de tiempo.\newline
+6. El administrador puede visualizar la ubicación en un mapa y dar seguimiento al traspaso. \\
+Flujos alternativos & Si el GPS está desactivado, el sistema muestra un mensaje solicitando su activación. Si la conexión a internet se interrumpe, el dispositivo almacena las ubicaciones localmente y las sincroniza cuando la conexión se restablece. \\
+\bottomrule
+\end{tabularx}
+\normalsize
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.45}
+\end{table}
+\notaTabla{Elaboración propia a partir del diagrama de casos de uso del repartidor.}
+
+\subsubsection{Diagramas de secuencia}
+
+Los diagramas de secuencia modelan la interacción temporal entre los actores y los componentes del sistema para los casos de uso críticos identificados en la sección anterior. A continuación se presentan los diagramas de secuencia de los procesos más representativos de cada módulo principal del sistema.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.88\textwidth]{figuras-resultados/bachiller/secuencia-ingreso-producto.png}
+\caption{Diagrama de secuencia - CU-01: Registrar entrada de productos}
+\label{fig:sec_ingreso}
+\end{figure}
+\notaTabla{Elaboración propia mediante PlantUML.}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.88\textwidth]{figuras-resultados/bachiller/secuencia-tomar-pedido.png}
+\caption{Diagrama de secuencia - CU-02: Realizar pedido desde mesa}
+\label{fig:sec_pedido}
+\end{figure}
+\notaTabla{Elaboración propia mediante PlantUML.}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.88\textwidth]{figuras-resultados/bachiller/secuencia-procesar-pago.png}
+\caption{Diagrama de secuencia - CU-03: Emitir comprobante electrónico}
+\label{fig:sec_pago}
+\end{figure}
+\notaTabla{Elaboración propia mediante PlantUML.}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.88\textwidth]{figuras-resultados/bachiller/secuencia-comanda-barra.png}
+\caption{Diagrama de secuencia - CU-04: Gestionar comandas de barra}
+\label{fig:sec_comanda}
+\end{figure}
+\notaTabla{Elaboración propia mediante PlantUML.}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.88\textwidth]{figuras-resultados/bachiller/secuencia-ubicacion-repartidor.png}
+\caption{Diagrama de secuencia - CU-05: Enviar ubicación de repartidor}
+\label{fig:sec_ubicacion}
+\end{figure}
+\notaTabla{Elaboración propia mediante PlantUML.}
+
+\subsubsection{Diagramas de actividad}
+
+Los diagramas de actividad complementan la especificación de los casos de uso al representar el flujo de control y la lógica de negocio de los procesos más relevantes. A diferencia de los diagramas de secuencia, que enfatizan la interacción temporal entre objetos, los diagramas de actividad se centran en la secuencia de acciones y las decisiones del flujo.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{figuras-resultados/bachiller/actividad-ingreso-producto.png}
+\caption{Diagrama de actividad - Registrar entrada de productos}
+\label{fig:act_ingreso}
+\end{figure}
+\notaTabla{Elaboración propia mediante PlantUML.}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{figuras-resultados/bachiller/actividad-pedido-mesa.png}
+\caption{Diagrama de actividad - Flujo completo de pedido en mesa (cliente, mesero, cocina, cajero)}
+\label{fig:act_pedido}
+\end{figure}
+\notaTabla{Elaboración propia mediante PlantUML.}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{figuras-resultados/bachiller/actividad-procesar-pago.png}
+\caption{Diagrama de actividad - Procesar pago y emitir comprobante electrónico}
+\label{fig:act_pago}
+\end{figure}
+\notaTabla{Elaboración propia mediante PlantUML.}
+
+\subsubsection{Diagrama de clases}
+
+El diagrama de clases representa la estructura estática del sistema ERP.
+Las clases identificadas a partir del análisis del dominio son:
+\texttt{Usuario}, \texttt{Rol}, \texttt{Notificación},
+\texttt{Empleado}, \texttt{Sede}, \texttt{Inventario}, \texttt{Kardex},
+\texttt{Asistencia}, \texttt{Piso}, \texttt{Mesa}, \texttt{Cliente},
+\texttt{Pedido}, \texttt{Pago}, \texttt{Caja}, \texttt{Comprobante},
+\texttt{Producto}, \texttt{Receta}, \texttt{Insumo},
+\texttt{OrdenProduccion}, \texttt{OrdenCompra} y \texttt{Proveedor}.
+Cada sede tiene sus propias instancias de \texttt{Inventario},
+\texttt{Caja} y \texttt{Mesa}, vinculadas a la clase \texttt{Sede}
+mediante el atributo \texttt{sedeId}, lo que garantiza que la información
+operativa de cada local permanezca aislada lógicamente.
+
+\begin{landscape}
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth]{figuras-resultados/bachiller/diagrama-clases.png}
+\caption{Diagrama de clases del sistema ERP Fusión San Roque}
+\label{fig:clases}
+\end{figure}
+\end{landscape}
+
+\subsubsection{Arquitectura del sistema}
+
+La arquitectura del sistema ERP se organiza en tres niveles: el \textit{frontend}
+en Next.js, el \textit{backend} en Go con arquitectura hexagonal y la base de datos
+PostgreSQL. La Figura~\ref{fig:arq_general} muestra la vista general del sistema
+con la interacción entre sus componentes principales.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.90\textwidth]{figuras-resultados/bachiller/arquitectura-general.png}
+\caption{Arquitectura general del sistema ERP Fusión San Roque}
+\label{fig:arq_general}
+\end{figure}
+\notaTabla{Elaboración propia.}
+
+La Figura~\ref{fig:arq_backend} detalla la arquitectura hexagonal del
+\textit{backend}, organizada en capas de dominio, aplicación e infraestructura,
+con las interfaces de puerto que median la comunicación entre ellas.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{figuras-resultados/bachiller/arquitectura-backend.png}
+\caption{Arquitectura hexagonal del \textit{backend} (Go)}
+\label{fig:arq_backend}
+\end{figure}
+\notaTabla{Elaboración propia.}
+
+La Figura~\ref{fig:arq_frontend} ilustra la estructura del \textit{frontend} en
+Next.js, con sus capas de páginas, componentes reutilizables y servicios de
+comunicación con la API REST.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{figuras-resultados/bachiller/arquitectura-frontend.png}
+\caption{Arquitectura del \textit{frontend} (Next.js)}
+\label{fig:arq_frontend}
+\end{figure}
+\notaTabla{Elaboración propia.}
+
+
+\subsubsection{Diagrama de despliegue}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.66\textwidth]{figuras-resultados/despliegue.png}
+\caption{Diagrama de despliegue de ERP VS}\label{fig:despliegue-erp}
+\end{figure}
+\noindent\textit{Fuente.} Elaboración propia con PlantUML (\textit{despliegue.puml}), con la misma notación empleada en los diagramas de casos de uso y secuencia.
+
+En el despliegue, el dispositivo del usuario accede por HTTPS a través de Internet; el \textit{frontend} se publica en el puerto 443 y se comunica con el \textit{backend} mediante REST/JSON. El servidor de aplicación persiste la información en PostgreSQL por TCP 5432 y se conecta con SUNAT para la emisión y consulta de comprobantes. La evaluación técnica reportada en este capítulo se ejecutó en un entorno local, por lo que los tiempos y conteos no deben interpretarse como resultados de producción.
+
+\subsubsection{Prototipos de interfaces}
+
+Los prototipos fueron desarrollados en Figma y validados con el gerente
+general antes de iniciar la fase de construcción. Esto permitió detectar
+inconsistencias en el flujo de navegación y corregirlas antes del desarrollo.
+
+\paragraph{Interfaz de autenticación}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.80\textwidth]{figuras-resultados/bachiller/login.png}
+\caption{Interfaz de inicio de sesión del sistema ERP}
+\label{fig:cap_login}
+\end{figure}
+\notaTabla{Captura del sistema ERP Fusión San Roque. Elaboración propia.}
+
+\paragraph{Interfaz principal (\textit{Dashboard})}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.90\textwidth]{figuras-resultados/bachiller/dashboard.png}
+\caption{Panel principal del sistema ERP, vista del administrador}
+\label{fig:cap_dashboard}
+\end{figure}
+\notaTabla{Captura del sistema ERP Fusión San Roque. Elaboración propia.}
+
+\paragraph{Módulo de sedes, pisos y mesas}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.90\textwidth]{figuras-resultados/bachiller/sedes.png}
+\caption{Gestión de sedes del sistema ERP}
+\label{fig:cap_sedes}
+\end{figure}
+\notaTabla{Captura del sistema ERP Fusión San Roque. Elaboración propia.}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.90\textwidth]{figuras-resultados/bachiller/pisos.png}
+\caption{Gestión de pisos por sede}
+\label{fig:cap_pisos}
+\end{figure}
+\notaTabla{Captura del sistema ERP Fusión San Roque. Elaboración propia.}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.90\textwidth]{figuras-resultados/bachiller/mesas.png}
+\caption{Gestión de mesas por piso y sede}
+\label{fig:cap_mesas}
+\end{figure}
+\notaTabla{Captura del sistema ERP Fusión San Roque. Elaboración propia.}
+
+\paragraph{Módulo de empleados}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.90\textwidth]{figuras-resultados/bachiller/empleados.png}
+\caption{Gestión de empleados y asignación de roles por sede}
+\label{fig:cap_empleados}
+\end{figure}
+\notaTabla{Captura del sistema ERP Fusión San Roque. Elaboración propia.}
+
+\paragraph{Módulo de productos}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.90\textwidth]{figuras-resultados/bachiller/productos.png}
+\caption{Interfaz de creación y gestión de productos}
+\label{fig:cap_productos}
+\end{figure}
+\notaTabla{Captura del sistema ERP Fusión San Roque. Elaboración propia.}
+
+\paragraph{Módulo de reportes}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.90\textwidth]{figuras-resultados/bachiller/reportes.png}
+\caption{Módulo de reportes operativos y gerenciales}
+\label{fig:cap_reportes}
+\end{figure}
+\notaTabla{Captura del sistema ERP Fusión San Roque. Elaboración propia.}
+
+El enlace al prototipo completo en Figma se detalla en la Tabla~\ref{tab:enlace_figma}.
+
+\begin{table}[H]
+\caption{Enlace al prototipo de interfaces en Figma}
+\label{tab:enlace_figma}
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{>{\bfseries}p{3.5cm} J}
+\toprule
+\textbf{Campo} & \textbf{Descripción} \\
+\midrule
+Herramienta & Figma \\
+Tipo de acceso & Solo lectura (\textit{view only}) \\
+Enlace & \href{https://ethics-log-95128120.figma.site}{https://ethics-log-95128120.figma.site} \\
+Fecha de consulta & Junio de 2026 \\
+\bottomrule
+\end{tabularx}
+\normalsize
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.45}
+\end{table}
+\notaTabla{Elaboración propia mediante Figma.}
+
+\subsection{Fase III: Construcción}
+
+La plataforma se construyó por módulos para facilitar su revisión. Primero se prepararon el acceso de los usuarios, las sedes y los datos básicos. Después se incorporaron los procesos de pedidos, cajas, inventarios, compras, producción, reparto, personal y reportes. Todos los módulos utilizan la misma base de datos, lo que permite compartir información sin volver a registrarla.
+
+La parte visual se desarrolló con Next.js, las operaciones del sistema con Go y el almacenamiento de datos con PostgreSQL. Al finalizar esta fase se obtuvo ERP VS v1.0.0 con evidencia de implementación de los 60 requerimientos del catálogo. La comprobación de su funcionamiento se realizó en la fase siguiente.
+
+\subsection{Fase IV: Transición}
+
+En esta fase se puso en funcionamiento ERP VS v1.0.0 y se verificó que respondiera a las necesidades de Fusión San Roque. La plataforma se utilizó para registrar pedidos, consultar existencias, consolidar la producción y elaborar cierres de caja. También se preparó su acceso para los distintos tipos de usuario de la empresa.
+
+\subsubsection{Pruebas de funcionamiento}
+
+La evaluación incluyó pruebas de las funciones, del tiempo de respuesta, de la emisión de comprobantes y de los permisos de acceso. Los resultados completos se muestran en la Tabla~\ref{tab:resultados-vi-resumen} y en las fichas del Anexo~\ref{anx:vi-fichas}.
+
+\subsubsection{Pruebas unitarias}
+
+Durante la construcción se revisaron de manera individual las funciones principales de cada módulo. Los errores encontrados se corrigieron antes de evaluar los procesos completos, lo que permitió continuar con la integración de la plataforma.
+
+\subsubsection{Pruebas de integración}
+
+Se comprobó el intercambio de información entre los módulos que participan en un mismo proceso, como pedidos, preparación, caja y comprobantes. También se verificó el envío de comprobantes a SUNAT y la recepción de sus respuestas.
+
+\subsubsection{Pruebas funcionales}
+
+Se ejecutaron 33 casos y 27 obtuvieron el resultado esperado en el primer intento. Los seis casos con observaciones permitieron identificar los ajustes necesarios en los permisos y en algunas funciones. Después de realizar las correcciones, se comprobó el funcionamiento de los procesos utilizados en la posprueba. Las evidencias se presentan en los anexos.
+
+\subsubsection{Capacitación y entrega del sistema}
+
+Los usuarios recibieron orientación según las funciones de su puesto y practicaron los procesos que realizan diariamente. Además, se entregaron los manuales de uso y se explicó al administrador la gestión de usuarios, sedes y permisos. Finalmente, la empresa revisó la plataforma y confirmó su conformidad con las funciones implementadas.

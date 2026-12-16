@@ -1,0 +1,50 @@
+@startuml REPARTIDOR
+skinparam backgroundColor #FEFEFE
+skinparam defaultTextAlignment center
+skinparam linetype polyline
+skinparam shadowing true
+skinparam roundcorner 12
+skinparam actorStyle awesome
+skinparam usecase {
+  BackgroundColor #EDE7F6
+  BorderColor #4527A0
+  FontSize 13
+  FontColor #311B92
+  BorderThickness 2
+}
+skinparam actor {
+  BorderColor #4527A0
+  FontColor #311B92
+  FontSize 16
+  FontStyle bold
+}
+skinparam rectangle {
+  BackgroundColor #F8F9FA
+  BorderColor #4527A0
+  BorderThickness 2
+  FontColor #311B92
+  FontSize 14
+  FontStyle bold
+}
+
+left to right direction
+
+actor Repartidor as A
+
+rectangle "Sistema ERP\nFusion San Roque" as S {
+  usecase "Consultar\nproductos" as CU3
+  usecase "Trasladar\nproductos" as CU1
+  usecase "Consultar\nsedes" as CU4
+  usecase "Recibir\nnotificaciones" as CU2
+  usecase "Enviar ubicacion\nen tiempo real" as CU1a
+  usecase "Ver mi\nubicacion" as CU1b
+}
+
+A --> CU3
+A --> CU1
+A --> CU4
+A --> CU2
+CU1 <-- CU1a : <<include>>
+CU1 <-- CU1b : <<include>>
+
+@enduml

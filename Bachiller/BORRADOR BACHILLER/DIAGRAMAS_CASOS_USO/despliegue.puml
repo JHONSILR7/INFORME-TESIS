@@ -1,0 +1,48 @@
+@startuml despliegue
+skinparam backgroundColor #FEFEFE
+skinparam defaultTextAlignment center
+skinparam linetype polyline
+skinparam shadowing true
+skinparam roundcorner 12
+skinparam node {
+  BackgroundColor #E3F2FD
+  BorderColor #1565C0
+  FontColor #0D47A1
+  BorderThickness 2
+  FontSize 12
+}
+skinparam artifact {
+  BackgroundColor #FFFFFF
+  BorderColor #1565C0
+  FontColor #0D47A1
+  BorderThickness 1.5
+  FontSize 11
+}
+skinparam database {
+  BackgroundColor #E8F5E9
+  BorderColor #1565C0
+  FontColor #0D47A1
+  BorderThickness 1.5
+  FontSize 11
+}
+
+node "Dispositivo del usuario\nNavegador web / QR" as cliente <<device>> {
+}
+
+cloud "Internet" as internet
+
+node "Servidor de aplicación\nUbuntu + Docker (VPS o entorno local)" as servidor <<device>> {
+  artifact "Frontend Next.js\nInterfaz web" as frontend
+  artifact "Backend Go (API REST)\nArquitectura hexagonal" as backend
+  database "PostgreSQL 15\nBase de datos" as bd
+}
+
+node "SUNAT\nServicio externo" as sunat <<device>> {
+}
+
+cliente --> internet : HTTPS
+internet --> frontend : HTTPS\npuerto 443
+frontend --> backend : REST / JSON
+backend --> bd : TCP 5432
+backend --> sunat : API de comprobantes\n(CDR)
+@enduml

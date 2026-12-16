@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023) (preloaded format=pdflatex 2026.5.25)  16 DEC 2026 01:42
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023) (preloaded format=pdflatex 2026.5.25)  16 DEC 2026 10:06
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -335,6 +335,9 @@ Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
 \Gm@layoutvoffset=\dimen158
 \Gm@dimlist=\toks29
 )
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/helvet.sty
+Package: helvet 2020/03/25 PSNFSS-v9.3 (WaS) 
+)
 (/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
 Package: graphicx 2021/09/16 v1.2d Enhanced LaTeX Graphics (DPC,SPQR)
 
@@ -355,28 +358,77 @@ File: pdftex.def 2022/09/22 v1.2b Graphics/color driver for pdftex
 \Gin@req@height=\dimen159
 \Gin@req@width=\dimen160
 )
-(/usr/share/texlive/texmf-dist/tex/latex/pdfpages/pdfpages.sty
-Package: pdfpages 2022/12/19 v0.5x Insert pages of external PDF documents (AM)
-
-(/usr/share/texlive/texmf-dist/tex/latex/tools/calc.sty
-Package: calc 2017/05/25 v4.3 Infix arithmetic (KKT,FJ)
-\calc@Acount=\count287
-\calc@Bcount=\count288
-\calc@Adimen=\dimen161
-\calc@Bdimen=\dimen162
-\calc@Askip=\skip53
-\calc@Bskip=\skip54
-LaTeX Info: Redefining \setlength on input line 80.
-LaTeX Info: Redefining \addtolength on input line 81.
-\calc@Ccount=\count289
-\calc@Cskip=\skip55
+(/usr/share/texlive/texmf-dist/tex/latex/pgf/frontendlayer/tikz.sty
+(/usr/share/texlive/texmf-dist/tex/latex/pgf/basiclayer/pgf.sty
+(/usr/share/texlive/texmf-dist/tex/latex/pgf/utilities/pgfrcs.sty
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfutil-common.tex
+\pgfutil@everybye=\toks30
+\pgfutil@tempdima=\dimen161
+\pgfutil@tempdimb=\dimen162
 )
-(/usr/share/texlive/texmf-dist/tex/latex/eso-pic/eso-pic.sty
-Package: eso-pic 2020/10/14 v3.0a eso-pic (RN)
-\ESO@tempdima=\dimen163
-\ESO@tempdimb=\dimen164
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfutil-latex.def
+\pgfutil@abb=\box53
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfrcs.code.tex
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/pgf.revision.tex)
+Package: pgfrcs 2023-01-15 v3.1.10 (3.1.10)
+))
+Package: pgf 2023-01-15 v3.1.10 (3.1.10)
 
-(/usr/share/texlive/texmf-dist/tex/latex/xcolor/xcolor.sty
+(/usr/share/texlive/texmf-dist/tex/latex/pgf/basiclayer/pgfcore.sty
+(/usr/share/texlive/texmf-dist/tex/latex/pgf/systemlayer/pgfsys.sty
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsys.code.tex
+Package: pgfsys 2023-01-15 v3.1.10 (3.1.10)
+
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex
+\pgfkeys@pathtoks=\toks31
+\pgfkeys@temptoks=\toks32
+
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfkeyslibraryfiltered
+.code.tex
+\pgfkeys@tmptoks=\toks33
+))
+\pgf@x=\dimen163
+\pgf@y=\dimen164
+\pgf@xa=\dimen165
+\pgf@ya=\dimen166
+\pgf@xb=\dimen167
+\pgf@yb=\dimen168
+\pgf@xc=\dimen169
+\pgf@yc=\dimen170
+\pgf@xd=\dimen171
+\pgf@yd=\dimen172
+\w@pgf@writea=\write3
+\r@pgf@reada=\read4
+\c@pgf@counta=\count287
+\c@pgf@countb=\count288
+\c@pgf@countc=\count289
+\c@pgf@countd=\count290
+\t@pgf@toka=\toks34
+\t@pgf@tokb=\toks35
+\t@pgf@tokc=\toks36
+\pgf@sys@id@count=\count291
+ (/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgf.cfg
+File: pgf.cfg 2023-01-15 v3.1.10 (3.1.10)
+)
+Driver file for pgf: pgfsys-pdftex.def
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-pdftex.def
+File: pgfsys-pdftex.def 2023-01-15 v3.1.10 (3.1.10)
+
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-common-pdf.de
+f
+File: pgfsys-common-pdf.def 2023-01-15 v3.1.10 (3.1.10)
+)))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsyssoftpath.code.
+tex
+File: pgfsyssoftpath.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfsyssoftpath@smallbuffer@items=\count292
+\pgfsyssoftpath@bigbuffer@items=\count293
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsysprotocol.code.
+tex
+File: pgfsysprotocol.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)) (/usr/share/texlive/texmf-dist/tex/latex/xcolor/xcolor.sty
 Package: xcolor 2022/06/12 v2.14 LaTeX color extensions (UK)
 
 (/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg
@@ -394,22 +446,242 @@ Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1373.
 Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1374.
 Package xcolor Info: Model `Gray' substituted by `gray' on input line 1375.
 Package xcolor Info: Model `wave' substituted by `hsb' on input line 1376.
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcore.code.tex
+Package: pgfcore 2023-01-15 v3.1.10 (3.1.10)
+
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathutil.code.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathparser.code.tex
+\pgfmath@dimen=\dimen173
+\pgfmath@count=\count294
+\pgfmath@box=\box54
+\pgfmath@toks=\toks37
+\pgfmath@stack@operand=\toks38
+\pgfmath@stack@operation=\toks39
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.code.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.basic.code
+.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.trigonomet
+ric.code.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.random.cod
+e.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.comparison
+.code.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.base.code.
+tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.round.code
+.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.misc.code.
+tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.integerari
+thmetics.code.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathcalc.code.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfloat.code.tex
+\c@pgfmathroundto@lastzeros=\count295
 ))
-\AM@pagewidth=\dimen165
-\AM@pageheight=\dimen166
-\AM@fboxrule=\dimen167
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfint.code.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepoints.code.te
+x
+File: pgfcorepoints.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@picminx=\dimen174
+\pgf@picmaxx=\dimen175
+\pgf@picminy=\dimen176
+\pgf@picmaxy=\dimen177
+\pgf@pathminx=\dimen178
+\pgf@pathmaxx=\dimen179
+\pgf@pathminy=\dimen180
+\pgf@pathmaxy=\dimen181
+\pgf@xx=\dimen182
+\pgf@xy=\dimen183
+\pgf@yx=\dimen184
+\pgf@yy=\dimen185
+\pgf@zx=\dimen186
+\pgf@zy=\dimen187
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathconstruct.
+code.tex
+File: pgfcorepathconstruct.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@path@lastx=\dimen188
+\pgf@path@lasty=\dimen189
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathusage.code
+.tex
+File: pgfcorepathusage.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@shorten@end@additional=\dimen190
+\pgf@shorten@start@additional=\dimen191
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorescopes.code.te
+x
+File: pgfcorescopes.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfpic=\box55
+\pgf@hbox=\box56
+\pgf@layerbox@main=\box57
+\pgf@picture@serial@count=\count296
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoregraphicstate.c
+ode.tex
+File: pgfcoregraphicstate.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgflinewidth=\dimen192
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransformation
+s.code.tex
+File: pgfcoretransformations.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@pt@x=\dimen193
+\pgf@pt@y=\dimen194
+\pgf@pt@temp=\dimen195
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorequick.code.tex
+File: pgfcorequick.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreobjects.code.t
+ex
+File: pgfcoreobjects.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathprocessing
+.code.tex
+File: pgfcorepathprocessing.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorearrows.code.te
+x
+File: pgfcorearrows.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfarrowsep=\dimen196
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreshade.code.tex
+File: pgfcoreshade.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@max=\dimen197
+\pgf@sys@shading@range@num=\count297
+\pgf@shadingcount=\count298
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreimage.code.tex
+File: pgfcoreimage.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreexternal.code.
+tex
+File: pgfcoreexternal.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfexternal@startupbox=\box58
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorelayers.code.te
+x
+File: pgfcorelayers.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransparency.c
+ode.tex
+File: pgfcoretransparency.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepatterns.code.
+tex
+File: pgfcorepatterns.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorerdf.code.tex
+File: pgfcorerdf.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/modules/pgfmoduleshapes.code.tex
+File: pgfmoduleshapes.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfnodeparttextbox=\box59
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/modules/pgfmoduleplot.code.tex
+File: pgfmoduleplot.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(/usr/share/texlive/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version-0-65
+.sty
+Package: pgfcomp-version-0-65 2023-01-15 v3.1.10 (3.1.10)
+\pgf@nodesepstart=\dimen198
+\pgf@nodesepend=\dimen199
+)
+(/usr/share/texlive/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version-1-18
+.sty
+Package: pgfcomp-version-1-18 2023-01-15 v3.1.10 (3.1.10)
+)) (/usr/share/texlive/texmf-dist/tex/latex/pgf/utilities/pgffor.sty
+(/usr/share/texlive/texmf-dist/tex/latex/pgf/utilities/pgfkeys.sty
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex))
+(/usr/share/texlive/texmf-dist/tex/latex/pgf/math/pgfmath.sty
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgffor.code.tex
+Package: pgffor 2023-01-15 v3.1.10 (3.1.10)
+\pgffor@iter=\dimen256
+\pgffor@skip=\dimen257
+\pgffor@stack=\toks40
+\pgffor@toks=\toks41
+))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/tikz.code.tex
+Package: tikz 2023-01-15 v3.1.10 (3.1.10)
+
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/libraries/pgflibraryplothandlers
+.code.tex
+File: pgflibraryplothandlers.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@plot@mark@count=\count299
+\pgfplotmarksize=\dimen258
+)
+\tikz@lastx=\dimen259
+\tikz@lasty=\dimen260
+\tikz@lastxsaved=\dimen261
+\tikz@lastysaved=\dimen262
+\tikz@lastmovetox=\dimen263
+\tikz@lastmovetoy=\dimen264
+\tikzleveldistance=\dimen265
+\tikzsiblingdistance=\dimen266
+\tikz@figbox=\box60
+\tikz@figbox@bg=\box61
+\tikz@tempbox=\box62
+\tikz@tempbox@bg=\box63
+\tikztreelevel=\count300
+\tikznumberofchildren=\count301
+\tikznumberofcurrentchild=\count302
+\tikz@fig@count=\count303
+
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/modules/pgfmodulematrix.code.tex
+File: pgfmodulematrix.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfmatrixcurrentrow=\count304
+\pgfmatrixcurrentcolumn=\count305
+\pgf@matrix@numberofcolumns=\count306
+)
+\tikz@expandcount=\count307
+
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tik
+zlibrarytopaths.code.tex
+File: tikzlibrarytopaths.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tik
+zlibrarybabel.code.tex
+File: tikzlibrarybabel.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(/usr/share/texlive/texmf-dist/tex/latex/pdfpages/pdfpages.sty
+Package: pdfpages 2022/12/19 v0.5x Insert pages of external PDF documents (AM)
+
+(/usr/share/texlive/texmf-dist/tex/latex/tools/calc.sty
+Package: calc 2017/05/25 v4.3 Infix arithmetic (KKT,FJ)
+\calc@Acount=\count308
+\calc@Bcount=\count309
+\calc@Adimen=\dimen267
+\calc@Bdimen=\dimen268
+\calc@Askip=\skip53
+\calc@Bskip=\skip54
+LaTeX Info: Redefining \setlength on input line 80.
+LaTeX Info: Redefining \addtolength on input line 81.
+\calc@Ccount=\count310
+\calc@Cskip=\skip55
+)
+(/usr/share/texlive/texmf-dist/tex/latex/eso-pic/eso-pic.sty
+Package: eso-pic 2020/10/14 v3.0a eso-pic (RN)
+\ESO@tempdima=\dimen269
+\ESO@tempdimb=\dimen270
+)
+\AM@pagewidth=\dimen271
+\AM@pageheight=\dimen272
+\AM@fboxrule=\dimen273
 
 (/usr/share/texlive/texmf-dist/tex/latex/pdfpages/pppdftex.def
 File: pppdftex.def 2022/12/19 v0.5x Pdfpages driver for pdfTeX (AM)
 )
-\pdfpages@includegraphics@status=\count290
-\AM@pagebox=\box53
-\AM@global@opts=\toks30
-\AM@pagecnt=\count291
-\AM@toc@title=\toks31
-\AM@lof@heading=\toks32
-\c@AM@survey=\count292
-\AM@templatesizebox=\box54
+\pdfpages@includegraphics@status=\count311
+\AM@pagebox=\box64
+\AM@global@opts=\toks42
+\AM@pagecnt=\count312
+\AM@toc@title=\toks43
+\AM@lof@heading=\toks44
+\c@AM@survey=\count313
+\AM@templatesizebox=\box65
 )
 (/usr/share/texlive/texmf-dist/tex/latex/tools/longtable.sty
 Package: longtable 2021-09-01 v4.17 Multi-page Table package (DPC)
@@ -417,56 +689,56 @@ Package: longtable 2021-09-01 v4.17 Multi-page Table package (DPC)
 \LTright=\skip57
 \LTpre=\skip58
 \LTpost=\skip59
-\LTchunksize=\count293
-\LTcapwidth=\dimen168
-\LT@head=\box55
-\LT@firsthead=\box56
-\LT@foot=\box57
-\LT@lastfoot=\box58
-\LT@gbox=\box59
-\LT@cols=\count294
-\LT@rows=\count295
-\c@LT@tables=\count296
-\c@LT@chunks=\count297
-\LT@p@ftn=\toks33
+\LTchunksize=\count314
+\LTcapwidth=\dimen274
+\LT@head=\box66
+\LT@firsthead=\box67
+\LT@foot=\box68
+\LT@lastfoot=\box69
+\LT@gbox=\box70
+\LT@cols=\count315
+\LT@rows=\count316
+\c@LT@tables=\count317
+\c@LT@chunks=\count318
+\LT@p@ftn=\toks45
 )
 (/usr/share/texlive/texmf-dist/tex/latex/booktabs/booktabs.sty
 Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
-\heavyrulewidth=\dimen169
-\lightrulewidth=\dimen170
-\cmidrulewidth=\dimen171
-\belowrulesep=\dimen172
-\belowbottomsep=\dimen173
-\aboverulesep=\dimen174
-\abovetopsep=\dimen175
-\cmidrulesep=\dimen176
-\cmidrulekern=\dimen177
-\defaultaddspace=\dimen178
-\@cmidla=\count298
-\@cmidlb=\count299
-\@aboverulesep=\dimen179
-\@belowrulesep=\dimen180
-\@thisruleclass=\count300
-\@lastruleclass=\count301
-\@thisrulewidth=\dimen181
+\heavyrulewidth=\dimen275
+\lightrulewidth=\dimen276
+\cmidrulewidth=\dimen277
+\belowrulesep=\dimen278
+\belowbottomsep=\dimen279
+\aboverulesep=\dimen280
+\abovetopsep=\dimen281
+\cmidrulesep=\dimen282
+\cmidrulekern=\dimen283
+\defaultaddspace=\dimen284
+\@cmidla=\count319
+\@cmidlb=\count320
+\@aboverulesep=\dimen285
+\@belowrulesep=\dimen286
+\@thisruleclass=\count321
+\@lastruleclass=\count322
+\@thisrulewidth=\dimen287
 )
 (/usr/share/texlive/texmf-dist/tex/latex/caption/caption.sty
 Package: caption 2023/03/12 v3.6j Customizing captions (AR)
 
 (/usr/share/texlive/texmf-dist/tex/latex/caption/caption3.sty
 Package: caption3 2023/03/12 v2.4 caption3 kernel (AR)
-\caption@tempdima=\dimen182
-\captionmargin=\dimen183
-\caption@leftmargin=\dimen184
-\caption@rightmargin=\dimen185
-\caption@width=\dimen186
-\caption@indent=\dimen187
-\caption@parindent=\dimen188
-\caption@hangindent=\dimen189
+\caption@tempdima=\dimen288
+\captionmargin=\dimen289
+\caption@leftmargin=\dimen290
+\caption@rightmargin=\dimen291
+\caption@width=\dimen292
+\caption@indent=\dimen293
+\caption@parindent=\dimen294
+\caption@hangindent=\dimen295
 Package caption Info: Standard document class detected.
 )
-\c@caption@flags=\count302
-\c@continuedfloat=\count303
+\c@caption@flags=\count323
+\c@continuedfloat=\count324
 Package caption Info: longtable package is loaded.
 
 (/usr/share/texlive/texmf-dist/tex/latex/caption/ltcaption.sty
@@ -487,27 +759,38 @@ Package pdflscape Info: Auto-detected driver: pdftex on input line 81.
 (/usr/share/texlive/texmf-dist/tex/latex/multirow/multirow.sty
 Package: multirow 2021/03/15 v2.8 Span multiple rows of a table
 \multirow@colwidth=\skip60
-\multirow@cntb=\count304
+\multirow@cntb=\count325
 \multirow@dima=\skip61
-\bigstrutjot=\dimen190
+\bigstrutjot=\dimen296
+)
+(/usr/share/texlive/texmf-dist/tex/latex/tools/tabularx.sty
+Package: tabularx 2020/01/15 v2.11c `tabularx' package (DPC)
+
+(/usr/share/texlive/texmf-dist/tex/latex/tools/array.sty
+Package: array 2022/09/04 v2.5g Tabular extension package (FMi)
+\col@sep=\dimen297
+\ar@mcellbox=\box71
+\extrarowheight=\dimen298
+\NC@list=\toks46
+\extratabsurround=\skip62
+\backup@length=\skip63
+\ar@cellbox=\box72
+)
+\TX@col@width=\dimen299
+\TX@old@table=\dimen300
+\TX@old@col=\dimen301
+\TX@target=\dimen302
+\TX@delta=\dimen303
+\TX@cols=\count326
+\TX@ftn=\toks47
 )
 (/usr/share/texlive/texmf-dist/tex/latex/float/float.sty
 Package: float 2001/11/08 v1.3d Float enhancements (AL)
-\c@float@type=\count305
-\float@exts=\toks34
-\float@box=\box60
-\@float@everytoks=\toks35
-\@floatcapt=\box61
-)
-(/usr/share/texlive/texmf-dist/tex/latex/tools/array.sty
-Package: array 2022/09/04 v2.5g Tabular extension package (FMi)
-\col@sep=\dimen191
-\ar@mcellbox=\box62
-\extrarowheight=\dimen192
-\NC@list=\toks36
-\extratabsurround=\skip62
-\backup@length=\skip63
-\ar@cellbox=\box63
+\c@float@type=\count327
+\float@exts=\toks48
+\float@box=\box73
+\@float@everytoks=\toks49
+\@floatcapt=\box74
 )
 (/usr/share/texlive/texmf-dist/tex/latex/setspace/setspace.sty
 Package: setspace 2022/12/04 v6.7b set line spacing
@@ -534,15 +817,15 @@ Package: ragged2e 2023/02/25 v3.4 ragged2e Package
 )
 (/usr/share/texlive/texmf-dist/tex/latex/titlesec/titlesec.sty
 Package: titlesec 2021/07/05 v2.14 Sectioning titles
-\ttl@box=\box64
+\ttl@box=\box75
 \beforetitleunit=\skip78
 \aftertitleunit=\skip79
-\ttl@plus=\dimen193
-\ttl@minus=\dimen194
-\ttl@toksa=\toks37
-\titlewidth=\dimen195
-\titlewidthlast=\dimen196
-\titlewidthfirst=\dimen197
+\ttl@plus=\dimen304
+\ttl@minus=\dimen305
+\ttl@toksa=\toks50
+\titlewidth=\dimen306
+\titlewidthlast=\dimen307
+\titlewidthfirst=\dimen308
 )
 (/usr/share/texlive/texmf-dist/tex/latex/tocloft/tocloft.sty
 Package: tocloft 2017/08/31 v2.3i parameterised ToC, etc., typesetting
@@ -576,8 +859,8 @@ Package tocloft Info: The document has chapter divisions on input line 51.
 \cftbeforefigskip=\skip106
 \cftfigindent=\skip107
 \cftfignumwidth=\skip108
-\c@lofdepth=\count306
-\c@lotdepth=\count307
+\c@lofdepth=\count328
+\c@lotdepth=\count329
 \cftbeforelottitleskip=\skip109
 \cftafterlottitleskip=\skip110
 \cftbeforetabskip=\skip111
@@ -606,13 +889,13 @@ Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
 ))
 (/usr/share/texlive/texmf-dist/tex/latex/csquotes/csquotes.sty
 Package: csquotes 2022-09-14 v5.2n context-sensitive quotations (JAW)
-\csq@reset=\count308
-\csq@gtype=\count309
-\csq@glevel=\count310
-\csq@qlevel=\count311
-\csq@maxlvl=\count312
-\csq@tshold=\count313
-\csq@ltx@everypar=\toks38
+\csq@reset=\count330
+\csq@gtype=\count331
+\csq@glevel=\count332
+\csq@qlevel=\count333
+\csq@maxlvl=\count334
+\csq@tshold=\count335
+\csq@ltx@everypar=\toks51
 
 (/usr/share/texlive/texmf-dist/tex/latex/csquotes/csquotes.def
 File: csquotes.def 2022-09-14 v5.2n csquotes generic definitions (JAW)
@@ -670,11 +953,11 @@ Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
 (/usr/share/texlive/texmf-dist/tex/latex/kvoptions/kvoptions.sty
 Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
 ))
-\c@section@level=\count314
+\c@section@level=\count336
 )
-\@linkdim=\dimen198
-\Hy@linkcounter=\count315
-\Hy@pagecounter=\count316
+\@linkdim=\dimen309
+\Hy@linkcounter=\count337
+\Hy@pagecounter=\count338
 
 (/usr/share/texlive/texmf-dist/tex/latex/hyperref/pd1enc.def
 File: pd1enc.def 2023-02-07 v7.00v Hyperref: PDFDocEncoding definition (HO)
@@ -687,7 +970,7 @@ Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
 (/usr/share/texlive/texmf-dist/tex/generic/etexcmds/etexcmds.sty
 Package: etexcmds 2019/12/15 v1.7 Avoid name clashes with e-TeX commands (HO)
 )
-\Hy@SavedSpaceFactor=\count317
+\Hy@SavedSpaceFactor=\count339
 
 (/usr/share/texlive/texmf-dist/tex/latex/hyperref/puenc.def
 File: puenc.def 2023-02-07 v7.00v Hyperref: PDF Unicode definition (HO)
@@ -701,9 +984,9 @@ Package hyperref Info: Plain pages OFF on input line 4192.
 Package hyperref Info: Backreferencing OFF on input line 4197.
 Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
 Package hyperref Info: Bookmarks ON on input line 4425.
-\c@Hy@tempcnt=\count318
+\c@Hy@tempcnt=\count340
 LaTeX Info: Redefining \url on input line 4763.
-\XeTeXLinkMargin=\dimen199
+\XeTeXLinkMargin=\dimen310
 
 (/usr/share/texlive/texmf-dist/tex/generic/bitset/bitset.sty
 Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
@@ -712,9 +995,9 @@ Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
 Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
 )
 ))
-\Fld@menulength=\count319
-\Field@Width=\dimen256
-\Fld@charsize=\dimen257
+\Fld@menulength=\count341
+\Field@Width=\dimen311
+\Fld@charsize=\dimen312
 Package hyperref Info: Hyper figures OFF on input line 6042.
 Package hyperref Info: Link nesting OFF on input line 6047.
 Package hyperref Info: Hyper index ON on input line 6050.
@@ -727,9 +1010,9 @@ Package hyperref Info: PDF/A mode OFF on input line 6072.
 Package: atbegshi-ltx 2021/01/10 v1.0c Emulation of the original atbegshi
 package with kernel methods
 )
-\Hy@abspage=\count320
-\c@Item=\count321
-\c@Hfootnote=\count322
+\Hy@abspage=\count342
+\c@Item=\count343
+\c@Hfootnote=\count344
 )
 Package hyperref Info: Driver (autodetected): hpdftex.
 
@@ -741,8 +1024,8 @@ Package: atveryend-ltx 2020/08/19 v1.0a Emulation of the original atveryend pac
 kage
 with kernel methods
 )
-\Fld@listcount=\count323
-\c@bookmark@seq@number=\count324
+\Fld@listcount=\count345
+\c@bookmark@seq@number=\count346
 
 (/usr/share/texlive/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
 Package: rerunfilecheck 2022-07-10 v1.10 Rerun checks for auxiliary files (HO)
@@ -760,54 +1043,54 @@ Package: biblatex 2024/03/21 v3.20 programmable bibliographies (PK/MW)
 
 (/usr/share/texlive/texmf-dist/tex/latex/logreq/logreq.sty
 Package: logreq 2010/08/04 v1.0 xml request logger
-\lrq@indent=\count325
+\lrq@indent=\count347
 
 (/usr/share/texlive/texmf-dist/tex/latex/logreq/logreq.def
 File: logreq.def 2010/08/04 v1.0 logreq spec v1.0
 ))
-\c@tabx@nest=\count326
-\c@listtotal=\count327
-\c@listcount=\count328
-\c@liststart=\count329
-\c@liststop=\count330
-\c@citecount=\count331
-\c@citetotal=\count332
-\c@multicitecount=\count333
-\c@multicitetotal=\count334
-\c@instcount=\count335
-\c@maxnames=\count336
-\c@minnames=\count337
-\c@maxitems=\count338
-\c@minitems=\count339
-\c@citecounter=\count340
-\c@maxcitecounter=\count341
-\c@savedcitecounter=\count342
-\c@uniquelist=\count343
-\c@uniquename=\count344
-\c@refsection=\count345
-\c@refsegment=\count346
-\c@maxextratitle=\count347
-\c@maxextratitleyear=\count348
-\c@maxextraname=\count349
-\c@maxextradate=\count350
-\c@maxextraalpha=\count351
-\c@abbrvpenalty=\count352
-\c@highnamepenalty=\count353
-\c@lownamepenalty=\count354
-\c@maxparens=\count355
-\c@parenlevel=\count356
-\blx@tempcnta=\count357
-\blx@tempcntb=\count358
-\blx@tempcntc=\count359
-\c@blx@maxsection=\count360
-\blx@maxsegment@0=\count361
-\blx@notetype=\count362
-\blx@parenlevel@text=\count363
-\blx@parenlevel@foot=\count364
-\blx@sectionciteorder@0=\count365
-\blx@sectionciteorderinternal@0=\count366
-\blx@entrysetcounter=\count367
-\blx@biblioinstance=\count368
+\c@tabx@nest=\count348
+\c@listtotal=\count349
+\c@listcount=\count350
+\c@liststart=\count351
+\c@liststop=\count352
+\c@citecount=\count353
+\c@citetotal=\count354
+\c@multicitecount=\count355
+\c@multicitetotal=\count356
+\c@instcount=\count357
+\c@maxnames=\count358
+\c@minnames=\count359
+\c@maxitems=\count360
+\c@minitems=\count361
+\c@citecounter=\count362
+\c@maxcitecounter=\count363
+\c@savedcitecounter=\count364
+\c@uniquelist=\count365
+\c@uniquename=\count366
+\c@refsection=\count367
+\c@refsegment=\count368
+\c@maxextratitle=\count369
+\c@maxextratitleyear=\count370
+\c@maxextraname=\count371
+\c@maxextradate=\count372
+\c@maxextraalpha=\count373
+\c@abbrvpenalty=\count374
+\c@highnamepenalty=\count375
+\c@lownamepenalty=\count376
+\c@maxparens=\count377
+\c@parenlevel=\count378
+\blx@tempcnta=\count379
+\blx@tempcntb=\count380
+\blx@tempcntc=\count381
+\c@blx@maxsection=\count382
+\blx@maxsegment@0=\count383
+\blx@notetype=\count384
+\blx@parenlevel@text=\count385
+\blx@parenlevel@foot=\count386
+\blx@sectionciteorder@0=\count387
+\blx@sectionciteorderinternal@0=\count388
+\blx@entrysetcounter=\count389
+\blx@biblioinstance=\count390
 \labelnumberwidth=\skip124
 \labelalphawidth=\skip125
 \biblabelsep=\skip126
@@ -816,12 +1099,12 @@ File: logreq.def 2010/08/04 v1.0 logreq spec v1.0
 \bibinitsep=\skip129
 \bibparsep=\skip130
 \bibhang=\skip131
-\blx@bcfin=\read4
-\blx@bcfout=\write3
+\blx@bcfin=\read5
+\blx@bcfout=\write4
 \blx@langwohyphens=\language5
-\c@mincomprange=\count369
-\c@maxcomprange=\count370
-\c@mincompwidth=\count371
+\c@mincomprange=\count391
+\c@maxcomprange=\count392
+\c@mincompwidth=\count393
 Package biblatex Info: Trying to load biblatex default data model...
 Package biblatex Info: ... file 'blx-dm.def' found.
 
@@ -832,74 +1115,74 @@ Package biblatex Info: Trying to load biblatex style data model...
 Package biblatex Info: ... file 'authoryear.dbx' not found.
 Package biblatex Info: Trying to load biblatex custom data model...
 Package biblatex Info: ... file 'biblatex-dm.cfg' not found.
-\c@afterword=\count372
-\c@savedafterword=\count373
-\c@annotator=\count374
-\c@savedannotator=\count375
-\c@author=\count376
-\c@savedauthor=\count377
-\c@bookauthor=\count378
-\c@savedbookauthor=\count379
-\c@commentator=\count380
-\c@savedcommentator=\count381
-\c@editor=\count382
-\c@savededitor=\count383
-\c@editora=\count384
-\c@savededitora=\count385
-\c@editorb=\count386
-\c@savededitorb=\count387
-\c@editorc=\count388
-\c@savededitorc=\count389
-\c@foreword=\count390
-\c@savedforeword=\count391
-\c@holder=\count392
-\c@savedholder=\count393
-\c@introduction=\count394
-\c@savedintroduction=\count395
-\c@namea=\count396
-\c@savednamea=\count397
-\c@nameb=\count398
-\c@savednameb=\count399
-\c@namec=\count400
-\c@savednamec=\count401
-\c@translator=\count402
-\c@savedtranslator=\count403
-\c@shortauthor=\count404
-\c@savedshortauthor=\count405
-\c@shorteditor=\count406
-\c@savedshorteditor=\count407
-\c@labelname=\count408
-\c@savedlabelname=\count409
-\c@institution=\count410
-\c@savedinstitution=\count411
-\c@lista=\count412
-\c@savedlista=\count413
-\c@listb=\count414
-\c@savedlistb=\count415
-\c@listc=\count416
-\c@savedlistc=\count417
-\c@listd=\count418
-\c@savedlistd=\count419
-\c@liste=\count420
-\c@savedliste=\count421
-\c@listf=\count422
-\c@savedlistf=\count423
-\c@location=\count424
-\c@savedlocation=\count425
-\c@organization=\count426
-\c@savedorganization=\count427
-\c@origlocation=\count428
-\c@savedoriglocation=\count429
-\c@origpublisher=\count430
-\c@savedorigpublisher=\count431
-\c@publisher=\count432
-\c@savedpublisher=\count433
-\c@language=\count434
-\c@savedlanguage=\count435
-\c@origlanguage=\count436
-\c@savedoriglanguage=\count437
-\c@pageref=\count438
-\c@savedpageref=\count439
+\c@afterword=\count394
+\c@savedafterword=\count395
+\c@annotator=\count396
+\c@savedannotator=\count397
+\c@author=\count398
+\c@savedauthor=\count399
+\c@bookauthor=\count400
+\c@savedbookauthor=\count401
+\c@commentator=\count402
+\c@savedcommentator=\count403
+\c@editor=\count404
+\c@savededitor=\count405
+\c@editora=\count406
+\c@savededitora=\count407
+\c@editorb=\count408
+\c@savededitorb=\count409
+\c@editorc=\count410
+\c@savededitorc=\count411
+\c@foreword=\count412
+\c@savedforeword=\count413
+\c@holder=\count414
+\c@savedholder=\count415
+\c@introduction=\count416
+\c@savedintroduction=\count417
+\c@namea=\count418
+\c@savednamea=\count419
+\c@nameb=\count420
+\c@savednameb=\count421
+\c@namec=\count422
+\c@savednamec=\count423
+\c@translator=\count424
+\c@savedtranslator=\count425
+\c@shortauthor=\count426
+\c@savedshortauthor=\count427
+\c@shorteditor=\count428
+\c@savedshorteditor=\count429
+\c@labelname=\count430
+\c@savedlabelname=\count431
+\c@institution=\count432
+\c@savedinstitution=\count433
+\c@lista=\count434
+\c@savedlista=\count435
+\c@listb=\count436
+\c@savedlistb=\count437
+\c@listc=\count438
+\c@savedlistc=\count439
+\c@listd=\count440
+\c@savedlistd=\count441
+\c@liste=\count442
+\c@savedliste=\count443
+\c@listf=\count444
+\c@savedlistf=\count445
+\c@location=\count446
+\c@savedlocation=\count447
+\c@organization=\count448
+\c@savedorganization=\count449
+\c@origlocation=\count450
+\c@savedoriglocation=\count451
+\c@origpublisher=\count452
+\c@savedorigpublisher=\count453
+\c@publisher=\count454
+\c@savedpublisher=\count455
+\c@language=\count456
+\c@savedlanguage=\count457
+\c@origlanguage=\count458
+\c@savedoriglanguage=\count459
+\c@pageref=\count460
+\c@savedpageref=\count461
 \shorthandwidth=\skip132
 \shortjournalwidth=\skip133
 \shortserieswidth=\skip134
@@ -925,19 +1208,19 @@ Package biblatex Info: ... file 'biblatex.def' found.
 
 (/usr/share/texlive/texmf-dist/tex/latex/biblatex/biblatex.def
 File: biblatex.def 2024/03/21 v3.20 biblatex compatibility (PK/MW)
-\c@textcitecount=\count440
-\c@textcitetotal=\count441
-\c@textcitemaxnames=\count442
-\c@biburlbigbreakpenalty=\count443
-\c@biburlbreakpenalty=\count444
-\c@biburlnumpenalty=\count445
-\c@biburlucpenalty=\count446
-\c@biburllcpenalty=\count447
+\c@textcitecount=\count462
+\c@textcitetotal=\count463
+\c@textcitemaxnames=\count464
+\c@biburlbigbreakpenalty=\count465
+\c@biburlbreakpenalty=\count466
+\c@biburlnumpenalty=\count467
+\c@biburlucpenalty=\count468
+\c@biburllcpenalty=\count469
 \biburlbigskip=\muskip18
 \biburlnumskip=\muskip19
 \biburlucskip=\muskip20
 \biburllcskip=\muskip21
-\c@smartand=\count448
+\c@smartand=\count470
 )
 Package biblatex Info: Trying to load bibliography style 'authoryear'...
 Package biblatex Info: ... file 'authoryear.bbx' found.
@@ -949,8 +1232,8 @@ Package biblatex Info: ... file 'standard.bbx' found.
 
 (/usr/share/texlive/texmf-dist/tex/latex/biblatex/bbx/standard.bbx
 File: standard.bbx 2024/03/21 v3.20 biblatex bibliography style (PK/MW)
-\c@bbx:relatedcount=\count449
-\c@bbx:relatedtotal=\count450
+\c@bbx:relatedcount=\count471
+\c@bbx:relatedtotal=\count472
 ))
 Package biblatex Info: Trying to load citation style 'authoryear'...
 Package biblatex Info: ... file 'authoryear.cbx' found.
@@ -979,8 +1262,8 @@ Package: expl3 2023-02-22 L3 programming layer (loader)
 
 (/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
 File: l3backend-pdftex.def 2023-01-16 L3 backend support: PDF output (pdfTeX)
-\l__color_backend_stack_int=\count451
-\l__pdf_internal_box=\box65
+\l__color_backend_stack_int=\count473
+\l__pdf_internal_box=\box76
 ))
 Package biblatex Info: ... and expl3
 (biblatex)             2023-02-22 L3 programming layer (loader) 
@@ -994,13 +1277,13 @@ Package: xparse 2023-02-02 L3 Experimental document command parser
 Package: blx-case-expl3 2024/03/21 v3.20 expl3 case changing code for biblatex
 ))
 LaTeX Font Info:    Trying to load font information for T1+ntxtlf on input line
- 90.
+ 98.
 
 (/usr/share/texlive/texmf-dist/tex/latex/newtx/t1ntxtlf.fd
 File: t1ntxtlf.fd 2021/05/24 v1.1 font definition file for T1/ntx/tlf
 )
 LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
-(Font)              scaled to size 12.0pt on input line 90.
+(Font)              scaled to size 12.0pt on input line 98.
 Package csquotes Info: Checking for multilingual support...
 Package csquotes Info: ... found 'babel' package.
 Package csquotes Info: Adjusting default style.
@@ -1012,58 +1295,58 @@ LaTeX Info: Redefining \% on input line 23.
 )
 \openout1 = `Informe-de-tesis.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/ntxmi/m/it on input line 90.
+LaTeX Font Info:    Checking defaults for OML/ntxmi/m/it on input line 98.
 LaTeX Font Info:    Trying to load font information for OML+ntxmi on input line
- 90.
+ 98.
 
 (/usr/share/texlive/texmf-dist/tex/latex/newtx/omlntxmi.fd
 File: omlntxmi.fd 2015/08/25 Fontinst v1.933 font definitions for OML/ntxmi.
 )
-LaTeX Font Info:    ... okay on input line 90.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 90.
-LaTeX Font Info:    ... okay on input line 90.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 90.
-LaTeX Font Info:    ... okay on input line 90.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 90.
-LaTeX Font Info:    ... okay on input line 90.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 90.
-LaTeX Font Info:    ... okay on input line 90.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 90.
-LaTeX Font Info:    ... okay on input line 90.
-LaTeX Font Info:    Checking defaults for U/ntxexa/m/n on input line 90.
+LaTeX Font Info:    ... okay on input line 98.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 98.
+LaTeX Font Info:    ... okay on input line 98.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 98.
+LaTeX Font Info:    ... okay on input line 98.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 98.
+LaTeX Font Info:    ... okay on input line 98.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 98.
+LaTeX Font Info:    ... okay on input line 98.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 98.
+LaTeX Font Info:    ... okay on input line 98.
+LaTeX Font Info:    Checking defaults for U/ntxexa/m/n on input line 98.
 LaTeX Font Info:    Trying to load font information for U+ntxexa on input line 
-90.
+98.
 
 (/usr/share/texlive/texmf-dist/tex/latex/newtx/untxexa.fd
 File: untxexa.fd 2012/04/16 Fontinst v1.933 font definitions for U/ntxexa.
 )
-LaTeX Font Info:    ... okay on input line 90.
-LaTeX Font Info:    Checking defaults for LMS/ntxsy/m/n on input line 90.
+LaTeX Font Info:    ... okay on input line 98.
+LaTeX Font Info:    Checking defaults for LMS/ntxsy/m/n on input line 98.
 LaTeX Font Info:    Trying to load font information for LMS+ntxsy on input line
- 90.
+ 98.
 
 (/usr/share/texlive/texmf-dist/tex/latex/newtx/lmsntxsy.fd
 File: lmsntxsy.fd 2016/07/02 Fontinst v1.933 font definitions for LMS/ntxsy.
 )
-LaTeX Font Info:    ... okay on input line 90.
-LaTeX Font Info:    Checking defaults for LMX/ntxexx/m/n on input line 90.
+LaTeX Font Info:    ... okay on input line 98.
+LaTeX Font Info:    Checking defaults for LMX/ntxexx/m/n on input line 98.
 LaTeX Font Info:    Trying to load font information for LMX+ntxexx on input lin
-e 90.
+e 98.
 
 (/usr/share/texlive/texmf-dist/tex/latex/newtx/lmxntxexx.fd
 File: lmxntxexx.fd 2016/07/03 Fontinst v1.933 font definitions for LMX/ntxexx.
 )
-LaTeX Font Info:    ... okay on input line 90.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 90.
-LaTeX Font Info:    ... okay on input line 90.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 90.
-LaTeX Font Info:    ... okay on input line 90.
-LaTeX Info: Redefining \. on input line 90.
-LaTeX Info: Redefining \% on input line 90.
-\c@mv@tabular=\count452
-\c@mv@boldtabular=\count453
-LaTeX Info: Command `\dddot' is already robust on input line 90.
-LaTeX Info: Command `\ddddot' is already robust on input line 90.
+LaTeX Font Info:    ... okay on input line 98.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 98.
+LaTeX Font Info:    ... okay on input line 98.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 98.
+LaTeX Font Info:    ... okay on input line 98.
+LaTeX Info: Redefining \. on input line 98.
+LaTeX Info: Redefining \% on input line 98.
+\c@mv@tabular=\count474
+\c@mv@boldtabular=\count475
+LaTeX Info: Command `\dddot' is already robust on input line 98.
+LaTeX Info: Command `\ddddot' is already robust on input line 98.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
@@ -1101,17 +1384,17 @@ LaTeX Info: Command `\ddddot' is already robust on input line 90.
 
 (/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
-\scratchcounter=\count454
-\scratchdimen=\dimen258
-\scratchbox=\box66
-\nofMPsegments=\count455
-\nofMParguments=\count456
-\everyMPshowfont=\toks39
-\MPscratchCnt=\count457
-\MPscratchDim=\dimen259
-\MPnumerator=\count458
-\makeMPintoPDFobject=\count459
-\everyMPtoPDFconversion=\toks40
+\scratchcounter=\count476
+\scratchdimen=\dimen313
+\scratchbox=\box77
+\nofMPsegments=\count477
+\nofMParguments=\count478
+\everyMPshowfont=\toks52
+\MPscratchCnt=\count479
+\MPscratchDim=\dimen314
+\MPnumerator=\count480
+\makeMPintoPDFobject=\count481
+\everyMPtoPDFconversion=\toks53
 ) (/usr/share/texlive/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
 Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
 Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
@@ -1125,11 +1408,11 @@ Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: float package is loaded.
 Package caption Info: hyperref package is loaded.
 Package caption Info: End \AtBeginDocument code.
-Package hyperref Info: Link coloring OFF on input line 90.
+Package hyperref Info: Link coloring OFF on input line 98.
 
 (./Informe-de-tesis.out) (./Informe-de-tesis.out)
-\@outlinefile=\write4
-\openout4 = `Informe-de-tesis.out'.
+\@outlinefile=\write5
+\openout5 = `Informe-de-tesis.out'.
 
 Package biblatex Info: Trying to load language 'spanish'...
 Package biblatex Info: ... file 'spanish.lbx' found.
@@ -1140,14 +1423,14 @@ File: spanish.lbx 2024/03/21 v3.20 biblatex localization (PK/MW)
 Package biblatex Info: Input encoding 'utf8' detected.
 Package biblatex Info: Automatic encoding selection.
 (biblatex)             Assuming data encoding 'utf8'.
-\openout3 = `Informe-de-tesis.bcf'.
+\openout4 = `Informe-de-tesis.bcf'.
 
 Package biblatex Info: Trying to load bibliographic data...
 Package biblatex Info: ... file 'Informe-de-tesis.bbl' found.
 
 (./Informe-de-tesis.bbl)
-Package biblatex Info: Reference section=0 on input line 90.
-Package biblatex Info: Reference segment=0 on input line 90.
+Package biblatex Info: Reference section=0 on input line 98.
+Package biblatex Info: Reference segment=0 on input line 98.
  (./preliminares.tex
 Package hyperref Info: Option `pageanchor' set `false' on input line 1.
 LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
@@ -1156,7 +1439,7 @@ LaTeX Font Info:    Font shape `T1/ntxtlf/b/n' will be
 (Font)              scaled to size 14.4pt on input line 5.
 LaTeX Font Info:    Font shape `T1/ntxtlf/b/n' will be
 (Font)              scaled to size 12.0pt on input line 6.
-<../TESIS//logo.jpg, id=265, 225.84375pt x 225.84375pt>
+<../TESIS//logo.jpg, id=320, 225.84375pt x 225.84375pt>
 File: ../TESIS//logo.jpg Graphic file (type jpg)
 <use ../TESIS//logo.jpg>
 Package pdftex.def Info: ../TESIS//logo.jpg  used on input line 9.
@@ -1195,7 +1478,10 @@ LaTeX Font Info:    Font shape `T1/ntxtlf/m/sc' will be
 (Font)              scaled to size 12.0pt on input line 40.
  [1{/usr/share/texlive/texmf-dist/fonts/enc/dvips/newtx/ntx-ec-tlf-pc.enc}
 
-] [2
+]
+LaTeX Font Info:    Font shape `T1/ntxtlf/m/it' will be
+(Font)              scaled to size 12.0pt on input line 57.
+ [2
 
 
 ] [3
@@ -1215,8 +1501,8 @@ LaTeX Info: Redefining \% on input line 1.
 
 ]
 [7])
-\tf@toc=\write5
-\openout5 = `Informe-de-tesis.toc'.
+\tf@toc=\write6
+\openout6 = `Informe-de-tesis.toc'.
 
  [8]) (./introduccion.tex) (./cap01-problema.tex [1
 
@@ -1231,136 +1517,889 @@ LaTeX Font Info:    Font shape `T1/ntxtlf/b/it' will be
 Cap\'{\i }tulo 2.
 [5
 
-] [6]
-Underfull \hbox (badness 2229) in paragraph at lines 62--63
+] [6] [7] [8]
+Underfull \hbox (badness 2229) in paragraph at lines 94--95
 []\T1/ntxtlf/b/n/12 Comanda dig-i-tal: \T1/ntxtlf/m/n/12 reg-istro elec-tróni-c
 o de los pro-duc-tos so-lic-i-ta-dos, can-ti-dades,
  []
 
-[7] [8]
-LaTeX Font Info:    Font shape `T1/ntxtlf/m/it' will be
-(Font)              scaled to size 12.0pt on input line 99.
+[9] [10]
 LaTeX Font Info:    Font shape `T1/ntxtlf/b/n' will be
-(Font)              scaled to size 10.95pt on input line 101.
-) (./cap03-metodologia.tex [9]
+(Font)              scaled to size 10.95pt on input line 165.
+) (./cap03-metodologia.tex [11]
 Cap\'{\i }tulo 3.
-[10
+[12
 
-] [11] [12] [13]) (./cap04-resultados.tex [14]
+] [13] [14] [15] [16] [17] [18]) (./cap04-resultados.tex [19]
 Cap\'{\i }tulo 4.
+(./resultados-vi.tex
 LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
-(Font)              scaled to size 10.0pt on input line 7.
+(Font)              scaled to size 10.0pt on input line 6.
 LaTeX Font Info:    Font shape `T1/ntxtlf/b/n' will be
-(Font)              scaled to size 10.0pt on input line 13.
+(Font)              scaled to size 10.0pt on input line 12.
 LaTeX Font Info:    Font shape `T1/ntxtlf/m/it' will be
-(Font)              scaled to size 10.0pt on input line 29.
-<figuras-resultados/pedidos.png, id=501, 642.4pt x 273.02pt>
-File: figuras-resultados/pedidos.png Graphic file (type png)
-<use figuras-resultados/pedidos.png>
-Package pdftex.def Info: figuras-resultados/pedidos.png  used on input line 40.
-
-(pdftex.def)             Requested size: 452.96826pt x 192.51662pt.
-[15
+(Font)              scaled to size 10.0pt on input line 25.
+ [20
 
 ]
-<figuras-resultados/inventarios.png, id=507, 642.4pt x 273.02pt>
+LaTeX Font Info:    Trying to load font information for T1+phv on input line 62
+.
+
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/t1phv.fd
+File: t1phv.fd 2020/03/25 scalable font definitions for T1/phv.
+)
+LaTeX Font Info:    Font shape `T1/phv/m/n' will be
+(Font)              scaled to size 11.39996pt on input line 62.
+LaTeX Font Info:    Font shape `T1/phv/m/n' will be
+(Font)              scaled to size 10.40245pt on input line 62.
+LaTeX Font Info:    Font shape `T1/phv/b/n' will be
+(Font)              scaled to size 10.40245pt on input line 62.
+LaTeX Font Info:    Font shape `T1/phv/m/n' will be
+(Font)              scaled to size 7.59998pt on input line 62.
+LaTeX Font Info:    Font shape `T1/phv/m/n' will be
+(Font)              scaled to size 9.49997pt on input line 62.
+LaTeX Font Info:    Font shape `T1/phv/b/n' will be
+(Font)              scaled to size 7.59998pt on input line 82.
+ [21{/usr/share/texlive/texmf-dist/fonts/enc/dvips/base/8r.enc}] [22])
+<figuras-resultados/pedidos.png, id=653, 642.4pt x 273.02pt>
+File: figuras-resultados/pedidos.png Graphic file (type png)
+<use figuras-resultados/pedidos.png>
+Package pdftex.def Info: figuras-resultados/pedidos.png  used on input line 44.
+
+(pdftex.def)             Requested size: 452.96826pt x 192.51662pt.
+ [23
+
+]
+<figuras-resultados/inventarios.png, id=659, 642.4pt x 273.02pt>
 File: figuras-resultados/inventarios.png Graphic file (type png)
 <use figuras-resultados/inventarios.png>
 Package pdftex.def Info: figuras-resultados/inventarios.png  used on input line
- 52.
+ 56.
 (pdftex.def)             Requested size: 452.96826pt x 192.51662pt.
-<figuras-resultados/produccion.png, id=508, 642.4pt x 273.02pt>
+<figuras-resultados/produccion.png, id=660, 642.4pt x 273.02pt>
 File: figuras-resultados/produccion.png Graphic file (type png)
 <use figuras-resultados/produccion.png>
 Package pdftex.def Info: figuras-resultados/produccion.png  used on input line 
-64.
+68.
 (pdftex.def)             Requested size: 452.96826pt x 192.51662pt.
- [16 <./figuras-resultados/pedidos.png (PNG copy)> <./figuras-resultados/invent
+ [24 <./figuras-resultados/pedidos.png (PNG copy)> <./figuras-resultados/invent
 arios.png (PNG copy)>]
-<figuras-resultados/cajas.png, id=516, 642.4pt x 273.02pt>
+<figuras-resultados/cajas.png, id=667, 642.4pt x 273.02pt>
 File: figuras-resultados/cajas.png Graphic file (type png)
 <use figuras-resultados/cajas.png>
-Package pdftex.def Info: figuras-resultados/cajas.png  used on input line 76.
+Package pdftex.def Info: figuras-resultados/cajas.png  used on input line 80.
 (pdftex.def)             Requested size: 452.96826pt x 192.51662pt.
- [17 <./figuras-resultados/produccion.png (PNG copy)> <./figuras-resultados/caj
-as.png (PNG copy)>]
+
+[25 <./figuras-resultados/produccion.png (PNG copy)> <./figuras-resultados/caja
+s.png (PNG copy)>]
 LaTeX Font Info:    Font shape `T1/ntxtlf/m/it' will be
-(Font)              scaled to size 10.95pt on input line 106.
-<figuras-resultados/normalidad-pedidos.png, id=523, 642.4pt x 305.14pt>
+(Font)              scaled to size 10.95pt on input line 110.
+<figuras-resultados/normalidad-pedidos.png, id=674, 642.4pt x 305.14pt>
 File: figuras-resultados/normalidad-pedidos.png Graphic file (type png)
 <use figuras-resultados/normalidad-pedidos.png>
 Package pdftex.def Info: figuras-resultados/normalidad-pedidos.png  used on inp
-ut line 113.
+ut line 117.
 (pdftex.def)             Requested size: 425.79126pt x 202.25438pt.
-<figuras-resultados/normalidad-consultas.png, id=524, 642.4pt x 305.14pt>
+<figuras-resultados/normalidad-consultas.png, id=675, 642.4pt x 305.14pt>
 File: figuras-resultados/normalidad-consultas.png Graphic file (type png)
 <use figuras-resultados/normalidad-consultas.png>
 Package pdftex.def Info: figuras-resultados/normalidad-consultas.png  used on i
-nput line 121.
+nput line 125.
 (pdftex.def)             Requested size: 425.79126pt x 202.25438pt.
- [18 <./figuras-resultados/normalidad-pedidos.png (PNG copy)>]
-<figuras-resultados/normalidad-produccion.png, id=534, 642.4pt x 305.14pt>
+ [26 <./figuras-resultados/normalidad-pedidos.png (PNG copy)>]
+<figuras-resultados/normalidad-produccion.png, id=685, 642.4pt x 305.14pt>
 File: figuras-resultados/normalidad-produccion.png Graphic file (type png)
 <use figuras-resultados/normalidad-produccion.png>
 Package pdftex.def Info: figuras-resultados/normalidad-produccion.png  used on 
-input line 131.
+input line 135.
 (pdftex.def)             Requested size: 425.79126pt x 202.25438pt.
-<figuras-resultados/normalidad-cierres.png, id=535, 642.4pt x 305.14pt>
+<figuras-resultados/normalidad-cierres.png, id=686, 642.4pt x 305.14pt>
 File: figuras-resultados/normalidad-cierres.png Graphic file (type png)
 <use figuras-resultados/normalidad-cierres.png>
 Package pdftex.def Info: figuras-resultados/normalidad-cierres.png  used on inp
-ut line 139.
+ut line 143.
 (pdftex.def)             Requested size: 425.79126pt x 202.25438pt.
- [19 <./figuras-resultados/normalidad-consultas.png (PNG copy)> <./figuras-resu
+ [27 <./figuras-resultados/normalidad-consultas.png (PNG copy)> <./figuras-resu
 ltados/normalidad-produccion.png (PNG copy)>]
-Underfull \hbox (badness 1158) in paragraph at lines 162--162
+Underfull \hbox (badness 1158) in paragraph at lines 166--166
 []|\T1/ntxtlf/b/n/10.95 Tiempo de 
  []
 
-[20 <./figuras-resultados/normalidad-cierres.png (PNG copy)>] [21] [22])
-(./cierre.tex [23] [24
-
-
-]
-Underfull \hbox (badness 1033) in paragraph at lines 20--21
-[]\T1/ntxtlf/m/n/12 Repetir la eval-u-ación en jor-nadas equiv-a-lentes y, si e
-s posi-ble, in-cor-po-rar un
+[28 <./figuras-resultados/normalidad-cierres.png (PNG copy)>] [29] [30]
+(./desarrollo-bachiller.tex
+Underfull \hbox (badness 1412) in paragraph at lines 37--37
+[]|\T1/ntxtlf/m/n/10.95 Atiende ven-tas pres-en-ciales, proce-sa pa-gos con 
  []
 
-[25
+
+Underfull \hbox (badness 10000) in paragraph at lines 37--41
+
+ []
+
+[31]
+Underfull \hbox (badness 10000) in paragraph at lines 73--73
+[]|\T1/ntxtlf/b/n/10.95 Facturación
+ []
 
 
+Underfull \hbox (badness 10000) in paragraph at lines 74--74
+[]|\T1/ntxtlf/b/n/10.95 Inventario y
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 75--75
+[]|\T1/ntxtlf/b/n/10.95 Compras y
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 79--79
+[]|\T1/ntxtlf/b/n/10.95 Personal,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 79--79
+\T1/ntxtlf/b/n/10.95 asis-ten-cia y
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 80--80
+[]|\T1/ntxtlf/b/n/10.95 Seguridad y
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 81--81
+[]|\T1/ntxtlf/b/n/10.95 Reportes e
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 81--81
+\T1/ntxtlf/b/n/10.95 in-teligen-cia
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 82--82
+[]|\T1/ntxtlf/b/n/10.95 Configuración y
+ []
+
+[32] [33] [34] [35] [36]
+Underfull \hbox (badness 10000) in paragraph at lines 191--192
+[]|\T1/ntxtlf/b/n/10.95 Métrica de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 195--196
+[]|\T1/ntxtlf/b/n/10.95 Métrica de
+ []
+
+
+Underfull \hbox (badness 2435) in paragraph at lines 204--204
+[]|\T1/ntxtlf/m/n/10.95 Monitoreo con
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 205--205
+[]|\T1/ntxtlf/m/n/10.95 Inspección de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 207--207
+[]|\T1/ntxtlf/m/n/10.95 Prueba
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 207--207
+\T1/ntxtlf/m/n/10.95 Light-house
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 208--208
+[]|\T1/ntxtlf/m/n/10.95 Prueba con
+ []
+
+
+Underfull \hbox (badness 1024) in paragraph at lines 209--209
+\T1/ntxtlf/m/n/10.95 de-scrip-tivos y cober-tu-ra de prue-bas $\LMS/ntxsy/m/n/1
+0.95 ^^U
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 209--209
+[]|\T1/ntxtlf/m/n/10.95 Revisión de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 209--209
+\T1/ntxtlf/m/n/10.95 repos-i-to-rio en
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 210--210
+[]|\T1/ntxtlf/m/n/10.95 Revisión del
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 211--211
+[]|\T1/ntxtlf/m/n/10.95 Emisión de com-pro-bante elec-tróni-co
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 211--211
+\T1/ntxtlf/m/n/10.95 com-ple-ta-da sat-is-fac-to-ri-a-mente con
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 211--211
+[]|\T1/ntxtlf/m/n/10.95 Prueba
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 211--211
+\T1/ntxtlf/m/n/10.95 fun-cional con
+ []
+
+[37] [38]
+<figuras-resultados/bachiller/ALMACENERO.png, id=752, 1003.75pt x 422.57875pt>
+File: figuras-resultados/bachiller/ALMACENERO.png Graphic file (type png)
+<use figuras-resultados/bachiller/ALMACENERO.png>
+Package pdftex.def Info: figuras-resultados/bachiller/ALMACENERO.png  used on i
+nput line 222.
+(pdftex.def)             Requested size: 398.61427pt x 167.81627pt.
+<figuras-resultados/bachiller/ADMIN.png, id=753, 1028.84375pt x 778.91pt>
+File: figuras-resultados/bachiller/ADMIN.png Graphic file (type png)
+<use figuras-resultados/bachiller/ADMIN.png>
+Package pdftex.def Info: figuras-resultados/bachiller/ADMIN.png  used on input 
+line 230.
+(pdftex.def)             Requested size: 398.61427pt x 301.77696pt.
+ [39 <./figuras-resultados/bachiller/ALMACENERO.png (PNG copy)>]
+<figuras-resultados/bachiller/CAJERO.png, id=760, 876.27374pt x 787.94376pt>
+File: figuras-resultados/bachiller/CAJERO.png Graphic file (type png)
+<use figuras-resultados/bachiller/CAJERO.png>
+Package pdftex.def Info: figuras-resultados/bachiller/CAJERO.png  used on input
+ line 238.
+(pdftex.def)             Requested size: 398.61427pt x 358.4308pt.
+
+[40 <./figuras-resultados/bachiller/ADMIN.png (PNG copy)>]
+<figuras-resultados/bachiller/CLIENTE.png, id=767, 588.1975pt x 421.575pt>
+File: figuras-resultados/bachiller/CLIENTE.png Graphic file (type png)
+<use figuras-resultados/bachiller/CLIENTE.png>
+Package pdftex.def Info: figuras-resultados/bachiller/CLIENTE.png  used on inpu
+t line 246.
+(pdftex.def)             Requested size: 294.4266pt x 211.02498pt.
+<figuras-resultados/bachiller/MESERO.png, id=768, 920.43875pt x 878.28125pt>
+File: figuras-resultados/bachiller/MESERO.png Graphic file (type png)
+<use figuras-resultados/bachiller/MESERO.png>
+Package pdftex.def Info: figuras-resultados/bachiller/MESERO.png  used on input
+ line 254.
+(pdftex.def)             Requested size: 398.61427pt x 380.36067pt.
+ [41 <./figuras-resultados/bachiller/CAJERO.png (PNG copy)> <./figuras-resultad
+os/bachiller/CLIENTE.png (PNG copy)>]
+<figuras-resultados/bachiller/COCINA.png, id=775, 683.55376pt x 512.91624pt>
+File: figuras-resultados/bachiller/COCINA.png Graphic file (type png)
+<use figuras-resultados/bachiller/COCINA.png>
+Package pdftex.def Info: figuras-resultados/bachiller/COCINA.png  used on input
+ line 262.
+(pdftex.def)             Requested size: 398.61427pt x 299.11171pt.
+ [42 <./figuras-resultados/bachiller/MESERO.png (PNG copy)>]
+<figuras-resultados/bachiller/BARRISTA.png, id=781, 692.5875pt x 512.91624pt>
+File: figuras-resultados/bachiller/BARRISTA.png Graphic file (type png)
+<use figuras-resultados/bachiller/BARRISTA.png>
+Package pdftex.def Info: figuras-resultados/bachiller/BARRISTA.png  used on inp
+ut line 270.
+(pdftex.def)             Requested size: 398.61427pt x 295.21413pt.
+
+[43 <./figuras-resultados/bachiller/COCINA.png (PNG copy)> <./figuras-resultado
+s/bachiller/BARRISTA.png (PNG copy)>]
+<figuras-resultados/bachiller/REPARTIDOR.png, id=788, 609.27625pt x 421.575pt>
+File: figuras-resultados/bachiller/REPARTIDOR.png Graphic file (type png)
+<use figuras-resultados/bachiller/REPARTIDOR.png>
+Package pdftex.def Info: figuras-resultados/bachiller/REPARTIDOR.png  used on i
+nput line 278.
+(pdftex.def)             Requested size: 398.61427pt x 275.82166pt.
+ [44 <./figuras-resultados/bachiller/REPARTIDOR.png (PNG copy)>]
+Underfull \hbox (badness 10000) in paragraph at lines 327--331
+
+ []
+
+[45]
+Underfull \hbox (badness 10000) in paragraph at lines 361--365
+
+ []
+
+
+Underfull \hbox (badness 1968) in paragraph at lines 396--396
+[]|\T1/ntxtlf/m/n/10.95 El ca-jero gen-era y en-vía a SUNAT el com-pro-bante el
+ec-tróni-co 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 396--400
+
+ []
+
+[46]
+Underfull \hbox (badness 1082) in paragraph at lines 431--431
+[]|\T1/ntxtlf/m/n/10.95 El bar-rista ha ini-ci-a-do sesión con rol de bar-rista
+. Ex-is-ten pe-di-dos 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 431--435
+
+ []
+
+[47]
+Underfull \hbox (badness 10000) in paragraph at lines 466--470
+
+ []
+
+[48]
+<figuras-resultados/bachiller/secuencia-ingreso-producto.png, id=820, 565.11125
+pt x 592.2125pt>
+File: figuras-resultados/bachiller/secuencia-ingreso-producto.png Graphic file 
+(type png)
+<use figuras-resultados/bachiller/secuencia-ingreso-producto.png>
+Package pdftex.def Info: figuras-resultados/bachiller/secuencia-ingreso-product
+o.png  used on input line 479.
+(pdftex.def)             Requested size: 398.61427pt x 417.73578pt.
+ [49]
+<figuras-resultados/bachiller/secuencia-tomar-pedido.png, id=828, 486.81876pt x
+ 666.49pt>
+File: figuras-resultados/bachiller/secuencia-tomar-pedido.png Graphic file (typ
+e png)
+<use figuras-resultados/bachiller/secuencia-tomar-pedido.png>
+Package pdftex.def Info: figuras-resultados/bachiller/secuencia-tomar-pedido.pn
+g  used on input line 487.
+(pdftex.def)             Requested size: 398.61427pt x 545.7321pt.
+ [50 <./figuras-resultados/bachiller/secuencia-ingreso-producto.png (PNG copy)>
 ]
+<figuras-resultados/bachiller/secuencia-procesar-pago.png, id=835, 434.62375pt 
+x 574.145pt>
+File: figuras-resultados/bachiller/secuencia-procesar-pago.png Graphic file (ty
+pe png)
+<use figuras-resultados/bachiller/secuencia-procesar-pago.png>
+Package pdftex.def Info: figuras-resultados/bachiller/secuencia-procesar-pago.p
+ng  used on input line 495.
+(pdftex.def)             Requested size: 398.61427pt x 526.60783pt.
+ [51 <./figuras-resultados/bachiller/secuencia-tomar-pedido.png (PNG copy)>]
+<figuras-resultados/bachiller/secuencia-comanda-barra.png, id=841, 432.61626pt 
+x 590.205pt>
+File: figuras-resultados/bachiller/secuencia-comanda-barra.png Graphic file (ty
+pe png)
+<use figuras-resultados/bachiller/secuencia-comanda-barra.png>
+Package pdftex.def Info: figuras-resultados/bachiller/secuencia-comanda-barra.p
+ng  used on input line 503.
+(pdftex.def)             Requested size: 398.61427pt x 543.84174pt.
+ [52 <./figuras-resultados/bachiller/secuencia-procesar-pago.png (PNG copy)>]
+<figuras-resultados/bachiller/secuencia-ubicacion-repartidor.png, id=848, 438.6
+3875pt x 578.16pt>
+File: figuras-resultados/bachiller/secuencia-ubicacion-repartidor.png Graphic f
+ile (type png)
+<use figuras-resultados/bachiller/secuencia-ubicacion-repartidor.png>
+Package pdftex.def Info: figuras-resultados/bachiller/secuencia-ubicacion-repar
+tidor.png  used on input line 511.
+(pdftex.def)             Requested size: 398.61427pt x 525.41183pt.
+ [53 <./figuras-resultados/bachiller/secuencia-comanda-barra.png (PNG copy)>] [
+54 <./figuras-resultados/bachiller/secuencia-ubicacion-repartidor.png (PNG copy
+)>]
+<figuras-resultados/bachiller/actividad-ingreso-producto.png, id=860, 520.94624
+pt x 664.4825pt>
+File: figuras-resultados/bachiller/actividad-ingreso-producto.png Graphic file 
+(type png)
+<use figuras-resultados/bachiller/actividad-ingreso-producto.png>
+Package pdftex.def Info: figuras-resultados/bachiller/actividad-ingreso-product
+o.png  used on input line 523.
+(pdftex.def)             Requested size: 385.02577pt x 491.11113pt.
+<figuras-resultados/bachiller/actividad-pedido-mesa.png, id=861, 751.80875pt x 
+1197.47375pt>
+File: figuras-resultados/bachiller/actividad-pedido-mesa.png Graphic file (type
+ png)
+<use figuras-resultados/bachiller/actividad-pedido-mesa.png>
+Package pdftex.def Info: figuras-resultados/bachiller/actividad-pedido-mesa.png
+  used on input line 531.
+(pdftex.def)             Requested size: 385.02577pt x 613.27988pt.
+ [55 <./figuras-resultados/bachiller/actividad-ingreso-producto.png (PNG copy)>
+]
+<figuras-resultados/bachiller/actividad-procesar-pago.png, id=867, 895.345pt x 
+1005.7575pt>
+File: figuras-resultados/bachiller/actividad-procesar-pago.png Graphic file (ty
+pe png)
+<use figuras-resultados/bachiller/actividad-procesar-pago.png>
+Package pdftex.def Info: figuras-resultados/bachiller/actividad-procesar-pago.p
+ng  used on input line 539.
+(pdftex.def)             Requested size: 385.02577pt x 432.51334pt.
+ [56 <./figuras-resultados/bachiller/actividad-pedido-mesa.png (PNG copy)>]
 LaTeX Font Info:    Trying to load font information for T1+ntxtt on input line 
-25.
+549.
  (/usr/share/texlive/texmf-dist/tex/latex/newtx/t1ntxtt.fd
 File: t1ntxtt.fd 2012/04/20 v3.1
 )
 LaTeX Font Info:    Font shape `T1/ntxtt/m/n' will be
-(Font)              scaled to size 12.0pt on input line 25.
+(Font)              scaled to size 12.0pt on input line 549.
+ [57 <./figuras-resultados/bachiller/actividad-procesar-pago.png (PNG copy)>]
+<figuras-resultados/bachiller/diagrama-clases.png, id=880, 1541.76pt x 980.6637
+6pt>
+File: figuras-resultados/bachiller/diagrama-clases.png Graphic file (type png)
+<use figuras-resultados/bachiller/diagrama-clases.png>
+Package pdftex.def Info: figuras-resultados/bachiller/diagrama-clases.png  used
+ on input line 563.
+(pdftex.def)             Requested size: 700.50723pt x 445.55927pt.
 
-Underfull \hbox (badness 2452) in paragraph at lines 25--25
+
+LaTeX Warning: Float too large for page by 17.09099pt on input line 566.
+
+[58 <./figuras-resultados/bachiller/diagrama-clases.png (PNG copy)>]
+<figuras-resultados/bachiller/arquitectura-general.png, id=888, 1541.76pt x 102
+7.84pt>
+File: figuras-resultados/bachiller/arquitectura-general.png Graphic file (type 
+png)
+<use figuras-resultados/bachiller/arquitectura-general.png>
+Package pdftex.def Info: figuras-resultados/bachiller/arquitectura-general.png 
+ used on input line 578.
+(pdftex.def)             Requested size: 407.66867pt x 271.76465pt.
+<figuras-resultados/bachiller/arquitectura-backend.png, id=890, 1541.76pt x 102
+7.84pt>
+File: figuras-resultados/bachiller/arquitectura-backend.png Graphic file (type 
+png)
+<use figuras-resultados/bachiller/arquitectura-backend.png>
+Package pdftex.def Info: figuras-resultados/bachiller/arquitectura-backend.png 
+ used on input line 590.
+(pdftex.def)             Requested size: 385.02577pt x 256.67706pt.
+ [59
+
+
+ <./figuras-resultados/bachiller/arquitectura-general.png (PNG copy)>]
+<figuras-resultados/bachiller/arquitectura-frontend.png, id=899, 1541.76pt x 10
+27.84pt>
+File: figuras-resultados/bachiller/arquitectura-frontend.png Graphic file (type
+ png)
+<use figuras-resultados/bachiller/arquitectura-frontend.png>
+Package pdftex.def Info: figuras-resultados/bachiller/arquitectura-frontend.png
+  used on input line 602.
+(pdftex.def)             Requested size: 385.02577pt x 256.67706pt.
+ [60 <./figuras-resultados/bachiller/arquitectura-backend.png (PNG copy)> <./fi
+guras-resultados/bachiller/arquitectura-frontend.png (PNG copy)>]
+<figuras-resultados/despliegue.png, id=905, 483.8075pt x 691.58376pt>
+File: figuras-resultados/despliegue.png Graphic file (type png)
+<use figuras-resultados/despliegue.png>
+Package pdftex.def Info: figuras-resultados/despliegue.png  used on input line 
+612.
+(pdftex.def)             Requested size: 298.96071pt x 427.37398pt.
+ [61 <./figuras-resultados/despliegue.png (PNG copy)>]
+<figuras-resultados/bachiller/login.png, id=912, 1371.1225pt x 651.43375pt>
+File: figuras-resultados/bachiller/login.png Graphic file (type png)
+<use figuras-resultados/bachiller/login.png>
+Package pdftex.def Info: figuras-resultados/bachiller/login.png  used on input 
+line 628.
+(pdftex.def)             Requested size: 362.37598pt x 172.16193pt.
+<figuras-resultados/bachiller/dashboard.png, id=914, 1371.1225pt x 651.43375pt>
+
+File: figuras-resultados/bachiller/dashboard.png Graphic file (type png)
+<use figuras-resultados/bachiller/dashboard.png>
+Package pdftex.def Info: figuras-resultados/bachiller/dashboard.png  used on in
+put line 637.
+(pdftex.def)             Requested size: 407.66867pt x 193.68217pt.
+<figuras-resultados/bachiller/sedes.png, id=915, 1371.1225pt x 651.43375pt>
+File: figuras-resultados/bachiller/sedes.png Graphic file (type png)
+<use figuras-resultados/bachiller/sedes.png>
+Package pdftex.def Info: figuras-resultados/bachiller/sedes.png  used on input 
+line 646.
+(pdftex.def)             Requested size: 407.66867pt x 193.68217pt.
+ [62 <./figuras-resultados/bachiller/login.png> <./figuras-resultados/bachiller
+/dashboard.png>]
+<figuras-resultados/bachiller/pisos.png, id=927, 1371.1225pt x 651.43375pt>
+File: figuras-resultados/bachiller/pisos.png Graphic file (type png)
+<use figuras-resultados/bachiller/pisos.png>
+Package pdftex.def Info: figuras-resultados/bachiller/pisos.png  used on input 
+line 654.
+(pdftex.def)             Requested size: 407.66867pt x 193.68217pt.
+<figuras-resultados/bachiller/mesas.png, id=928, 1371.1225pt x 651.43375pt>
+File: figuras-resultados/bachiller/mesas.png Graphic file (type png)
+<use figuras-resultados/bachiller/mesas.png>
+Package pdftex.def Info: figuras-resultados/bachiller/mesas.png  used on input 
+line 662.
+(pdftex.def)             Requested size: 407.66867pt x 193.68217pt.
+ [63 <./figuras-resultados/bachiller/sedes.png> <./figuras-resultados/bachiller
+/pisos.png>]
+<figuras-resultados/bachiller/empleados.png, id=938, 1371.1225pt x 651.43375pt>
+
+File: figuras-resultados/bachiller/empleados.png Graphic file (type png)
+<use figuras-resultados/bachiller/empleados.png>
+Package pdftex.def Info: figuras-resultados/bachiller/empleados.png  used on in
+put line 671.
+(pdftex.def)             Requested size: 407.66867pt x 193.68217pt.
+<figuras-resultados/bachiller/productos.png, id=939, 1371.1225pt x 651.43375pt>
+
+File: figuras-resultados/bachiller/productos.png Graphic file (type png)
+<use figuras-resultados/bachiller/productos.png>
+Package pdftex.def Info: figuras-resultados/bachiller/productos.png  used on in
+put line 680.
+(pdftex.def)             Requested size: 407.66867pt x 193.68217pt.
+ [64 <./figuras-resultados/bachiller/mesas.png> <./figuras-resultados/bachiller
+/empleados.png>]
+<figuras-resultados/bachiller/reportes.png, id=950, 1371.1225pt x 651.43375pt>
+File: figuras-resultados/bachiller/reportes.png Graphic file (type png)
+<use figuras-resultados/bachiller/reportes.png>
+Package pdftex.def Info: figuras-resultados/bachiller/reportes.png  used on inp
+ut line 689.
+(pdftex.def)             Requested size: 407.66867pt x 193.68217pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 712--716
+
+ []
+
+[65 <./figuras-resultados/bachiller/productos.png> <./figuras-resultados/bachil
+ler/reportes.png>] [66]) [67] [68]) (./cierre.tex [69] [70
+
+
+]
+Underfull \hbox (badness 1033) in paragraph at lines 21--22
+[]\T1/ntxtlf/m/n/12 Repetir la eval-u-ación en jor-nadas equiv-a-lentes y, si e
+s posi-ble, in-cor-po-rar un
+ []
+
+[71
+
+
+]
+Underfull \hbox (badness 2452) in paragraph at lines 26--26
 [][]\T1/ntxtlf/m/n/12 Córdova Velásquez, Samir Al-ber-to Martín y Hei-dy Es-the
 r Gil Lizarra-ga (2023).
  []
 
 LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
-(Font)              scaled to size 8.8pt on input line 25.
-[26
+(Font)              scaled to size 8.8pt on input line 26.
+[72
 
 
-] [27] [28] [29
+]
+Underfull \hbox (badness 1629) in paragraph at lines 26--26
+[][]\T1/ntxtlf/m/n/12 Kruchten, Philippe (2004). \T1/ntxtlf/m/it/12 The Ra-tio-
+nal Uni-fied Pro-cess: An In-tro-duc-tion\T1/ntxtlf/m/n/12 . 3.[] ed.
+ []
+
+[73]
+Underfull \hbox (badness 2165) in paragraph at lines 26--26
+[][]\T1/ntxtlf/m/n/12 PostgreSQL Glob-al De-vel-op-ment Group (2026). \T1/ntxtl
+f/m/it/12 What is Post-greSQL? \T1/ntxtlf/m/n/12 Post-greSQL
+ []
+
+LaTeX Font Info:    Trying to load font information for TS1+ntxtlf on input lin
+e 26.
+(/usr/share/texlive/texmf-dist/tex/latex/newtx/ts1ntxtlf.fd
+File: ts1ntxtlf.fd 2015/01/18 v1.0 fd file for TS1/ntxtlf
+)
+LaTeX Font Info:    Font shape `TS1/ntxtlf/m/it' will be
+(Font)              scaled to size 12.0pt on input line 26.
+ [74{/usr/share/texlive/texmf-dist/fonts/enc/dvips/tex-gyre/q-ts1.enc}] [75
 
 
 ]
 LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
-(Font)              scaled to size 9.0pt on input line 36.
+(Font)              scaled to size 9.0pt on input line 37.
 LaTeX Font Info:    Font shape `T1/ntxtlf/b/n' will be
-(Font)              scaled to size 9.0pt on input line 44.
- [30
+(Font)              scaled to size 9.0pt on input line 45.
+ [76
+
+] (./anexos-vi.tex
+\c@evidenciaVI=\count482
+LaTeX Font Info:    Font shape `T1/phv/m/n' will be
+(Font)              scaled to size 13.67995pt on input line 20.
+LaTeX Font Info:    Font shape `T1/phv/b/n' will be
+(Font)              scaled to size 13.67995pt on input line 20.
+LaTeX Font Info:    Font shape `T1/phv/b/n' will be
+(Font)              scaled to size 9.49997pt on input line 22.
+[77
+
+
+] [78
 
 ]
-<Ficha-observacion-VD-PRETEST.pdf, id=626, 597.50829pt x 845.0471pt>
+Underfull \hbox (badness 1546) in paragraph at lines 122--122
+[]|\T1/phv/m/n/10 Almacenero ve las dos sal-i-das de D, Ca-jero so-lo la de A y
+ 
+ []
+
+
+Underfull \hbox (badness 1087) in paragraph at lines 166--166
+[]|\T1/phv/m/n/10 El for-mu-la-rio ex-ige el mo-ti-vo; no cam-bia stock 10 ni s
+e crea 
+ []
+
+[79
+
+] [80] [81] [82] [83]
+LaTeX Font Info:    Font shape `T1/phv/b/n' will be
+(Font)              scaled to size 11.39996pt on input line 188.
+ [84
+
+] [85
+
+] [86
+
+] [87
+
+] [88
+
+]
+
+pdfTeX warning: pdflatex (file ./evidencias-vi/Acta.pdf): PDF inclusion: found 
+PDF version <1.7>, but at most version <1.5> allowed
+<evidencias-vi/Acta.pdf, id=1123, 597.50829pt x 845.0471pt>
+File: evidencias-vi/Acta.pdf Graphic file (type pdf)
+<use evidencias-vi/Acta.pdf>
+Package pdftex.def Info: evidencias-vi/Acta.pdf  used on input line 330.
+(pdftex.def)             Requested size: 397.88094pt x 602.47134pt.
+[89
+
+ <./evidencias-vi/Acta.pdf>]
+<evidencias-vi/CP-001-caja.png, id=1170, 190.7125pt x 309.155pt>
+File: evidencias-vi/CP-001-caja.png Graphic file (type png)
+<use evidencias-vi/CP-001-caja.png>
+Package pdftex.def Info: evidencias-vi/CP-001-caja.png  used on input line 338.
+
+(pdftex.def)             Requested size: 94.78273pt x 153.6447pt.
+<evidencias-vi/CP-030-conversion.png, id=1171, 501.875pt x 389.455pt>
+File: evidencias-vi/CP-030-conversion.png Graphic file (type png)
+<use evidencias-vi/CP-030-conversion.png>
+Package pdftex.def Info: evidencias-vi/CP-030-conversion.png  used on input lin
+e 342.
+(pdftex.def)             Requested size: 197.98956pt x 153.6447pt.
+<evidencias-vi/CP-041-listo.png, id=1172, 325.215pt x 82.3075pt>
+File: evidencias-vi/CP-041-listo.png Graphic file (type png)
+<use evidencias-vi/CP-041-listo.png>
+Package pdftex.def Info: evidencias-vi/CP-041-listo.png  used on input line 345
+.
+(pdftex.def)             Requested size: 227.62204pt x 57.60982pt.
+<evidencias-vi/CP-044-costo.png, id=1173, 674.52pt x 84.315pt>
+File: evidencias-vi/CP-044-costo.png Graphic file (type png)
+<use evidencias-vi/CP-044-costo.png>
+Package pdftex.def Info: evidencias-vi/CP-044-costo.png  used on input line 347
+.
+(pdftex.def)             Requested size: 312.9803pt x 39.12242pt.
+ [90
+
+ <./evidencias-vi/CP-001-caja.png (PNG copy)> <./evidencias-vi/CP-030-conversio
+n.png (PNG copy)> <./evidencias-vi/CP-041-listo.png (PNG copy)> <./evidencias-v
+i/CP-044-costo.png (PNG copy)>]
+<evidencias-vi/CP-002.png, id=1179, 228.855pt x 331.2375pt>
+File: evidencias-vi/CP-002.png Graphic file (type png)
+<use evidencias-vi/CP-002.png>
+Package pdftex.def Info: evidencias-vi/CP-002.png  used on input line 355.
+(pdftex.def)             Requested size: 110.0866pt x 159.3356pt.
+<evidencias-vi/CP-015-medios.png, id=1180, 501.875pt x 638.385pt>
+File: evidencias-vi/CP-015-medios.png Graphic file (type png)
+<use evidencias-vi/CP-015-medios.png>
+Package pdftex.def Info: evidencias-vi/CP-015-medios.png  used on input line 35
+9.
+(pdftex.def)             Requested size: 125.26167pt x 159.3356pt.
+<evidencias-vi/CP-036-recepcion.png, id=1181, 923.45pt x 55.20625pt>
+File: evidencias-vi/CP-036-recepcion.png Graphic file (type png)
+<use evidencias-vi/CP-036-recepcion.png>
+Package pdftex.def Info: evidencias-vi/CP-036-recepcion.png  used on input line
+ 365.
+(pdftex.def)             Requested size: 407.66867pt x 24.37167pt.
+<evidencias-vi/CP-036-recibida.png, id=1182, 1188.44pt x 43.16125pt>
+File: evidencias-vi/CP-036-recibida.png Graphic file (type png)
+<use evidencias-vi/CP-036-recibida.png>
+Package pdftex.def Info: evidencias-vi/CP-036-recibida.png  used on input line 
+366.
+(pdftex.def)             Requested size: 452.96826pt x 16.45082pt.
+<evidencias-vi/CP-082-cocina.png, id=1183, 325.215pt x 103.38625pt>
+File: evidencias-vi/CP-082-cocina.png Graphic file (type png)
+<use evidencias-vi/CP-082-cocina.png>
+Package pdftex.def Info: evidencias-vi/CP-082-cocina.png  used on input line 37
+1.
+(pdftex.def)             Requested size: 217.42282pt x 69.12012pt.
+<evidencias-vi/CP-082-barra.png, id=1184, 325.215pt x 103.38625pt>
+File: evidencias-vi/CP-082-barra.png Graphic file (type png)
+<use evidencias-vi/CP-082-barra.png>
+Package pdftex.def Info: evidencias-vi/CP-082-barra.png  used on input line 372
+.
+(pdftex.def)             Requested size: 217.42282pt x 69.12012pt.
+) [91
+
+ <./evidencias-vi/CP-002.png (PNG copy)> <./evidencias-vi/CP-015-medios.png (PN
+G copy)> <./evidencias-vi/CP-036-recepcion.png (PNG copy)> <./evidencias-vi/CP-
+036-recibida.png (PNG copy)> <./evidencias-vi/CP-082-cocina.png (PNG copy)> <./
+evidencias-vi/CP-082-barra.png (PNG copy)>]
+<Ficha-observacion-VD-PILOTO.pdf, id=1189, 597.50829pt x 845.0471pt>
+File: Ficha-observacion-VD-PILOTO.pdf Graphic file (type pdf)
+<use Ficha-observacion-VD-PILOTO.pdf>
+Package pdftex.def Info: Ficha-observacion-VD-PILOTO.pdf  used on input line 11
+5.
+(pdftex.def)             Requested size: 597.50682pt x 845.04504pt.
+File: Ficha-observacion-VD-PILOTO.pdf Graphic file (type pdf)
+<use Ficha-observacion-VD-PILOTO.pdf>
+Package pdftex.def Info: Ficha-observacion-VD-PILOTO.pdf  used on input line 11
+5.
+(pdftex.def)             Requested size: 597.50682pt x 845.04504pt.
+<Ficha-observacion-VD-PILOTO.pdf, id=1192, page=1, 597.50829pt x 845.0471pt>
+File: Ficha-observacion-VD-PILOTO.pdf Graphic file (type pdf)
+<use Ficha-observacion-VD-PILOTO.pdf, page 1>
+Package pdftex.def Info: Ficha-observacion-VD-PILOTO.pdf , page1 used on input 
+line 115.
+(pdftex.def)             Requested size: 597.50682pt x 845.04504pt.
+File: Ficha-observacion-VD-PILOTO.pdf Graphic file (type pdf)
+<use Ficha-observacion-VD-PILOTO.pdf, page 1>
+Package pdftex.def Info: Ficha-observacion-VD-PILOTO.pdf , page1 used on input 
+line 115.
+(pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
+ [92
+
+]
+File: Ficha-observacion-VD-PILOTO.pdf Graphic file (type pdf)
+<use Ficha-observacion-VD-PILOTO.pdf, page 1>
+Package pdftex.def Info: Ficha-observacion-VD-PILOTO.pdf , page1 used on input 
+line 115.
+(pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
+File: Ficha-observacion-VD-PILOTO.pdf Graphic file (type pdf)
+<use Ficha-observacion-VD-PILOTO.pdf, page 1>
+Package pdftex.def Info: Ficha-observacion-VD-PILOTO.pdf , page1 used on input 
+line 115.
+(pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
+File: Ficha-observacion-VD-PILOTO.pdf Graphic file (type pdf)
+<use Ficha-observacion-VD-PILOTO.pdf, page 1>
+Package pdftex.def Info: Ficha-observacion-VD-PILOTO.pdf , page1 used on input 
+line 115.
+(pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
+ [93 <./Ficha-observacion-VD-PILOTO.pdf>]
+<Ficha-observacion-VD-PILOTO.pdf, id=1221, page=2, 597.50829pt x 845.0471pt>
+File: Ficha-observacion-VD-PILOTO.pdf Graphic file (type pdf)
+<use Ficha-observacion-VD-PILOTO.pdf, page 2>
+Package pdftex.def Info: Ficha-observacion-VD-PILOTO.pdf , page2 used on input 
+line 115.
+(pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
+File: Ficha-observacion-VD-PILOTO.pdf Graphic file (type pdf)
+<use Ficha-observacion-VD-PILOTO.pdf, page 2>
+Package pdftex.def Info: Ficha-observacion-VD-PILOTO.pdf , page2 used on input 
+line 115.
+(pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
+File: Ficha-observacion-VD-PILOTO.pdf Graphic file (type pdf)
+<use Ficha-observacion-VD-PILOTO.pdf, page 2>
+Package pdftex.def Info: Ficha-observacion-VD-PILOTO.pdf , page2 used on input 
+line 115.
+(pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
+ [94 <./Ficha-observacion-VD-PILOTO.pdf>]
+<Ficha-observacion-VD-PILOTO.pdf, id=1227, page=3, 597.50829pt x 845.0471pt>
+File: Ficha-observacion-VD-PILOTO.pdf Graphic file (type pdf)
+<use Ficha-observacion-VD-PILOTO.pdf, page 3>
+Package pdftex.def Info: Ficha-observacion-VD-PILOTO.pdf , page3 used on input 
+line 115.
+(pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
+File: Ficha-observacion-VD-PILOTO.pdf Graphic file (type pdf)
+<use Ficha-observacion-VD-PILOTO.pdf, page 3>
+Package pdftex.def Info: Ficha-observacion-VD-PILOTO.pdf , page3 used on input 
+line 115.
+(pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
+File: Ficha-observacion-VD-PILOTO.pdf Graphic file (type pdf)
+<use Ficha-observacion-VD-PILOTO.pdf, page 3>
+Package pdftex.def Info: Ficha-observacion-VD-PILOTO.pdf , page3 used on input 
+line 115.
+(pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
+ [95 <./Ficha-observacion-VD-PILOTO.pdf>]
+<Ficha-observacion-VD-PILOTO.pdf, id=1232, page=4, 597.50829pt x 845.0471pt>
+File: Ficha-observacion-VD-PILOTO.pdf Graphic file (type pdf)
+<use Ficha-observacion-VD-PILOTO.pdf, page 4>
+Package pdftex.def Info: Ficha-observacion-VD-PILOTO.pdf , page4 used on input 
+line 115.
+(pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
+File: Ficha-observacion-VD-PILOTO.pdf Graphic file (type pdf)
+<use Ficha-observacion-VD-PILOTO.pdf, page 4>
+Package pdftex.def Info: Ficha-observacion-VD-PILOTO.pdf , page4 used on input 
+line 115.
+(pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
+File: Ficha-observacion-VD-PILOTO.pdf Graphic file (type pdf)
+<use Ficha-observacion-VD-PILOTO.pdf, page 4>
+Package pdftex.def Info: Ficha-observacion-VD-PILOTO.pdf , page4 used on input 
+line 115.
+(pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
+ [96 <./Ficha-observacion-VD-PILOTO.pdf>]
+<Ficha-observacion-VD-PILOTO.pdf, id=1237, page=5, 597.50829pt x 845.0471pt>
+File: Ficha-observacion-VD-PILOTO.pdf Graphic file (type pdf)
+<use Ficha-observacion-VD-PILOTO.pdf, page 5>
+Package pdftex.def Info: Ficha-observacion-VD-PILOTO.pdf , page5 used on input 
+line 115.
+(pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
+File: Ficha-observacion-VD-PILOTO.pdf Graphic file (type pdf)
+<use Ficha-observacion-VD-PILOTO.pdf, page 5>
+Package pdftex.def Info: Ficha-observacion-VD-PILOTO.pdf , page5 used on input 
+line 115.
+(pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
+File: Ficha-observacion-VD-PILOTO.pdf Graphic file (type pdf)
+<use Ficha-observacion-VD-PILOTO.pdf, page 5>
+Package pdftex.def Info: Ficha-observacion-VD-PILOTO.pdf , page5 used on input 
+line 115.
+(pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
+ [97 <./Ficha-observacion-VD-PILOTO.pdf>]
+<Ficha-observacion-VD-PILOTO.pdf, id=1242, page=6, 597.50829pt x 845.0471pt>
+File: Ficha-observacion-VD-PILOTO.pdf Graphic file (type pdf)
+<use Ficha-observacion-VD-PILOTO.pdf, page 6>
+Package pdftex.def Info: Ficha-observacion-VD-PILOTO.pdf , page6 used on input 
+line 115.
+(pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
+File: Ficha-observacion-VD-PILOTO.pdf Graphic file (type pdf)
+<use Ficha-observacion-VD-PILOTO.pdf, page 6>
+Package pdftex.def Info: Ficha-observacion-VD-PILOTO.pdf , page6 used on input 
+line 115.
+(pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
+File: Ficha-observacion-VD-PILOTO.pdf Graphic file (type pdf)
+<use Ficha-observacion-VD-PILOTO.pdf, page 6>
+Package pdftex.def Info: Ficha-observacion-VD-PILOTO.pdf , page6 used on input 
+line 115.
+(pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
+ [98 <./Ficha-observacion-VD-PILOTO.pdf>]
+<Ficha-observacion-VD-PILOTO.pdf, id=1247, page=7, 597.50829pt x 845.0471pt>
+File: Ficha-observacion-VD-PILOTO.pdf Graphic file (type pdf)
+<use Ficha-observacion-VD-PILOTO.pdf, page 7>
+Package pdftex.def Info: Ficha-observacion-VD-PILOTO.pdf , page7 used on input 
+line 115.
+(pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
+File: Ficha-observacion-VD-PILOTO.pdf Graphic file (type pdf)
+<use Ficha-observacion-VD-PILOTO.pdf, page 7>
+Package pdftex.def Info: Ficha-observacion-VD-PILOTO.pdf , page7 used on input 
+line 115.
+(pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
+File: Ficha-observacion-VD-PILOTO.pdf Graphic file (type pdf)
+<use Ficha-observacion-VD-PILOTO.pdf, page 7>
+Package pdftex.def Info: Ficha-observacion-VD-PILOTO.pdf , page7 used on input 
+line 115.
+(pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
+ [99 <./Ficha-observacion-VD-PILOTO.pdf>]
+<Ficha-observacion-VD-PILOTO.pdf, id=1252, page=8, 597.50829pt x 845.0471pt>
+File: Ficha-observacion-VD-PILOTO.pdf Graphic file (type pdf)
+<use Ficha-observacion-VD-PILOTO.pdf, page 8>
+Package pdftex.def Info: Ficha-observacion-VD-PILOTO.pdf , page8 used on input 
+line 115.
+(pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
+File: Ficha-observacion-VD-PILOTO.pdf Graphic file (type pdf)
+<use Ficha-observacion-VD-PILOTO.pdf, page 8>
+Package pdftex.def Info: Ficha-observacion-VD-PILOTO.pdf , page8 used on input 
+line 115.
+(pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
+File: Ficha-observacion-VD-PILOTO.pdf Graphic file (type pdf)
+<use Ficha-observacion-VD-PILOTO.pdf, page 8>
+Package pdftex.def Info: Ficha-observacion-VD-PILOTO.pdf , page8 used on input 
+line 115.
+(pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
+ [100 <./Ficha-observacion-VD-PILOTO.pdf>]
+<Ficha-observacion-VD-PILOTO.pdf, id=1258, page=9, 597.50829pt x 845.0471pt>
+File: Ficha-observacion-VD-PILOTO.pdf Graphic file (type pdf)
+<use Ficha-observacion-VD-PILOTO.pdf, page 9>
+Package pdftex.def Info: Ficha-observacion-VD-PILOTO.pdf , page9 used on input 
+line 115.
+(pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
+File: Ficha-observacion-VD-PILOTO.pdf Graphic file (type pdf)
+<use Ficha-observacion-VD-PILOTO.pdf, page 9>
+Package pdftex.def Info: Ficha-observacion-VD-PILOTO.pdf , page9 used on input 
+line 115.
+(pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
+File: Ficha-observacion-VD-PILOTO.pdf Graphic file (type pdf)
+<use Ficha-observacion-VD-PILOTO.pdf, page 9>
+Package pdftex.def Info: Ficha-observacion-VD-PILOTO.pdf , page9 used on input 
+line 115.
+(pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
+ [101 <./Ficha-observacion-VD-PILOTO.pdf>]
+<Ficha-observacion-VD-PRETEST.pdf, id=1263, 597.50829pt x 845.0471pt>
 File: Ficha-observacion-VD-PRETEST.pdf Graphic file (type pdf)
 <use Ficha-observacion-VD-PRETEST.pdf>
 Package pdftex.def Info: Ficha-observacion-VD-PRETEST.pdf  used on input line 1
@@ -1371,7 +2410,7 @@ File: Ficha-observacion-VD-PRETEST.pdf Graphic file (type pdf)
 Package pdftex.def Info: Ficha-observacion-VD-PRETEST.pdf  used on input line 1
 16.
 (pdftex.def)             Requested size: 597.50682pt x 845.04504pt.
-<Ficha-observacion-VD-PRETEST.pdf, id=629, page=1, 597.50829pt x 845.0471pt>
+<Ficha-observacion-VD-PRETEST.pdf, id=1266, page=1, 597.50829pt x 845.0471pt>
 File: Ficha-observacion-VD-PRETEST.pdf Graphic file (type pdf)
 <use Ficha-observacion-VD-PRETEST.pdf, page 1>
 Package pdftex.def Info: Ficha-observacion-VD-PRETEST.pdf , page1 used on input
@@ -1382,10 +2421,6 @@ File: Ficha-observacion-VD-PRETEST.pdf Graphic file (type pdf)
 Package pdftex.def Info: Ficha-observacion-VD-PRETEST.pdf , page1 used on input
  line 116.
 (pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
- [31
-
-
-]
 File: Ficha-observacion-VD-PRETEST.pdf Graphic file (type pdf)
 <use Ficha-observacion-VD-PRETEST.pdf, page 1>
 Package pdftex.def Info: Ficha-observacion-VD-PRETEST.pdf , page1 used on input
@@ -1401,8 +2436,8 @@ File: Ficha-observacion-VD-PRETEST.pdf Graphic file (type pdf)
 Package pdftex.def Info: Ficha-observacion-VD-PRETEST.pdf , page1 used on input
  line 116.
 (pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
- [32 <./Ficha-observacion-VD-PRETEST.pdf>]
-<Ficha-observacion-VD-PRETEST.pdf, id=658, page=2, 597.50829pt x 845.0471pt>
+ [102 <./Ficha-observacion-VD-PRETEST.pdf>]
+<Ficha-observacion-VD-PRETEST.pdf, id=1284, page=2, 597.50829pt x 845.0471pt>
 File: Ficha-observacion-VD-PRETEST.pdf Graphic file (type pdf)
 <use Ficha-observacion-VD-PRETEST.pdf, page 2>
 Package pdftex.def Info: Ficha-observacion-VD-PRETEST.pdf , page2 used on input
@@ -1418,9 +2453,8 @@ File: Ficha-observacion-VD-PRETEST.pdf Graphic file (type pdf)
 Package pdftex.def Info: Ficha-observacion-VD-PRETEST.pdf , page2 used on input
  line 116.
 (pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
-
-[33 <./Ficha-observacion-VD-PRETEST.pdf>]
-<Ficha-observacion-VD-PRETEST.pdf, id=663, page=3, 597.50829pt x 845.0471pt>
+ [103 <./Ficha-observacion-VD-PRETEST.pdf>]
+<Ficha-observacion-VD-PRETEST.pdf, id=1289, page=3, 597.50829pt x 845.0471pt>
 File: Ficha-observacion-VD-PRETEST.pdf Graphic file (type pdf)
 <use Ficha-observacion-VD-PRETEST.pdf, page 3>
 Package pdftex.def Info: Ficha-observacion-VD-PRETEST.pdf , page3 used on input
@@ -1436,8 +2470,8 @@ File: Ficha-observacion-VD-PRETEST.pdf Graphic file (type pdf)
 Package pdftex.def Info: Ficha-observacion-VD-PRETEST.pdf , page3 used on input
  line 116.
 (pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
- [34 <./Ficha-observacion-VD-PRETEST.pdf>]
-<Ficha-observacion-VD-PRETEST.pdf, id=669, page=4, 597.50829pt x 845.0471pt>
+ [104 <./Ficha-observacion-VD-PRETEST.pdf>]
+<Ficha-observacion-VD-PRETEST.pdf, id=1294, page=4, 597.50829pt x 845.0471pt>
 File: Ficha-observacion-VD-PRETEST.pdf Graphic file (type pdf)
 <use Ficha-observacion-VD-PRETEST.pdf, page 4>
 Package pdftex.def Info: Ficha-observacion-VD-PRETEST.pdf , page4 used on input
@@ -1453,8 +2487,8 @@ File: Ficha-observacion-VD-PRETEST.pdf Graphic file (type pdf)
 Package pdftex.def Info: Ficha-observacion-VD-PRETEST.pdf , page4 used on input
  line 116.
 (pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
- [35 <./Ficha-observacion-VD-PRETEST.pdf>]
-<Ficha-observacion-VD-PRETEST.pdf, id=674, page=5, 597.50829pt x 845.0471pt>
+ [105 <./Ficha-observacion-VD-PRETEST.pdf>]
+<Ficha-observacion-VD-PRETEST.pdf, id=1299, page=5, 597.50829pt x 845.0471pt>
 File: Ficha-observacion-VD-PRETEST.pdf Graphic file (type pdf)
 <use Ficha-observacion-VD-PRETEST.pdf, page 5>
 Package pdftex.def Info: Ficha-observacion-VD-PRETEST.pdf , page5 used on input
@@ -1470,8 +2504,8 @@ File: Ficha-observacion-VD-PRETEST.pdf Graphic file (type pdf)
 Package pdftex.def Info: Ficha-observacion-VD-PRETEST.pdf , page5 used on input
  line 116.
 (pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
- [36 <./Ficha-observacion-VD-PRETEST.pdf>]
-<Ficha-observacion-VD-POSTEST.pdf, id=679, 597.50829pt x 845.0471pt>
+ [106 <./Ficha-observacion-VD-PRETEST.pdf>]
+<Ficha-observacion-VD-POSTEST.pdf, id=1305, 597.50829pt x 845.0471pt>
 File: Ficha-observacion-VD-POSTEST.pdf Graphic file (type pdf)
 <use Ficha-observacion-VD-POSTEST.pdf>
 Package pdftex.def Info: Ficha-observacion-VD-POSTEST.pdf  used on input line 1
@@ -1482,7 +2516,7 @@ File: Ficha-observacion-VD-POSTEST.pdf Graphic file (type pdf)
 Package pdftex.def Info: Ficha-observacion-VD-POSTEST.pdf  used on input line 1
 17.
 (pdftex.def)             Requested size: 597.50682pt x 845.04504pt.
-<Ficha-observacion-VD-POSTEST.pdf, id=682, page=1, 597.50829pt x 845.0471pt>
+<Ficha-observacion-VD-POSTEST.pdf, id=1308, page=1, 597.50829pt x 845.0471pt>
 File: Ficha-observacion-VD-POSTEST.pdf Graphic file (type pdf)
 <use Ficha-observacion-VD-POSTEST.pdf, page 1>
 Package pdftex.def Info: Ficha-observacion-VD-POSTEST.pdf , page1 used on input
@@ -1508,8 +2542,9 @@ File: Ficha-observacion-VD-POSTEST.pdf Graphic file (type pdf)
 Package pdftex.def Info: Ficha-observacion-VD-POSTEST.pdf , page1 used on input
  line 117.
 (pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
- [37 <./Ficha-observacion-VD-POSTEST.pdf>]
-<Ficha-observacion-VD-POSTEST.pdf, id=700, page=2, 597.50829pt x 845.0471pt>
+
+[107 <./Ficha-observacion-VD-POSTEST.pdf>]
+<Ficha-observacion-VD-POSTEST.pdf, id=1326, page=2, 597.50829pt x 845.0471pt>
 File: Ficha-observacion-VD-POSTEST.pdf Graphic file (type pdf)
 <use Ficha-observacion-VD-POSTEST.pdf, page 2>
 Package pdftex.def Info: Ficha-observacion-VD-POSTEST.pdf , page2 used on input
@@ -1525,8 +2560,8 @@ File: Ficha-observacion-VD-POSTEST.pdf Graphic file (type pdf)
 Package pdftex.def Info: Ficha-observacion-VD-POSTEST.pdf , page2 used on input
  line 117.
 (pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
- [38 <./Ficha-observacion-VD-POSTEST.pdf>]
-<Ficha-observacion-VD-POSTEST.pdf, id=705, page=3, 597.50829pt x 845.0471pt>
+ [108 <./Ficha-observacion-VD-POSTEST.pdf>]
+<Ficha-observacion-VD-POSTEST.pdf, id=1331, page=3, 597.50829pt x 845.0471pt>
 File: Ficha-observacion-VD-POSTEST.pdf Graphic file (type pdf)
 <use Ficha-observacion-VD-POSTEST.pdf, page 3>
 Package pdftex.def Info: Ficha-observacion-VD-POSTEST.pdf , page3 used on input
@@ -1542,8 +2577,8 @@ File: Ficha-observacion-VD-POSTEST.pdf Graphic file (type pdf)
 Package pdftex.def Info: Ficha-observacion-VD-POSTEST.pdf , page3 used on input
  line 117.
 (pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
- [39 <./Ficha-observacion-VD-POSTEST.pdf>]
-<Ficha-observacion-VD-POSTEST.pdf, id=710, page=4, 597.50829pt x 845.0471pt>
+ [109 <./Ficha-observacion-VD-POSTEST.pdf>]
+<Ficha-observacion-VD-POSTEST.pdf, id=1336, page=4, 597.50829pt x 845.0471pt>
 File: Ficha-observacion-VD-POSTEST.pdf Graphic file (type pdf)
 <use Ficha-observacion-VD-POSTEST.pdf, page 4>
 Package pdftex.def Info: Ficha-observacion-VD-POSTEST.pdf , page4 used on input
@@ -1559,8 +2594,8 @@ File: Ficha-observacion-VD-POSTEST.pdf Graphic file (type pdf)
 Package pdftex.def Info: Ficha-observacion-VD-POSTEST.pdf , page4 used on input
  line 117.
 (pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
- [40 <./Ficha-observacion-VD-POSTEST.pdf>]
-<Ficha-observacion-VD-POSTEST.pdf, id=716, page=5, 597.50829pt x 845.0471pt>
+ [110 <./Ficha-observacion-VD-POSTEST.pdf>]
+<Ficha-observacion-VD-POSTEST.pdf, id=1341, page=5, 597.50829pt x 845.0471pt>
 File: Ficha-observacion-VD-POSTEST.pdf Graphic file (type pdf)
 <use Ficha-observacion-VD-POSTEST.pdf, page 5>
 Package pdftex.def Info: Ficha-observacion-VD-POSTEST.pdf , page5 used on input
@@ -1576,40 +2611,43 @@ File: Ficha-observacion-VD-POSTEST.pdf Graphic file (type pdf)
 Package pdftex.def Info: Ficha-observacion-VD-POSTEST.pdf , page5 used on input
  line 117.
 (pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
- [41 <./Ficha-observacion-VD-POSTEST.pdf>])
+ [111 <./Ficha-observacion-VD-POSTEST.pdf>])
 (./Informe-de-tesis.aux
 LaTeX Info: Redefining \sptext on input line 23.
 LaTeX Info: Redefining \. on input line 23.
 LaTeX Info: Redefining \% on input line 23.
 )
 Package rerunfilecheck Info: File `Informe-de-tesis.out' has not changed.
-(rerunfilecheck)             Checksum: 76EFCFEE50B315A0C78B91E30DEA7E4B;11251.
+(rerunfilecheck)             Checksum: 661A078B4300A657913B82159F3EB016;14860.
 Package logreq Info: Writing requests to 'Informe-de-tesis.run.xml'.
 \openout1 = `Informe-de-tesis.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 27222 strings out of 477950
- 462262 string characters out of 5838504
- 1874388 words of memory out of 6000000
- 46816 multiletter control sequences out of 15000+600000
- 609092 words of font info for 158 fonts, out of 8000000 for 9000
+ 38178 strings out of 477950
+ 707065 string characters out of 5838504
+ 1961388 words of memory out of 6000000
+ 57312 multiletter control sequences out of 15000+600000
+ 635662 words of font info for 178 fonts, out of 8000000 for 9000
  34 hyphenation exceptions out of 8191
- 75i,17n,117p,794b,2366s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 84i,17n,117p,1161b,2366s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texlive/texmf-dist/fonts/type1/public/newtx/NewTXMI.pfb></usr/sha
 re/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb></usr/shar
-e/texlive/texmf-dist/fonts/type1/public/txfonts/t1xtt.pfb></usr/share/texlive/t
-exmf-dist/fonts/type1/public/newtx/txmiaX.pfb></usr/share/texlive/texmf-dist/fo
-nts/type1/public/newtx/txsys.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw
-/helvetic/uhvb8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/helvetic/uh
-vr8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/newtx/ztmb.pfb></usr
-/share/texlive/texmf-dist/fonts/type1/public/newtx/ztmbi.pfb></usr/share/texliv
-e/texmf-dist/fonts/type1/public/newtx/ztmr.pfb></usr/share/texlive/texmf-dist/f
-onts/type1/public/newtx/ztmri.pfb>
-Output written on Informe-de-tesis.pdf (50 pages, 709601 bytes).
+e/texlive/texmf-dist/fonts/type1/public/tex-gyre/qhvb.pfb></usr/share/texlive/t
+exmf-dist/fonts/type1/public/tex-gyre/qtmr.pfb></usr/share/texlive/texmf-dist/f
+onts/type1/public/tex-gyre/qtmri.pfb></usr/share/texlive/texmf-dist/fonts/type1
+/public/txfonts/t1xtt.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/new
+tx/txexs.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/newtx/txmiaX.pfb
+></usr/share/texlive/texmf-dist/fonts/type1/public/newtx/txsys.pfb></usr/share/
+texlive/texmf-dist/fonts/type1/urw/helvetic/uhvb8a.pfb></usr/share/texlive/texm
+f-dist/fonts/type1/urw/helvetic/uhvr8a.pfb></usr/share/texlive/texmf-dist/fonts
+/type1/public/newtx/ztmb.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/
+newtx/ztmbi.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/newtx/ztmr.pf
+b></usr/share/texlive/texmf-dist/fonts/type1/public/newtx/ztmri.pfb>
+Output written on Informe-de-tesis.pdf (120 pages, 7844652 bytes).
 PDF statistics:
- 806 PDF objects out of 1000 (max. 8388607)
- 695 compressed objects within 7 object streams
- 173 named destinations out of 1000 (max. 500000)
- 646 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 1484 PDF objects out of 1728 (max. 8388607)
+ 1213 compressed objects within 13 object streams
+ 348 named destinations out of 1000 (max. 500000)
+ 1028 words of extra memory for PDF output out of 10000 (max. 10000000)
 

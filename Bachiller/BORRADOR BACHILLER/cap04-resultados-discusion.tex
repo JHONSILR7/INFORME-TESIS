@@ -1,0 +1,999 @@
+%══════════════════════════════════════════════════════════════════════════════
+%  CAPÍTULO IV: RESULTADOS Y DISCUSIÓN
+%══════════════════════════════════════════════════════════════════════════════
+\chapter{RESULTADOS Y DISCUSIÓN}
+
+\section{Análisis y diseño}
+
+Esta sección presenta los productos concretos generados durante la fase de Elaboración de RUP: la especificación de requerimientos, los diagramas UML de casos de uso y de clases, la arquitectura del sistema y los prototipos de interfaz validados con el gerente general de Fusión San Roque.
+
+\subsection{Actores del sistema}
+
+Los actores del sistema ERP de Fusión San Roque son el Administrador, el Almacenero, el Cajero, el Mesero, el personal de Cocina, el Barrista, el Repartidor y el Cliente externo. La Tabla \ref{tab:actores} describe los actores identificados y sus responsabilidades principales en el sistema.
+
+\begin{table}[H]
+\caption{Actores del sistema ERP Fusión San Roque}
+\label{tab:actores}
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{>{\bfseries}p{2.6cm}>{\raggedright\arraybackslash}p{3cm} J}
+\hline
+\multicolumn{3}{p{\textwidth}}{\centering\textbf{ACTORES DEL SISTEMA}} \\
+\hline
+\textbf{Actor} & \textbf{Tipo} & \textbf{Descripción} \\
+\hline
+Administrador & Primario interno & Gestiona usuarios, sedes, pisos, mesas, productos, categorías, insumos, proveedores, parámetros globales del sistema y consulta reportes consolidados de todas las sedes. \\ \hline
+Almacenero & Primario interno & Administra el inventario de su sede, registra entradas, salidas, mermas, traspasos y compras directas; gestiona el kardex digital y las solicitudes de inventario. \\ \hline
+Cajero & Primario interno & Atiende ventas presenciales, procesa pagos con múltiples formas de pago, abre y cierra sesiones de caja, emite comprobantes electrónicos y gestiona pedidos personalizados. \\ \hline
+Mesero & Primario interno & Toma pedidos en mesa, gestiona el estado de las mesas, consulta el menú, confirma la atención y deriva el cobro al cajero. \\ \hline
+Cocina & Primario interno & Consulta y gestiona comandas de cocina, inicia y actualiza el estado de preparación de los pedidos, registra consumo de insumos y gestiona órdenes de producción. \\ \hline
+Barrista & Primario interno & Consulta y gestiona comandas de barra, prepara bebidas, registra mermas y gestiona órdenes de producción de la línea de barra. \\ \hline
+Cliente & Primario externo & Escanea el código QR de la mesa, consulta el menú digital, selecciona y personaliza productos, y envía el pedido desde su dispositivo móvil. \\ \hline
+Repartidor & Primario interno & Traslada productos e insumos entre las distintas sedes de la empresa; envía su ubicación en tiempo real para el rastreo y consulta productos y sedes del sistema. \\ \hline
+\end{tabularx}
+\normalsize
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.45}
+\end{table}
+\notaTabla{Elaboración propia basada en los diagramas de casos de uso del sistema.}
+
+\subsection{Matriz de trazabilidad: actores, casos de uso y requerimientos funcionales}
+
+La siguiente tabla presenta la trazabilidad de los actores, los casos de uso asociados y los requerimientos funcionales correspondientes.
+
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{longtable}{
+>{\bfseries\arraybackslash}p{2.5cm} >{\raggedright\arraybackslash}p{3.0cm} >{\raggedright\arraybackslash}p{3.7cm} >{\raggedright\arraybackslash}p{\dimexpr\textwidth-2.5cm-3.0cm-3.7cm-8\tabcolsep\relax}
+}
+\caption{Matriz de trazabilidad actores, casos de uso y requerimientos funcionales}
+\label{tab:trazabilidad}\\
+\hline
+\multicolumn{4}{p{\textwidth}}{\centering\textbf{MATRIZ DE TRAZABILIDAD ACTORES - CASOS DE USO - REQUERIMIENTOS}} \\
+\hline
+\textbf{Actor} & \textbf{Caso de uso} & \textbf{Descripción del caso de uso} & \textbf{Requerimientos funcionales} \\
+\hline
+\endfirsthead
+\hline
+\textbf{Actor} & \textbf{Caso de uso} & \textbf{Descripción del caso de uso} & \textbf{Requerimientos funcionales} \\
+\hline
+\endhead
+\hline
+\multicolumn{4}{r}{\textit{Continúa en la siguiente página}} \\
+\endfoot
+\hline
+\endlastfoot
+Administrador & Gestionar sedes & Registrar, editar y desactivar sedes del sistema. & RF-AD-01 \\ \hline
+Administrador & Gestionar pisos y mesas & Registrar, editar y eliminar pisos y mesas por sede. & RF-AD-02, RF-AD-03 \\ \hline
+Administrador & Gestionar productos e insumos & Registrar, editar y activar/desactivar productos e insumos. & RF-AD-04 a RF-AD-07 \\ \hline
+Administrador & Gestionar usuarios y empleados & Registrar, editar y desactivar usuarios del sistema y empleados. & RF-AD-08, RF-AD-09 \\ \hline
+Administrador & Gestionar compras y proveedores & Registrar y editar órdenes de compra, proveedores y recetas. & RF-AD-10, RF-AD-12 a RF-AD-14 \\ \hline
+Administrador & Gestionar caja y bóveda & Registrar puntos de caja y movimientos de bóveda. & RF-AD-11, RF-AD-15 \\ \hline
+Administrador & Configurar parámetros y reportes & Configurar parámetros del sistema y consultar reportes consolidados. & RF-AD-16 a RF-AD-21 \\ \hline
+Almacenero & Gestionar inventario & Registrar entradas, salidas, mermas y traspasos de productos. & RF-AL-01 a RF-AL-08 \\ \hline
+Almacenero & Gestionar kardex & Consultar el historial de movimientos del kardex digital. & RF-AL-09, RF-AL-10 \\ \hline
+Almacenero & Gestionar producción & Registrar órdenes de producción y consumo de insumos. & RF-AL-11, RF-AL-12 \\ \hline
+Almacenero & Gestionar compras y solicitudes & Registrar compras directas y atender solicitudes de inventario. & RF-AL-13 a RF-AL-15 \\ \hline
+Cajero & Atender pedidos y caja & Gestionar pedidos en mesa, abrir/cerrar caja y procesar pagos. & RF-CA-01 a RF-CA-13 \\ \hline
+Cajero & Facturar y reportar & Emitir comprobantes electrónicos y consultar reportes de caja. & RF-CA-14 a RF-CA-19 \\ \hline
+Mesero & Gestionar mesas y pedidos & Tomar pedidos en mesa, gestionar comandas y transferir mesas. & RF-ME-01 a RF-ME-10 \\ \hline
+Mesero & Consultar productos y menú & Consultar el catálogo de productos y notificar novedades. & RF-ME-11 a RF-ME-14 \\ \hline
+Cocina & Gestionar comandas de cocina & Consultar y gestionar comandas, preparar platos y registrar consumo. & RF-CO-01 a RF-CO-13 \\ \hline
+Barrista & Gestionar comandas de barra & Consultar y gestionar comandas de barra y registrar mermas. & RF-BA-01 a RF-BA-13 \\ \hline
+Cliente & Escanear QR y hacer pedido & Escanear código QR, consultar menú y enviar pedido. & RF-CL-01 a RF-CL-05 \\ \hline
+Repartidor & Trasladar productos & Trasladar productos entre sedes y enviar ubicación en tiempo real. & RF-RE-01 a RF-RE-05 \\ \hline
+\end{longtable}
+\normalsize
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.45}
+\notaTabla{Elaboración propia a partir de los diagramas de casos de uso y la especificación de requerimientos funcionales.}
+
+\subsection{Especificación de requerimientos funcionales}
+
+Los requerimientos funcionales se extrajeron directamente de los diagramas de casos de uso de cada actor y fueron validados con los \textit{stakeholders} de la empresa. A continuación se presentan organizados por rol, con su código, descripción y prioridad.
+
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.15}
+%══════════════════════════════════════════════════════════════════
+%  ADMINISTRADOR
+%══════════════════════════════════════════════════════════════════
+\begin{longtable}{
+>{\bfseries}p{2.2cm} >{\raggedright\arraybackslash}p{\dimexpr\textwidth-2.2cm-2cm-4\arrayrulewidth-6\tabcolsep\relax} >{\centering\arraybackslash}p{2cm}
+}
+\caption{Requerimientos funcionales del actor Administrador}
+\label{tab:rf_ad}\\
+\hline
+\multicolumn{3}{p{\textwidth}}{\centering\textbf{ADMINISTRADOR}} \\
+\hline
+\textbf{Código} & \textbf{Descripción} & \textbf{Prioridad} \\
+\hline
+\endfirsthead
+
+\hline
+\textbf{Código} & \textbf{Descripción} & \textbf{Prioridad} \\
+\hline
+\endhead
+
+\hline
+\multicolumn{3}{r}{\textit{Continúa en la siguiente página}} \\
+\endfoot
+
+\hline
+\endlastfoot
+RF-AD-01 & Gestionar sedes: registrar, editar y desactivar sedes del sistema. & Alta \\ \hline
+RF-AD-02 & Gestionar pisos: registrar, editar y eliminar pisos por sede. & Alta \\ \hline
+RF-AD-03 & Gestionar mesas: registrar, editar, eliminar y configurar mesas por piso y sede. & Alta \\ \hline
+RF-AD-04 & Gestionar categorías de producto: registrar, editar y eliminar categorías con línea de producción asociada. & Alta \\ \hline
+RF-AD-05 & Gestionar categorías de insumo: registrar, editar y eliminar categorías para insumos. & Alta \\ \hline
+RF-AD-06 & Gestionar productos: registrar, editar, activar/desactivar productos, asignar presentaciones de despacho y vincular productos a sedes. & Alta \\ \hline
+RF-AD-07 & Gestionar insumos: registrar, editar y eliminar insumos con unidad de medida y categoría. & Alta \\ \hline
+RF-AD-08 & Gestionar usuarios del sistema: registrar, editar, desactivar usuarios y asignar roles por sede. & Alta \\ \hline
+RF-AD-09 & Gestionar empleados: registrar, editar y consultar empleados con datos personales. & Alta \\ \hline
+RF-AD-10 & Gestionar proveedores: registrar, editar y eliminar proveedores con RUC y datos de contacto. & Media \\ \hline
+RF-AD-11 & Gestionar cajas: registrar, editar, eliminar y listar puntos de caja por sede. & Alta \\ \hline
+RF-AD-12 & Gestionar series de comprobantes: registrar y editar series de numeración para boletas, facturas y notas de crédito por sede. & Alta \\ \hline
+RF-AD-13 & Gestionar recetas: definir insumos y cantidades necesarias para producir cada producto. & Alta \\ \hline
+RF-AD-14 & Gestionar órdenes de compra: registrar, editar, eliminar y consultar órdenes de compra a proveedores. & Media \\ \hline
+RF-AD-15 & Gestionar bóveda: registrar ingresos y egresos de la bóveda principal y consultar movimientos. & Alta \\ \hline
+RF-AD-16 & Configurar parámetros del sistema: parámetros generales, impresoras y formatos de comprobantes por sede. & Alta \\ \hline
+RF-AD-17 & Consultar reportes consolidados: ventas por sede y período, rotación de inventario, producción diaria y resumen de caja. & Alta \\ \hline
+RF-AD-18 & Consultar reporte de pedidos: estadísticas generales de pedidos, productos más vendidos y totales por sede. & Media \\ \hline
+RF-AD-19 & Gestionar notificaciones: ver listado de notificaciones del sistema y marcar como leídas. & Media \\ \hline
+RF-AD-20 & Subir imágenes: cargar imágenes al sistema para productos, logos y referencias mediante Cloudinary. & Media \\ \hline
+RF-AD-21 & Ver ubicación de repartidores: consultar ubicación en tiempo real e historial de repartidores. & Baja \\ \hline
+\end{longtable}
+
+\vspace{6pt}
+
+%══════════════════════════════════════════════════════════════════
+%  ALMACENERO
+%══════════════════════════════════════════════════════════════════
+\begin{longtable}{
+>{\bfseries}p{2.2cm} >{\raggedright\arraybackslash}p{\dimexpr\textwidth-2.2cm-2cm-4\arrayrulewidth-6\tabcolsep\relax} >{\centering\arraybackslash}p{2cm}
+}
+\caption{Requerimientos funcionales del actor Almacenero}
+\label{tab:rf_al}\\
+\hline
+\multicolumn{3}{p{\textwidth}}{\centering\textbf{ALMACENERO}} \\
+\hline
+\textbf{Código} & \textbf{Descripción} & \textbf{Prioridad} \\
+\hline
+\endfirsthead
+
+\hline
+\textbf{Código} & \textbf{Descripción} & \textbf{Prioridad} \\
+\hline
+\endhead
+
+\hline
+\multicolumn{3}{r}{\textit{Continúa en la siguiente página}} \\
+\endfoot
+
+\hline
+\endlastfoot
+RF-AL-01 & Crear inventario: registrar un producto o insumo en el inventario de su sede con stock inicial. & Alta \\ \hline
+RF-AL-02 & Editar inventario: actualizar stock, precios y otros datos del inventario de su sede. & Alta \\ \hline
+RF-AL-03 & Listar inventario: consultar el inventario con filtros por sede, nombre, tipo y alerta de stock mínimo. & Alta \\ \hline
+RF-AL-04 & Ver detalle de inventario: consultar información completa de un ítem de inventario por ID. & Alta \\ \hline
+RF-AL-05 & Porcionar inventario: dividir una unidad de inventario en porciones más pequeñas. & Media \\ \hline
+RF-AL-06 & Registrar entrada de productos: ingresar productos al inventario generando movimiento en el kardex. & Alta \\ \hline
+RF-AL-07 & Registrar salida de productos: egresar productos del inventario generando movimiento en el kardex. & Alta \\ \hline
+RF-AL-08 & Ver movimientos de kardex: consultar historial con filtros por sede, fechas y tipo de movimiento. & Alta \\ \hline
+RF-AL-09 & Registrar merma de insumo: reportar pérdida de insumo especificando cantidad y motivo. & Alta \\ \hline
+RF-AL-10 & Registrar merma de receta completa: reportar pérdida de producto terminado descontando insumos automáticamente. & Alta \\ \hline
+RF-AL-11 & Registrar traspaso entre sedes: enviar productos de su sede a otra, generando doble asiento en kardex. & Alta \\ \hline
+RF-AL-12 & Registrar compra directa: ingresar compra de insumo con proveedor, costo y comprobante, actualizando inventario y kardex. & Alta \\ \hline
+RF-AL-13 & Gestionar órdenes de producción: crear órdenes y cambiar su estado a COMPLETADO. & Alta \\ \hline
+RF-AL-14 & Gestionar solicitudes de inventario: ver solicitudes pendientes de cajeros, aprobar o rechazar y generar órdenes de producción. & Alta \\ \hline
+RF-AL-15 & Recibir notificaciones: alertas de stock bajo, nuevas solicitudes y cambios en órdenes de producción. & Media \\ \hline
+\end{longtable}
+
+\vspace{6pt}
+
+%══════════════════════════════════════════════════════════════════
+%  CAJERO
+%══════════════════════════════════════════════════════════════════
+\begin{longtable}{
+>{\bfseries}p{2.2cm} >{\raggedright\arraybackslash}p{\dimexpr\textwidth-2.2cm-2cm-4\arrayrulewidth-6\tabcolsep\relax} >{\centering\arraybackslash}p{2cm}
+}
+\caption{Requerimientos funcionales del actor Cajero}
+\label{tab:rf_ca}\\
+\hline
+\multicolumn{3}{p{\textwidth}}{\centering\textbf{CAJERO}} \\
+\hline
+\textbf{Código} & \textbf{Descripción} & \textbf{Prioridad} \\
+\hline
+\endfirsthead
+
+\hline
+\textbf{Código} & \textbf{Descripción} & \textbf{Prioridad} \\
+\hline
+\endhead
+
+\hline
+\multicolumn{3}{r}{\textit{Continúa en la siguiente página}} \\
+\endfoot
+
+\hline
+\endlastfoot
+RF-CA-01 & Crear pedido: registrar pedido seleccionando productos, cantidades, mesa y tipo de entrega. & Alta \\ \hline
+RF-CA-02 & Editar pedido: modificar productos y cantidades de un pedido en estado PENDIENTE o CONFIRMADO. & Alta \\ \hline
+RF-CA-03 & Cambiar estado del pedido: actualizar el estado del pedido en el flujo PENDIENTE-PAGADO o ANULAR. & Alta \\ \hline
+RF-CA-04 & Ver comandas por área: consultar detalles de pedidos agrupados por COCINA, BARRA y VITRINA. & Alta \\ \hline
+RF-CA-05 & Cambiar estado de detalle: marcar productos individuales como EN\_PREPARACION, LISTO, ENTREGADO o SIN\_STOCK. & Alta \\ \hline
+RF-CA-06 & Listar pedidos: obtener todos los pedidos registrados en su sede. & Alta \\ \hline
+RF-CA-07 & Transferir pedidos entre mesas: mover pedidos de una mesa origen a una mesa destino. & Media \\ \hline
+RF-CA-08 & Gestionar pedidos personalizados: crear, editar y enviar a producción pedidos especiales con imágenes de referencia. & Alta \\ \hline
+RF-CA-09 & Abrir sesión de caja: iniciar jornada registrando monto inicial en efectivo. & Alta \\ \hline
+RF-CA-10 & Cerrar sesión de caja: finalizar jornada registrando monto final; el sistema calcula diferencias. & Alta \\ \hline
+RF-CA-11 & Consultar movimientos de caja: ver movimientos de la sesión activa con filtros. & Alta \\ \hline
+RF-CA-12 & Ver totales por método de pago: consultar resumen de ingresos agrupados por EFECTIVO, YAPE, PLIN, TARJETA y CREDITO. & Alta \\ \hline
+RF-CA-13 & Gestionar clientes: registrar cliente rápido, buscar por ID o documento, editar datos. & Alta \\ \hline
+RF-CA-14 & Consultar inventario: ver stock disponible de productos e insumos en su sede. & Media \\ \hline
+RF-CA-15 & Consultar productos: ver catálogo de productos con precios y descripciones. & Media \\ \hline
+RF-CA-16 & Consultar mesas: ver mapa de mesas por piso y liberar mesas. & Media \\ \hline
+RF-CA-17 & Emitir comprobante electrónico: generar boleta o factura con envío a SUNAT y recepción de CDR. & Alta \\ \hline
+RF-CA-18 & Gestionar solicitudes de inventario: crear solicitudes de productos para producción. & Media \\ \hline
+RF-CA-19 & Recibir notificaciones: alertas de pedidos listos, cambios de estado y nuevas solicitudes. & Media \\ \hline
+\end{longtable}
+
+\vspace{6pt}
+
+%══════════════════════════════════════════════════════════════════
+%  MESERO
+%══════════════════════════════════════════════════════════════════
+\begin{longtable}{
+>{\bfseries}p{2.2cm} >{\raggedright\arraybackslash}p{\dimexpr\textwidth-2.2cm-2cm-4\arrayrulewidth-6\tabcolsep\relax} >{\centering\arraybackslash}p{2cm}
+}
+\caption{Requerimientos funcionales del actor Mesero}
+\label{tab:rf_me}\\
+\hline
+\multicolumn{3}{p{\textwidth}}{\centering\textbf{MESERO}} \\
+\hline
+\textbf{Código} & \textbf{Descripción} & \textbf{Prioridad} \\
+\hline
+\endfirsthead
+
+\hline
+\textbf{Código} & \textbf{Descripción} & \textbf{Prioridad} \\
+\hline
+\endhead
+
+\hline
+\multicolumn{3}{r}{\textit{Continúa en la siguiente página}} \\
+\endfoot
+
+\hline
+\endlastfoot
+RF-ME-01 & Tomar pedido en mesa: registrar pedido seleccionando productos del menú, asociado a mesa y mesero. & Alta \\ \hline
+RF-ME-02 & Editar pedido de mesa: agregar o quitar productos de un pedido en estado PENDIENTE o CONFIRMADO. & Alta \\ \hline
+RF-ME-03 & Confirmar pedido: cambiar estado a CONFIRMADO para enviar a cocina/barra, o a ENTREGADO cuando se sirve. & Alta \\ \hline
+RF-ME-04 & Ver comandas por área: consultar detalles de pedidos agrupados por COCINA y BARRA. & Alta \\ \hline
+RF-ME-05 & Marcar productos como ENTREGADO: actualizar estado de productos individuales cuando se sirven al cliente. & Alta \\ \hline
+RF-ME-06 & Listar pedidos: ver todos los pedidos de su sede. & Alta \\ \hline
+RF-ME-07 & Ver pedido por mesa: consultar los pedidos activos de una mesa específica. & Alta \\ \hline
+RF-ME-08 & Transferir pedidos entre mesas: mover pedidos de una mesa a otra cuando el cliente se cambia. & Media \\ \hline
+RF-ME-09 & Ver mapa de mesas: consultar el estado (LIBRE, OCUPADA, RESERVADA) de todas las mesas del salón. & Alta \\ \hline
+RF-ME-10 & Unir mesas: agrupar dos o más mesas para atender grupos grandes. & Media \\ \hline
+RF-ME-11 & Separar mesas: desagrupar mesas que estaban unidas. & Media \\ \hline
+RF-ME-12 & Liberar mesa: marcar mesa como disponible después de que el cliente se retira. & Alta \\ \hline
+RF-ME-13 & Consultar productos y menú: ver catálogo completo con precios, descripción e imágenes. & Alta \\ \hline
+RF-ME-14 & Recibir notificaciones: alertas de nuevos pedidos QR, pedidos listos para servir y cambios en pedidos. & Alta \\ \hline
+\end{longtable}
+
+\vspace{6pt}
+
+%══════════════════════════════════════════════════════════════════
+%  COCINA
+%══════════════════════════════════════════════════════════════════
+\begin{longtable}{
+>{\bfseries}p{2.2cm} >{\raggedright\arraybackslash}p{\dimexpr\textwidth-2.2cm-2cm-4\arrayrulewidth-6\tabcolsep\relax} >{\centering\arraybackslash}p{2cm}
+}
+\caption{Requerimientos funcionales del actor Cocina}
+\label{tab:rf_co}\\
+\hline
+\multicolumn{3}{p{\textwidth}}{\centering\textbf{COCINA}} \\
+\hline
+\textbf{Código} & \textbf{Descripción} & \textbf{Prioridad} \\
+\hline
+\endfirsthead
+
+\hline
+\textbf{Código} & \textbf{Descripción} & \textbf{Prioridad} \\
+\hline
+\endhead
+
+\hline
+\multicolumn{3}{r}{\textit{Continúa en la siguiente página}} \\
+\endfoot
+
+\hline
+\endlastfoot
+RF-CO-01 & Ver comandas pendientes: consultar en tiempo real los pedidos de cocina pendientes con tiempo transcurrido. & Alta \\ \hline
+RF-CO-02 & Ver detalle de comanda: consultar productos, cantidades, observaciones y número de mesa. & Alta \\ \hline
+RF-CO-03 & Iniciar preparación: marcar un plato como EN\_PREPARACION. & Alta \\ \hline
+RF-CO-04 & Marcar plato como LISTO: indicar que el plato está terminado; el sistema notifica al mesero. & Alta \\ \hline
+RF-CO-05 & Reportar sin stock: marcar producto como SIN\_STOCK si faltan insumos; notifica al almacén. & Alta \\ \hline
+RF-CO-06 & Cambiar estado de detalle: actualizar estado de cada plato individualmente. & Alta \\ \hline
+RF-CO-07 & Registrar merma de insumo: reportar pérdida de insumo de cocina con cantidad y motivo. & Alta \\ \hline
+RF-CO-08 & Registrar merma de receta: reportar pérdida de plato preparado descontando insumos automáticamente. & Media \\ \hline
+RF-CO-09 & Crear orden de producción: registrar órdenes para preparaciones masivas. & Alta \\ \hline
+RF-CO-10 & Cambiar estado de orden de producción: actualizar estado a COMPLETADO; el sistema descuenta insumos. & Alta \\ \hline
+RF-CO-11 & Consultar inventario: verificar stock de insumos disponibles en su sede. & Media \\ \hline
+RF-CO-12 & Consultar productos: ver catálogo de productos y sus recetas. & Media \\ \hline
+RF-CO-13 & Recibir notificaciones en tiempo real: nuevos pedidos, cambios de estado y stock bajo de insumos. & Alta \\ \hline
+\end{longtable}
+
+\vspace{6pt}
+
+%══════════════════════════════════════════════════════════════════
+%  BARRISTA
+%══════════════════════════════════════════════════════════════════
+\begin{longtable}{
+>{\bfseries}p{2.2cm} >{\raggedright\arraybackslash}p{\dimexpr\textwidth-2.2cm-2cm-4\arrayrulewidth-6\tabcolsep\relax} >{\centering\arraybackslash}p{2cm}
+}
+\caption{Requerimientos funcionales del actor Barrista}
+\label{tab:rf_ba}\\
+\hline
+\multicolumn{3}{p{\textwidth}}{\centering\textbf{BARRISTA}} \\
+\hline
+\textbf{Código} & \textbf{Descripción} & \textbf{Prioridad} \\
+\hline
+\endfirsthead
+
+\hline
+\textbf{Código} & \textbf{Descripción} & \textbf{Prioridad} \\
+\hline
+\endhead
+
+\hline
+\multicolumn{3}{r}{\textit{Continúa en la siguiente página}} \\
+\endfoot
+
+\hline
+\endlastfoot
+RF-BA-01 & Ver comandas de barra pendientes: consultar en tiempo real pedidos de barra con tiempo transcurrido. & Alta \\ \hline
+RF-BA-02 & Ver detalle de comanda: consultar productos, cantidades y observaciones del cliente o mesero. & Alta \\ \hline
+RF-BA-03 & Iniciar preparación: marcar una bebida como EN\_PREPARACION. & Alta \\ \hline
+RF-BA-04 & Marcar bebida como LISTA: indicar que la bebida está preparada; notifica al mesero. & Alta \\ \hline
+RF-BA-05 & Reportar sin stock: marcar producto como SIN\_STOCK si no hay insumos; notifica al almacén. & Alta \\ \hline
+RF-BA-06 & Cambiar estado de detalle: actualizar estado de productos individuales del pedido. & Alta \\ \hline
+RF-BA-07 & Registrar merma de insumo: reportar pérdida de insumo de barra con cantidad y motivo. & Alta \\ \hline
+RF-BA-08 & Registrar merma de receta: reportar pérdida de bebida preparada descontando insumos automáticamente. & Media \\ \hline
+RF-BA-09 & Crear orden de producción: registrar órdenes para preparaciones de barra en línea. & Alta \\ \hline
+RF-BA-10 & Cambiar estado de orden de producción: actualizar estado a COMPLETADO; descuenta insumos automáticamente. & Alta \\ \hline
+RF-BA-11 & Consultar inventario: verificar stock de insumos disponibles en su sede. & Media \\ \hline
+RF-BA-12 & Consultar productos: ver catálogo de productos con precios y descripciones. & Media \\ \hline
+RF-BA-13 & Recibir notificaciones en tiempo real: nuevos pedidos a barra y stock bajo de insumos. & Alta \\ \hline
+\end{longtable}
+
+\vspace{6pt}
+
+%══════════════════════════════════════════════════════════════════
+%  CLIENTE
+%══════════════════════════════════════════════════════════════════
+\begin{longtable}{
+>{\bfseries}p{2.2cm} >{\raggedright\arraybackslash}p{\dimexpr\textwidth-2.2cm-2cm-4\arrayrulewidth-6\tabcolsep\relax} >{\centering\arraybackslash}p{2cm}
+}
+\caption{Requerimientos funcionales del actor Cliente}
+\label{tab:rf_cl}\\
+\hline
+\multicolumn{3}{p{\textwidth}}{\centering\textbf{CLIENTE}} \\
+\hline
+\textbf{Código} & \textbf{Descripción} & \textbf{Prioridad} \\
+\hline
+\endfirsthead
+
+\hline
+\textbf{Código} & \textbf{Descripción} & \textbf{Prioridad} \\
+\hline
+\endhead
+
+\hline
+\multicolumn{3}{r}{\textit{Continúa en la siguiente página}} \\
+\endfoot
+
+\hline
+\endlastfoot
+RF-CL-01 & Escanear código QR de la mesa para acceder al menú digital de la sede. & Alta \\ \hline
+RF-CL-02 & Visualizar menú digital: consultar categorías, productos, imágenes, descripciones y precios sin autenticación. & Alta \\ \hline
+RF-CL-03 & Realizar pedido desde mesa: identificarse, seleccionar productos, agregar al carrito y confirmar. & Alta \\ \hline
+RF-CL-04 & Personalizar producto al agregarlo al carrito mediante opciones especiales. & Alta \\ \hline
+RF-CL-05 & Autenticarse opcionalmente para acceder al historial de pedidos y datos personales. & Baja \\ \hline
+\end{longtable}
+
+\vspace{6pt}
+
+%══════════════════════════════════════════════════════════════════
+%  REPARTIDOR
+%══════════════════════════════════════════════════════════════════
+\begin{longtable}{
+>{\bfseries}p{2.2cm} >{\raggedright\arraybackslash}p{\dimexpr\textwidth-2.2cm-2cm-4\arrayrulewidth-6\tabcolsep\relax} >{\centering\arraybackslash}p{2cm}
+}
+\caption{Requerimientos funcionales del actor Repartidor}
+\label{tab:rf_re}\\
+\hline
+\multicolumn{3}{p{\textwidth}}{\centering\textbf{REPARTIDOR}} \\
+\hline
+\textbf{Código} & \textbf{Descripción} & \textbf{Prioridad} \\
+\hline
+\endfirsthead
+
+\hline
+\textbf{Código} & \textbf{Descripción} & \textbf{Prioridad} \\
+\hline
+\endhead
+
+\hline
+\multicolumn{3}{r}{\textit{Continúa en la siguiente página}} \\
+\endfoot
+
+\hline
+\endlastfoot
+RF-RE-01 & Enviar ubicación en tiempo real: reportar coordenadas periódicamente durante el traslado de productos entre sedes. & Alta \\ \hline
+RF-RE-02 & Ver mi ubicación: consultar la última ubicación registrada. & Media \\ \hline
+RF-RE-03 & Consultar productos: ver catálogo de productos para conocer lo que debe trasladar entre sedes. & Media \\ \hline
+RF-RE-04 & Consultar sedes: ver las sedes del sistema para identificar puntos de origen y destino de los traslados. & Media \\ \hline
+RF-RE-05 & Recibir notificaciones: alertas de nuevos traslados asignados, cambios de estado y actualizaciones del sistema. & Alta \\ \hline
+\end{longtable}
+
+\normalsize
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.45}
+
+\noindent\textit{Nota.} Prioridad \textbf{Alta}: indispensable para la versión 1.0; \textbf{Media}: deseable en la versión 1.0; \textbf{Baja}: prevista para versiones posteriores. Elaboración propia a partir de los diagramas de casos de uso y los requerimientos funcionales documentados por rol.
+
+\subsection{Especificación de requerimientos no funcionales}
+
+\small
+\begin{longtable}{>{\bfseries}p{2cm} p{3cm} p{\dimexpr\textwidth-2cm-3cm-2.5cm-5\arrayrulewidth-8\tabcolsep\relax} p{2.5cm}}
+\caption{Requerimientos no funcionales del sistema ERP}
+\label{tab:rnf}\\
+\hline
+\multicolumn{4}{p{\textwidth}}{\centering\textbf{REQUERIMIENTOS NO FUNCIONALES}} \\
+\hline
+\textbf{Código} & \textbf{Categoría} & \textbf{Descripción} & \textbf{Métrica de verificación} \\
+\hline
+\endfirsthead
+\hline
+\textbf{Código} & \textbf{Categoría} & \textbf{Descripción} & \textbf{Métrica de verificación} \\
+\hline
+\endhead
+\hline
+\multicolumn{4}{r}{\textit{Continúa en la siguiente página}}
+\endfoot
+\hline
+\endlastfoot
+RNF-01 & Rendimiento & Respuesta a consultas frecuentes en menos de 2 segundos bajo carga normal. & Prueba de carga con 50 usuarios concurrentes \\ \hline
+RNF-02 & Disponibilidad & 99\,\% de disponibilidad en horario laboral (8:00 a 22:00 h). & Monitoreo con Uptime Robot \\ \hline
+RNF-03 & Seguridad & Contraseñas almacenadas con \textit{hash} bcrypt (factor $\geq 12$). & Inspección de base de datos \\ \hline
+RNF-04 & Seguridad & Comunicación cifrada mediante HTTPS con TLS 1.2 o superior. & Verificación de certificado SSL \\ \hline
+RNF-05 & Usabilidad & Interfaz QR del cliente carga en menos de 3 segundos en conexión 4G. & Prueba Lighthouse (\textit{score} $\geq 85$) \\ \hline
+RNF-06 & Escalabilidad & Soporte para hasta 50 usuarios concurrentes por sede. & Prueba con JMeter \\ \hline
+RNF-07 & Mantenibilidad & Código versionado en Git con \textit{commits} descriptivos y cobertura de pruebas $\geq 80$\,\%. & Revisión de repositorio en GitHub \\ \hline
+RNF-08 & Trazabilidad & El kardex registra usuario, fecha, tipo de movimiento, cantidad, saldo anterior y saldo nuevo. & Revisión del kardex digital \\ \hline
+RNF-09 & Integración & Emisión de comprobante electrónico completada satisfactoriamente con respuesta CDR. & Prueba funcional con API SUNAT \\ \hline
+\end{longtable}
+\normalsize
+\notaTabla{Elaboración propia.}
+
+\subsection{Diagramas de casos de uso}
+
+Los siguientes diagramas presentan los casos de uso de cada actor del sistema ERP, elaborados con notación UML estándar: asociación (línea continua), inclusión obligatoria (\textit{include}, línea discontinua con punta de flecha sólida) y extensión opcional (\textit{extend}, línea discontinua con punta de flecha abierta).
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.88\textwidth]{DIAGRAMAS_CASOS_USO/ALMACENERO.png}
+\caption{Diagrama de casos de uso - Actor Almacenero}
+\label{fig:cu_almacenero}
+\end{figure}
+\notaTabla{Elaboración propia mediante StarUML.}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.88\textwidth]{DIAGRAMAS_CASOS_USO/ADMIN.png}
+\caption{Diagrama de casos de uso - Actor Administrador}
+\label{fig:cu_admin}
+\end{figure}
+\notaTabla{Elaboración propia mediante StarUML.}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.88\textwidth]{DIAGRAMAS_CASOS_USO/CAJERO.png}
+\caption{Diagrama de casos de uso - Actor Cajero}
+\label{fig:cu_cajero}
+\end{figure}
+\notaTabla{Elaboración propia mediante StarUML.}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.65\textwidth]{DIAGRAMAS_CASOS_USO/CLIENTE.png}
+\caption{Diagrama de casos de uso - Actor Cliente}
+\label{fig:cu_cliente}
+\end{figure}
+\notaTabla{Elaboración propia mediante StarUML.}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.88\textwidth]{DIAGRAMAS_CASOS_USO/MESERO.png}
+\caption{Diagrama de casos de uso - Actor Mesero}
+\label{fig:cu_mesero}
+\end{figure}
+\notaTabla{Elaboración propia mediante StarUML.}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.88\textwidth]{DIAGRAMAS_CASOS_USO/COCINA.png}
+\caption{Diagrama de casos de uso - Actor Cocina}
+\label{fig:cu_cocina}
+\end{figure}
+\notaTabla{Elaboración propia mediante StarUML.}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.88\textwidth]{DIAGRAMAS_CASOS_USO/BARRISTA.png}
+\caption{Diagrama de casos de uso - Actor Barrista}
+\label{fig:cu_barrista}
+\end{figure}
+\notaTabla{Elaboración propia mediante StarUML.}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.88\textwidth]{DIAGRAMAS_CASOS_USO/REPARTIDOR.png}
+\caption{Diagrama de casos de uso - Actor Repartidor}
+\label{fig:cu_repartidor}
+\end{figure}
+\notaTabla{Elaboración propia mediante StarUML.}
+
+\subsection{Especificaciones textuales de casos de uso}
+
+El modelo de casos de uso del sistema ERP Fusión San Roque comprende un total de 19 casos de uso distribuidos entre los 8 actores identificados. Se han seleccionado para su especificación detallada los casos de uso que corresponden a los procesos de negocio más críticos del sistema, siguiendo el criterio de priorización definido por los \textit{stakeholders} durante la fase de Inicio de RUP. Los casos de uso seleccionados son:
+
+\begin{itemize}
+\item \textbf{CU-01: Registrar entrada de productos} (almacenero) - proceso medular del módulo de inventario y kardex digital.
+\item \textbf{CU-02: Realizar pedido desde mesa} (cliente) - proceso principal del módulo de pedidos y atención al cliente.
+\item \textbf{CU-03: Emitir comprobante electrónico} (cajero) - proceso crítico del módulo de caja y facturación electrónica SUNAT.
+\item \textbf{CU-04: Gestionar comandas de barra} (barrista) - proceso clave del módulo de producción y consumo de insumos.
+\item \textbf{CU-05: Enviar ubicación de repartidor} (repartidor) - proceso diferenciador del módulo de traspasos entre sedes.
+\end{itemize}
+
+Cada especificación sigue la plantilla estándar de RUP, incluyendo código, nombre, actor principal, descripción, precondiciones, postcondiciones, flujo básico, flujos alternativos y extensiones. Los casos de uso restantes fueron validados con los \textit{stakeholders} y se documentan implícitamente a través de los requerimientos funcionales detallados en la sección 1.2 y los diagramas de casos de uso de la sección 1.4.
+
+%── CU-01
+\paragraph{CU-01: Registrar entrada de productos}
+
+\begin{table}[H]
+\caption{Especificación del caso de uso CU-01 - Registrar entrada de productos}
+\label{tab:cu01}
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{>{\bfseries}p{3.4cm} J}
+\toprule
+\textbf{Campo} & \textbf{Descripción} \\
+\midrule
+Código & CU-01 \\
+Nombre & Registrar entrada de productos \\
+Actor principal & Almacenero \\
+Descripción & Permite al almacenero registrar el ingreso de nuevos productos o insumos al inventario de su sede, actualizando el stock y generando automáticamente el movimiento correspondiente en el kardex digital. \\
+Precondiciones & El almacenero ha iniciado sesión con rol de almacenero. El producto existe en el catálogo del sistema. \\
+Postcondiciones & El stock del producto se incrementa en la cantidad registrada. Se genera un registro en el kardex con usuario, fecha, tipo de movimiento, cantidad, saldo anterior y saldo nuevo. \\
+Flujo básico &
+1. El almacenero selecciona «Registrar entrada de productos».\newline
+2. El sistema muestra el formulario de entrada.\newline
+3. El almacenero completa los campos: producto, cantidad, costo unitario y proveedor.\newline
+4. El almacenero confirma el registro.\newline
+5. El sistema actualiza el stock y genera el movimiento en el kardex.\newline
+6. El sistema muestra mensaje de confirmación. \\
+Flujos alternativos & Si el producto no existe en el catálogo, el sistema muestra un mensaje informativo y el almacenero puede redirigirse al módulo de productos. Si la cantidad ingresada es inválida (cero o negativa), el sistema muestra un error de validación y solicita corrección antes de continuar. \\
+Extensión & \textit{Adjuntar comprobante de compra} (\textit{extend}): el almacenero puede cargar el comprobante digital de forma opcional antes de confirmar el registro. \\
+\bottomrule
+\end{tabularx}
+\normalsize
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.45}
+\end{table}
+\notaTabla{Elaboración propia a partir del diagrama de casos de uso del almacenero.}
+
+%── CU-02
+\paragraph{CU-02: Realizar pedido desde mesa}
+
+\begin{table}[H]
+\caption{Especificación del caso de uso CU-02 - Realizar pedido desde mesa}
+\label{tab:cu02}
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{>{\bfseries}p{3.4cm} J}
+\toprule
+\textbf{Campo} & \textbf{Descripción} \\
+\midrule
+Código & CU-02 \\
+Nombre & Realizar pedido desde mesa \\
+Actor principal & Cliente \\
+Descripción & El cliente escanea el código QR de su mesa, accede al menú digital de la sede, selecciona y personaliza los productos que desea, y envía el pedido directamente desde su dispositivo móvil. \\
+Precondiciones & La mesa tiene un código QR activo y se encuentra en estado disponible u ocupada. El módulo de pedidos está operativo. \\
+Postcondiciones & Se registra un nuevo pedido asociado a la mesa y la sede correspondiente. El mesero y el personal de cocina reciben la notificación del pedido en tiempo real. \\
+Flujo básico &
+1. El cliente escanea el código QR de la mesa con su dispositivo móvil.\newline
+2. El sistema identifica la mesa y la sede, y muestra el menú digital actualizado.\newline
+3. El cliente selecciona los productos de su preferencia.\newline
+4. El cliente se identifica con su nombre y apellidos.\newline
+5. El cliente revisa el carrito y confirma el pedido.\newline
+6. El sistema registra el pedido y notifica al mesero y a la cocina. \\
+\bottomrule
+\end{tabularx}
+\normalsize
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.45}
+\end{table}
+\notaTabla{Elaboración propia a partir del diagrama de casos de uso del cliente.}
+
+%── CU-03
+\paragraph{CU-03: Emitir comprobante electrónico}
+
+\begin{table}[H]
+\caption{Especificación del caso de uso CU-03 - Emitir comprobante electrónico}
+\label{tab:cu03}
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{>{\bfseries}p{3.4cm} J}
+\toprule
+\textbf{Campo} & \textbf{Descripción} \\
+\midrule
+Código & CU-03 \\
+Nombre & Emitir comprobante electrónico \\
+Actor principal & Cajero \\
+Descripción & El cajero genera y envía a SUNAT el comprobante electrónico correspondiente a una venta procesada, obteniendo la constancia de recepción (CDR) de aceptación. \\
+Precondiciones & La venta ha sido registrada y el pago ha sido procesado correctamente. La empresa cuenta con certificado digital vigente y RUC activo en el sistema. \\
+Postcondiciones & Se genera el XML firmado digitalmente, se envía a SUNAT y se recibe la CDR de aceptación. El comprobante queda almacenado en el sistema vinculado a la venta y la sede correspondiente. \\
+Flujo básico &
+1. El cajero selecciona la venta finalizada.\newline
+2. El sistema solicita el tipo de comprobante (boleta o factura) y los datos del receptor.\newline
+3. El cajero ingresa los datos requeridos y confirma.\newline
+4. El sistema genera el XML, lo firma con el certificado digital y lo envía a la API de SUNAT.\newline
+5. SUNAT devuelve la CDR de aceptación.\newline
+6. El sistema almacena el XML y la CDR, y presenta el comprobante al cajero para su entrega al cliente. \\
+Flujos alternativos & Si SUNAT rechaza el comprobante, el sistema muestra el código de error y permite al cajero corregir los datos antes de reenviar. En caso de falla en la comunicación con la API, el sistema reintenta automáticamente hasta tres veces antes de registrar el comprobante en modo contingencia. \\
+\bottomrule
+\end{tabularx}
+\normalsize
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.45}
+\end{table}
+\notaTabla{Elaboración propia a partir del diagrama de casos de uso del cajero.}
+
+%── CU-04
+\paragraph{CU-04: Gestionar comandas de barra}
+
+\begin{table}[H]
+\caption{Especificación del caso de uso CU-04 - Gestionar comandas de barra}
+\label{tab:cu04}
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{>{\bfseries}p{3.4cm} J}
+\toprule
+\textbf{Campo} & \textbf{Descripción} \\
+\midrule
+Código & CU-04 \\
+Nombre & Gestionar comandas de barra \\
+Actor principal & Barrista \\
+Descripción & El barrista consulta los pedidos de barra (bebidas, tragos, cafés) pendientes de preparación, inicia la preparación de cada producto y los marca como listos una vez terminados, notificando al mesero para su servicio. \\
+Precondiciones & El barrista ha iniciado sesión con rol de barrista. Existen pedidos confirmados con productos del área de barra. \\
+Postcondiciones & Los productos de barra se marcan como LISTO. El mesero recibe la notificación para servir al cliente. Se registra el tiempo de preparación. \\
+Flujo básico &
+1. El barrista consulta la lista de comandas pendientes.\newline
+2. El sistema muestra los pedidos agrupados con tiempo transcurrido.\newline
+3. El barrista selecciona un producto y marca «Iniciar preparación».\newline
+4. El sistema actualiza el estado a EN\_PREPARACION.\newline
+5. El barrista prepara la bebida y marca «Listo».\newline
+6. El sistema actualiza el estado a LISTO y notifica al mesero mediante SSE. \\
+Flujos alternativos & Si no hay insumos suficientes, el barrista marca el producto como SIN\_STOCK y el sistema notifica al almacén. Si el pedido incluye múltiples productos, el barrista puede gestionar cada uno de forma independiente. \\
+\bottomrule
+\end{tabularx}
+\normalsize
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.45}
+\end{table}
+\notaTabla{Elaboración propia a partir del diagrama de casos de uso del barrista.}
+
+%── CU-05
+\paragraph{CU-05: Enviar ubicación de repartidor}
+
+\begin{table}[H]
+\caption{Especificación del caso de uso CU-05 - Enviar ubicación de repartidor}
+\label{tab:cu05}
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{>{\bfseries}p{3.4cm} J}
+\toprule
+\textbf{Campo} & \textbf{Descripción} \\
+\midrule
+Código & CU-05 \\
+Nombre & Enviar ubicación de repartidor \\
+Actor principal & Repartidor \\
+Descripción & El repartidor envía periódicamente sus coordenadas geográficas al sistema durante el traslado de productos entre sedes, permitiendo a los administradores rastrear su posición en tiempo real y conocer el estado de los traspasos de inventario. \\
+Precondiciones & El repartidor ha iniciado sesión en el sistema. El dispositivo móvil tiene habilitado el GPS. Existe un traspaso de productos asignado entre dos sedes. \\
+Postcondiciones & La ubicación del repartidor queda registrada en el sistema con marca de tiempo durante el trayecto. El administrador puede consultar la ubicación en tiempo real y el historial de posiciones para dar seguimiento a los traspasos entre sedes. \\
+Flujo básico &
+1. El repartidor inicia sesión en el sistema desde su dispositivo móvil.\newline
+2. El sistema solicita permiso de ubicación.\newline
+3. El repartidor otorga el permiso.\newline
+4. La aplicación envía automáticamente las coordenadas cada 30 segundos durante el traslado.\newline
+5. El sistema almacena cada punto con latitud, longitud y marca de tiempo.\newline
+6. El administrador puede visualizar la ubicación en un mapa y dar seguimiento al traspaso. \\
+Flujos alternativos & Si el GPS está desactivado, el sistema muestra un mensaje solicitando su activación. Si la conexión a internet se interrumpe, el dispositivo almacena las ubicaciones localmente y las sincroniza cuando la conexión se restablece. \\
+\bottomrule
+\end{tabularx}
+\normalsize
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.45}
+\end{table}
+\notaTabla{Elaboración propia a partir del diagrama de casos de uso del repartidor.}
+
+\subsection{Diagramas de secuencia}
+
+Los diagramas de secuencia modelan la interacción temporal entre los actores y los componentes del sistema para los casos de uso críticos identificados en la sección anterior. A continuación se presentan los diagramas de secuencia de los procesos más representativos de cada módulo principal del sistema.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.88\textwidth]{secuencia-ingreso-producto.png}
+\caption{Diagrama de secuencia - CU-01: Registrar entrada de productos}
+\label{fig:sec_ingreso}
+\end{figure}
+\notaTabla{Elaboración propia mediante PlantUML.}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.88\textwidth]{secuencia-tomar-pedido.png}
+\caption{Diagrama de secuencia - CU-02: Realizar pedido desde mesa}
+\label{fig:sec_pedido}
+\end{figure}
+\notaTabla{Elaboración propia mediante PlantUML.}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.88\textwidth]{secuencia-procesar-pago.png}
+\caption{Diagrama de secuencia - CU-03: Emitir comprobante electrónico}
+\label{fig:sec_pago}
+\end{figure}
+\notaTabla{Elaboración propia mediante PlantUML.}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.88\textwidth]{secuencia-comanda-barra.png}
+\caption{Diagrama de secuencia - CU-04: Gestionar comandas de barra}
+\label{fig:sec_comanda}
+\end{figure}
+\notaTabla{Elaboración propia mediante PlantUML.}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.88\textwidth]{secuencia-ubicacion-repartidor.png}
+\caption{Diagrama de secuencia - CU-05: Enviar ubicación de repartidor}
+\label{fig:sec_ubicacion}
+\end{figure}
+\notaTabla{Elaboración propia mediante PlantUML.}
+
+\subsection{Diagramas de actividad}
+
+Los diagramas de actividad complementan la especificación de los casos de uso al representar el flujo de control y la lógica de negocio de los procesos más relevantes. A diferencia de los diagramas de secuencia, que enfatizan la interacción temporal entre objetos, los diagramas de actividad se centran en la secuencia de acciones y las decisiones del flujo.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{actividad-ingreso-producto.png}
+\caption{Diagrama de actividad - Registrar entrada de productos}
+\label{fig:act_ingreso}
+\end{figure}
+\notaTabla{Elaboración propia mediante PlantUML.}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{actividad-pedido-mesa.png}
+\caption{Diagrama de actividad - Flujo completo de pedido en mesa (cliente, mesero, cocina, cajero)}
+\label{fig:act_pedido}
+\end{figure}
+\notaTabla{Elaboración propia mediante PlantUML.}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{actividad-procesar-pago.png}
+\caption{Diagrama de actividad - Procesar pago y emitir comprobante electrónico}
+\label{fig:act_pago}
+\end{figure}
+\notaTabla{Elaboración propia mediante PlantUML.}
+
+\subsection{Diagrama de clases}
+
+El diagrama de clases representa la estructura estática del sistema ERP.
+Las clases identificadas a partir del análisis del dominio son:
+\texttt{Usuario}, \texttt{Rol}, \texttt{Notificación},
+\texttt{Empleado}, \texttt{Sede}, \texttt{Inventario}, \texttt{Kardex},
+\texttt{Asistencia}, \texttt{Piso}, \texttt{Mesa}, \texttt{Cliente},
+\texttt{Pedido}, \texttt{Pago}, \texttt{Caja}, \texttt{Comprobante},
+\texttt{Producto}, \texttt{Receta}, \texttt{Insumo},
+\texttt{OrdenProduccion}, \texttt{OrdenCompra} y \texttt{Proveedor}.
+Cada sede tiene sus propias instancias de \texttt{Inventario},
+\texttt{Caja} y \texttt{Mesa}, vinculadas a la clase \texttt{Sede}
+mediante el atributo \texttt{sedeId}, lo que garantiza que la información
+operativa de cada local permanezca aislada lógicamente.
+
+\begin{landscape}
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth]{DIAGRAMA DE CLASES.png}
+\caption{Diagrama de clases del sistema ERP Fusión San Roque}
+\label{fig:clases}
+\end{figure}
+\end{landscape}
+
+\subsection{Arquitectura del sistema}
+
+La arquitectura del sistema ERP se organiza en tres niveles: el \textit{frontend}
+en Next.js, el \textit{backend} en Go con arquitectura hexagonal y la base de datos
+PostgreSQL. La Figura~\ref{fig:arq_general} muestra la vista general del sistema
+con la interacción entre sus componentes principales.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.90\textwidth]{Arquitectura General.png}
+\caption{Arquitectura general del sistema ERP Fusión San Roque}
+\label{fig:arq_general}
+\end{figure}
+\notaTabla{Elaboración propia.}
+
+La Figura~\ref{fig:arq_backend} detalla la arquitectura hexagonal del
+\textit{backend}, organizada en capas de dominio, aplicación e infraestructura,
+con las interfaces de puerto que median la comunicación entre ellas.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{Arquitectura Backend.png}
+\caption{Arquitectura hexagonal del \textit{backend} (Go)}
+\label{fig:arq_backend}
+\end{figure}
+\notaTabla{Elaboración propia.}
+
+La Figura~\ref{fig:arq_frontend} ilustra la estructura del \textit{frontend} en
+Next.js, con sus capas de páginas, componentes reutilizables y servicios de
+comunicación con la API REST.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{Arquitectura Frontend.png}
+\caption{Arquitectura del \textit{frontend} (Next.js)}
+\label{fig:arq_frontend}
+\end{figure}
+\notaTabla{Elaboración propia.}
+
+\subsection{Prototipos de interfaces}
+
+Los prototipos fueron desarrollados en Figma y validados con el gerente
+general antes de iniciar la fase de construcción. Esto permitió detectar
+inconsistencias en el flujo de navegación y corregirlas antes del desarrollo.
+
+\subsubsection{Interfaz de autenticación}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.80\textwidth]{CAPTURAS_INTERFAZ/login.png}
+\caption{Interfaz de inicio de sesión del sistema ERP}
+\label{fig:cap_login}
+\end{figure}
+\notaTabla{Captura del sistema ERP Fusión San Roque. Elaboración propia.}
+
+\subsubsection{Interfaz principal (\textit{Dashboard})}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.90\textwidth]{CAPTURAS_INTERFAZ/dashboard.png}
+\caption{Panel principal del sistema ERP, vista del administrador}
+\label{fig:cap_dashboard}
+\end{figure}
+\notaTabla{Captura del sistema ERP Fusión San Roque. Elaboración propia.}
+
+\subsubsection{Módulo de sedes, pisos y mesas}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.90\textwidth]{CAPTURAS_INTERFAZ/sedes.png}
+\caption{Gestión de sedes del sistema ERP}
+\label{fig:cap_sedes}
+\end{figure}
+\notaTabla{Captura del sistema ERP Fusión San Roque. Elaboración propia.}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.90\textwidth]{CAPTURAS_INTERFAZ/pisos.png}
+\caption{Gestión de pisos por sede}
+\label{fig:cap_pisos}
+\end{figure}
+\notaTabla{Captura del sistema ERP Fusión San Roque. Elaboración propia.}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.90\textwidth]{CAPTURAS_INTERFAZ/mesas.png}
+\caption{Gestión de mesas por piso y sede}
+\label{fig:cap_mesas}
+\end{figure}
+\notaTabla{Captura del sistema ERP Fusión San Roque. Elaboración propia.}
+
+\subsubsection{Módulo de empleados}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.90\textwidth]{CAPTURAS_INTERFAZ/empleados.png}
+\caption{Gestión de empleados y asignación de roles por sede}
+\label{fig:cap_empleados}
+\end{figure}
+\notaTabla{Captura del sistema ERP Fusión San Roque. Elaboración propia.}
+
+\subsubsection{Módulo de productos}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.90\textwidth]{CAPTURAS_INTERFAZ/productos.png}
+\caption{Interfaz de creación y gestión de productos}
+\label{fig:cap_productos}
+\end{figure}
+\notaTabla{Captura del sistema ERP Fusión San Roque. Elaboración propia.}
+
+\subsubsection{Módulo de reportes}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.90\textwidth]{CAPTURAS_INTERFAZ/reportes.png}
+\caption{Módulo de reportes operativos y gerenciales}
+\label{fig:cap_reportes}
+\end{figure}
+\notaTabla{Captura del sistema ERP Fusión San Roque. Elaboración propia.}
+
+El enlace al prototipo completo en Figma se detalla en la Tabla~\ref{tab:enlace_figma}.
+
+\begin{table}[H]
+\caption{Enlace al prototipo de interfaces en Figma}
+\label{tab:enlace_figma}
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{>{\bfseries}p{3.5cm} J}
+\toprule
+\textbf{Campo} & \textbf{Descripción} \\
+\midrule
+Herramienta & Figma \\
+Tipo de acceso & Solo lectura (\textit{view only}) \\
+Enlace & \href{https://ethics-log-95128120.figma.site}{https://ethics-log-95128120.figma.site} \\
+Fecha de consulta & Junio de 2026 \\
+\bottomrule
+\end{tabularx}
+\normalsize
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.45}
+\end{table}
+\notaTabla{Elaboración propia mediante Figma.}
+
+\section{Pruebas de funcionamiento}
+
+Esta sección presenta los resultados de la verificación técnica del sistema, ejecutada conforme al plan descrito en la Fase IV de RUP (Capítulo III).
+
+\subsection{Pruebas unitarias}
+
+Se ejecutaron pruebas unitarias sobre las funciones críticas del \textit{backend} con la herramienta nativa \texttt{go test}, alcanzando una cobertura superior al 80\,\% en los módulos de inventario, pedidos y facturación electrónica, por ser los que mayor impacto tienen en la operación diaria de la empresa. Cada módulo fue probado de forma individual, verificando que las funciones principales como registro de entradas, creación de pedidos y emisión de comprobantes respondan correctamente tanto en casos normales como en escenarios de error.
+
+\subsection{Pruebas de integración}
+
+Se verificó la interoperabilidad entre módulos, con énfasis en el flujo completo pedido-cocina-caja-comprobante y en la integración con la API de SUNAT para la emisión de comprobantes electrónicos. Los resultados quedaron documentados en un informe de pruebas que forma parte del expediente técnico del sistema.
+
+\subsection{Pruebas funcionales}
+
+Se ejecutó un conjunto de casos de prueba derivados directamente de los casos de uso especificados, con la participación de usuarios representativos de cada rol. Las pruebas reflejan escenarios de uso real y fueron validadas por personas que conocen los procesos de la empresa.
+
+\section{Discusión de resultados}
+
+Los resultados obtenidos muestran que el sistema ERP cumple con los requerimientos definidos en la fase de Elaboración de RUP. Los módulos de inventario, pedidos, caja y facturación electrónica operan de forma integrada sobre una base de datos centralizada, eliminando la fragmentación de información que existía antes entre las ocho sedes de Fusión San Roque.
+
+En comparación con los antecedentes revisados, los hallazgos de Caceda Ugaz (2022) y Vásquez Chinchay (2023) reportaron mejoras similares en la calidad de la información contable y la reducción de tiempos de procesamiento tras implementar un ERP. Mapping Professional (2023) documentó mejoras articuladas en inventarios, pedidos y facturación, lo mismo que se observa en este proyecto: la integración sistémica produce efectos en cadena que ningún módulo aislado podría lograr.
+
+Quispe Figueroa et al.\ (2024) reportaron una reducción de errores de inventario del 20\% al 5\% y del tiempo de facturación de 7 a 3 minutos con Odoo en una ferretería. Aunque el sector es distinto, los resultados de Fusión San Roque apuntan en la misma dirección: la centralización de datos y la automatización de procesos manuales reducen errores y aceleran la atención. Esto confirma que la integración de módulos en un ERP es una solución viable para empresas de tamaño similar, incluso en contextos regionales como Andahuaylas donde este tipo de tecnología aún no era común.
+
+A nivel local, el proyecto es el primero de su tipo en el sector gastronómico de la provincia de Andahuaylas. No existían antecedentes de un sistema ERP implementado en una pastelería-cafetería multisede en la región, por lo que los resultados obtenidos sirven como referencia para futuros trabajos en contextos similares.

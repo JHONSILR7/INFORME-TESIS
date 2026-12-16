@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023) (preloaded format=pdflatex 2026.5.25)  15 DEC 2026 21:03
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023) (preloaded format=pdflatex 2026.5.25)  16 DEC 2026 09:06
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -247,17 +247,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 26--26
 {/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texlive/texmf-di
 st/fonts/enc/dvips/base/8r.enc}] [2
 
-]
-Underfull \hbox (badness 10000) in paragraph at lines 76--76
-[]|\T1/phv/b/n/9 Hora ini-cio
- []
-
-
-Underfull \hbox (badness 1509) in paragraph at lines 76--76
-[]|\T1/phv/b/n/9 Hora fin con-
- []
-
-[3
+] [3
 
 ]
 LaTeX Font Info:    Font shape `TS1/phv/m/n' will be
@@ -274,7 +264,8 @@ LaTeX Font Info:    Font shape `TS1/phv/m/n' will be
 
 ] [9
 
-] (./Ficha-observacion-VD-PILOTO.aux
+]
+(./Ficha-observacion-VD-PILOTO.aux
 LaTeX Info: Redefining \. on input line 17.
 LaTeX Info: Redefining \% on input line 17.
 ) ) 
@@ -289,7 +280,7 @@ Here is how much of TeX's memory you used:
 </usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pf
 b></usr/share/texlive/texmf-dist/fonts/type1/urw/helvetic/uhvb8a.pfb></usr/shar
 e/texlive/texmf-dist/fonts/type1/urw/helvetic/uhvr8a.pfb>
-Output written on Ficha-observacion-VD-PILOTO.pdf (9 pages, 50241 bytes).
+Output written on Ficha-observacion-VD-PILOTO.pdf (9 pages, 50143 bytes).
 PDF statistics:
  50 PDF objects out of 1000 (max. 8388607)
  32 compressed objects within 1 object stream

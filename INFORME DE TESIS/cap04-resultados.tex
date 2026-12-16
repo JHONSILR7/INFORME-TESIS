@@ -215,14 +215,42 @@ Los cuatro indicadores principales obtuvieron $p<0,001$, menor que el umbral cor
 
 ERP VS organiza las operaciones por sede y perfil. En el flujo de atención, el mesero registra el pedido y los artículos se distribuyen entre las áreas de preparación. El cajero consulta el consumo para registrar el pago. En el flujo de abastecimiento, la recepción de una compra actualiza las existencias y deja constancia del movimiento en el kárdex. El Anexo~\ref{anx:vi-capturas} ilustra estas operaciones con datos de ensayo.
 
-La intervención consistió en utilizar ERP VS para registrar y enviar pedidos, consultar existencias, consolidar requerimientos de producción y elaborar cierres de caja. La plataforma fue desarrollada con Go, PostgreSQL y Next.js, de acuerdo con la descripción técnica presentada en el marco teórico.
+La intervención consistió en utilizar ERP VS para registrar y enviar pedidos, consultar existencias, consolidar requerimientos de producción y elaborar cierres de caja.
+
+\input{desarrollo-bachiller}
 
 \section{Discusión de resultados}
 
-La revisión documental identificó los 60 requisitos en la plataforma, pero solo 27 de las 33 pruebas ejecutadas cumplieron el resultado esperado. La distinción es relevante: disponer de una función no garantiza que todos los perfiles puedan completar la tarea. Por ejemplo, al editar una compra, el almacenero no pudo consultar los proveedores (CP-034). Esta observación coincide con una denegación indebida en la ficha VI-4A (Anexo~\ref{anx:vi-fichas}).
+\subsection{Calidad de ERP VS}
 
-La estabilidad de la aplicación, considerada por \textcite{joPark2023} en relación con la satisfacción de los usuarios, se examinó aquí mediante respuestas del sistema. Que las solicitudes se completaran sin error durante cinco minutos no demuestra satisfacción ni permite atribuir al tiempo de respuesta del servidor los cambios en la duración de las tareas simuladas. Estas últimas incluyen acciones humanas que el ensayo de carga no midió.
+La revisión confirmó la implementación de los 60 requisitos distribuidos en 12 módulos. En las pruebas funcionales, 27 de 33 casos obtuvieron el resultado esperado en el primer intento, equivalente al 81,82\,\%. Las seis observaciones permitieron corregir funciones y permisos antes de utilizar la plataforma en la posprueba. Este resultado muestra que la presencia de una función debe acompañarse de una comprobación de su uso por cada perfil.
 
-Las reducciones de los cuatro tiempos concuerdan con el mecanismo esperado de una plataforma integrada: disminuyen la búsqueda manual, la transcripción y la consolidación de información. Este resultado coincide con \textcite{orozco2024}, \textcite{marroquinValverde2023} y \textcite{ultrerasEtAl2024}, quienes describen mejoras operativas asociadas con aplicaciones web e integración de datos.
+En el ensayo de carga, las 23\,136 solicitudes se completaron sin error y dentro del límite de dos segundos. Los tiempos estuvieron entre 10 y 260 ms. Además, SUNAT aceptó los 30 comprobantes enviados y se bloquearon los 194 intentos de acceso no autorizados. En la revisión de permisos, 280 de 294 decisiones fueron correctas, equivalente al 95,24\,\%; las 14 diferencias encontradas sirvieron para ajustar los accesos según el perfil. Estos datos respaldan el funcionamiento de la versión evaluada y complementan lo señalado por \textcite{joPark2023} sobre la importancia de la estabilidad en un ERP.
 
-Los indicadores secundarios de exactitud también cambiaron favorablemente, aunque pedidos, stock y líneas de producción no alcanzaron significancia. Esto muestra que rapidez y exactitud son resultados diferentes. La interpretación se limita al escenario simulado y al diseño preexperimental; sin grupo de control no puede afirmarse que todo cambio sea atribuible únicamente a ERP VS.
+\subsection{Gestión de pedidos}
+
+El tiempo promedio de registro y envío de pedidos disminuyó de 144,36 s a 42,84 s. La reducción fue de 101,52 s, equivalente al 70,32\,\%, y presentó una diferencia significativa ($p<0,001$). Esto se explica porque el pedido se registra una sola vez y se envía directamente a las áreas de preparación, evitando la transcripción y el traslado manual de la información. El resultado respalda HE1 y coincide con \textcite{orozco2024} y \textcite{marroquinValverde2023}, quienes encontraron que las aplicaciones web agilizan la atención de pedidos.
+
+Los pedidos correctos aumentaron de 80,00\,\% a 96,00\,\%. Sin embargo, este cambio no fue significativo ($p=0,189$). Por tanto, la mejora comprobada en esta dimensión corresponde principalmente al tiempo de atención y no permite afirmar, con la misma fuerza, que aumentó la exactitud de los pedidos.
+
+\subsection{Gestión de inventarios}
+
+El tiempo promedio de consulta de existencias pasó de 154\,166,67 ms a 770,67 ms, lo que representa una reducción de 99,50\,\% ($p<0,001$). Antes de ERP VS, la consulta requería revisar registros separados; con la plataforma, la existencia se obtuvo directamente de la base de datos. Este resultado respalda HE2 y concuerda con \textcite{ultrerasEtAl2024}, quienes destacan que la integración de módulos facilita el acceso a información actualizada.
+
+El stock correcto aumentó de 75,00\,\% a 95,00\,\%, pero la diferencia no fue significativa ($p=0,125$). El sistema redujo de forma clara el tiempo de búsqueda, mientras que la exactitud del stock también depende del registro oportuno de entradas, salidas y mermas.
+
+\subsection{Gestión de producción}
+
+El tiempo promedio de consolidación disminuyó de 2596,40 s a 540,70 s. La reducción fue de 2055,70 s, equivalente al 79,17\,\% ($p<0,001$). ERP VS reunió en una sola vista los requerimientos enviados por las sedes, evitando su consolidación manual. Este resultado respalda HE3 y guarda relación con \textcite{leeEtAl2024}, quienes encontraron resultados favorables cuando la tecnología se aplica tanto en la atención como en las tareas internas.
+
+Las líneas consolidadas correctamente aumentaron de 86,67\,\% a 100,00\,\%, aunque la diferencia no fue significativa ($p=0,500$). Esto indica que la principal mejora comprobada fue la rapidez de consolidación.
+
+\subsection{Gestión de cajas}
+
+El tiempo promedio de cierre de caja pasó de 464,90 s a 121,30 s, con una reducción de 343,60 s, equivalente al 73,91\,\% ($p<0,001$). La diferencia promedio de caja también disminuyó de S/ 15,00 a S/ 1,10 ($p<0,001$). A diferencia de los otros indicadores de exactitud, esta reducción sí fue significativa. La plataforma facilitó el cierre porque reunió los cobros y movimientos registrados durante el turno. Este resultado respalda HE4.
+
+\subsection{Resultado general}
+
+Los tiempos de pedidos, inventarios, producción y cajas obtuvieron $p<0,001$, valor menor que el límite de 0,0125 establecido para el estudio. En consecuencia, se rechazaron las cuatro hipótesis nulas específicas y la hipótesis nula general. Los resultados muestran que ERP VS mejoró principalmente la rapidez de las operaciones y, en cajas, también redujo la diferencia entre el monto esperado y el monto contado.
+
+Las reducciones obtenidas fueron mayores que la mejora de productividad de 14,52\,\% informada por \textcite{cordovaGil2023}; sin embargo, no se realiza una comparación directa porque dicho estudio aplicó varias acciones y utilizó otra forma de medición. En esta investigación, los resultados corresponden a Fusión San Roque y al escenario simulado evaluado. La coincidencia con los antecedentes se encuentra en que la integración de la información reduce búsquedas, registros repetidos y consolidaciones manuales.

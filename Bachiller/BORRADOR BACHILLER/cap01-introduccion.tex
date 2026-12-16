@@ -1,0 +1,76 @@
+%══════════════════════════════════════════════════════════════════════════════
+%  CAPÍTULO I: INTRODUCCIÓN
+%══════════════════════════════════════════════════════════════════════════════
+\chapter{INTRODUCCIÓN}
+
+\section{Realidad Problemática}
+
+\subsection{Situación actual de la empresa}
+
+Fusión San Roque es una empresa del rubro gastronómico ubicada en la ciudad de Andahuaylas, que opera con ocho sedes dedicadas a la pastelería, panadería y cafetería. En cada local trabaja personal asignado a las áreas de cocina, salón, almacén y caja, atendiendo diariamente a una cantidad considerable de clientes. Tener ocho puntos de venta activos es, sin duda, una ventaja competitiva en el mercado local; sin embargo, también implica una carga operativa que la empresa actualmente no puede gestionar de forma ordenada, porque no cuenta con mecanismos formales de comunicación ni de control entre sus locales.
+
+El sistema ERP que se propone en este proyecto busca resolver esa brecha. Desde una plataforma centralizada, el administrador general podrá consultar en tiempo real el inventario, las ventas, la producción y los movimientos de caja de cualquiera de las ocho sedes. Cada local mantendrá sus propios registros de inventario, caja y mesas, identificados mediante un atributo único de sede (\texttt{sedeId}), lo que permite que cada punto de venta opere con independencia sin perder la posibilidad de consolidar la información a nivel de toda la empresa.
+
+\subsection{Identificación del problema}
+
+A medida que el negocio fue creciendo, los procesos que antes se manejaban de forma sencilla empezaron a generar problemas visibles. Hoy, el inventario de cada sede se lleva en hojas de cálculo separadas que no se actualizan entre sí, lo que hace frecuente encontrar diferencias entre lo que figura en el sistema y lo que hay físicamente en almacén. Los pedidos se toman en papel, un método que, además de lento, provoca errores al momento de comunicar los pedidos a cocina. Las ventas y el control de caja tampoco se conectan con el inventario ni con la facturación, de modo que cada área trabaja con su propia información sin cruzarla con las demás.
+
+El resultado más problemático de todo esto es que quien administra la empresa no tiene manera de saber, en tiempo real, qué está pasando en cada sede. Las decisiones sobre compras, turnos del personal o planificación de la producción se toman con datos que pueden estar desactualizados o incompletos, lo cual afecta directamente la capacidad de la empresa para responder con eficiencia a la demanda diaria.
+
+\subsection{Causas del problema}
+
+A partir de entrevistas con el personal directivo y de la observación directa de los procesos durante el horario de atención, se identificaron las siguientes causas del problema:
+
+\begin{enumerate}[label=\alph*.]
+  \item Las ocho sedes trabajan con herramientas distintas que no se comunican entre sí, lo que dificulta tener una control sobre las sedes.
+  \item Los pedidos y los movimientos de inventario se registran a mano, lo que introduce errores de transcripción y omisiones que luego son difíciles de rastrear.
+  \item La administración central no puede consultar en tiempo real las ventas ni el inventario acumulado de todas las sedes.
+  \item No hay alertas que avisen cuando el stock de un producto baja del mínimo necesario, cuando hay pedidos sin atender o cuando una caja no ha sido cerrada correctamente.
+  \item La empresa carece de un historial centralizado de movimientos de inventario (kardex digital) y de registros desagregados de operaciones de caja por sede.
+\end{enumerate}
+
+\subsection{Consecuencias del problema}
+
+La desconexión entre los procesos de las ocho sedes trae consecuencias concretas sobre la operación diaria y la rentabilidad del negocio. Las mermas que no se detectan a tiempo generan pérdidas que podrían evitarse con un control más oportuno del inventario. Los pedidos tomados en papel demoran la atención y aumentan la probabilidad de error. Los cuadres de caja presentan inconsistencias recurrentes, y la dirección no puede generar reportes financieros que reflejen la situación real de toda la empresa. Si esta situación se mantiene, la empresa tendrá dificultades para seguir creciendo de manera ordenada y para tomar decisiones estratégicas con información confiable.
+
+\subsection{Formulación del problema}
+
+\subsubsection{Problema general}
+
+\textquestiondown De qué manera el desarrollo e implementación de un sistema ERP mejora la eficiencia operativa en los procesos de inventario, pedidos, caja y facturación electrónica de la empresa Fusión San Roque, Andahuaylas, 2026?
+
+\subsubsection{Problemas específicos}
+
+\begin{enumerate}
+  \item \textquestiondown De qué manera el módulo de inventario del sistema ERP mejora el control de stock y la trazabilidad de movimientos en las ocho sedes?
+  \item \textquestiondown De qué manera el módulo de pedidos del sistema ERP optimiza los tiempos de atención y reduce la tasa de error en la gestión de pedidos?
+  \item \textquestiondown De qué manera el módulo de caja y facturación electrónica del sistema ERP mejora el control financiero y el cumplimiento de las obligaciones tributarias?
+  \item \textquestiondown De qué manera el módulo de producción del sistema ERP ayuda a llevar un mejor control de las órdenes de trabajo y el uso de los insumos en las ocho sedes?
+  \item \textquestiondown De qué manera el módulo de usuarios y roles del sistema ERP ayuda a controlar los accesos y permisos del personal en las ocho sedes?
+\end{enumerate}
+
+\section{Justificación}
+
+El problema central de Fusión San Roque no es la falta de recursos humanos ni un volumen de operaciones que exceda su capacidad instalada, sino la ausencia de un sistema que integre la información de sus ocho sedes en un solo lugar. Hoy, cada local genera sus propios datos de inventario, ventas y caja sin que esa información llegue a la administración central de manera oportuna. Eso produce errores que se acumulan, pérdidas que no se detectan y decisiones que se toman con datos incompletos. Desarrollar un sistema ERP a medida es la respuesta más adecuada a ese problema, porque permite unificar en una sola plataforma los módulos de inventario, pedidos, producción, caja y facturación electrónica para todos los locales.
+
+Haro et al.\ (2023) demostraron que los sistemas ERP reducen los errores manuales y la duplicidad de tareas en pymes latinoamericanas, siempre que la implementación se adapte a cómo trabaja la organización. Muñoz Escudero (2024) encontró resultados similares en el sector servicios de Panamá, donde centralizar los datos mejoró notablemente la calidad de la información disponible para tomar decisiones. Más cerca del contexto peruano, Caceda Ugaz (2022) y Quispe Figueroa et al.\ (2024) reportaron mejoras concretas en gestión contable e inventarial en empresas de Lima y Cusco respectivamente. Ninguno de esos estudios aborda el sector gastronómico multisede en una ciudad andina como Andahuaylas.
+
+En términos operativos, el impacto esperado es directo. Con el sistema implementado, el administrador podrá ver en tiempo real qué hay en el almacén de cada sede, cuánto se ha vendido y cómo están las cajas, sin depender de reportes manuales que siempre llegan tarde. El kardex digital registrará automáticamente cada movimiento de inventario, lo que permitirá detectar mermas antes de que se conviertan en pérdidas significativas. El módulo de pedidos por código QR reducirá los tiempos de atención y los errores de transcripción que hoy generan fricciones entre el salón y la cocina. La integración con la API de SUNAT, por su lado, garantizará que la emisión de comprobantes electrónicos se realice de forma correcta y oportuna, cerrando una brecha tributaria que la empresa también necesita resolver.
+
+Para el desarrollo del sistema se usa la metodología RUP. El sistema involucra ocho tipos de actores con funciones distintas y seis módulos que deben trabajar de manera integrada sobre una infraestructura multisede. Esa complejidad requiere una metodología que permita definir bien la arquitectura antes de construir, gestionar los riesgos de integración desde el inicio y verificar la calidad en cada iteración. Kruchten (2004) explica que RUP fue diseñado precisamente para ese tipo de proyectos. El levantamiento de requerimientos, que combina entrevistas, observación directa y revisión documental, se va a hacer con el gerente general y con los trabajadores que conocen los procesos de cada área.
+
+\section{Objetivos}
+
+\subsection{Objetivo general}
+
+Desarrollar e implementar un sistema ERP que optimice la eficiencia operativa en los procesos de inventario, pedidos, caja y facturación electrónica de la empresa Fusión San Roque, Andahuaylas, 2026.
+
+\subsection{Objetivos específicos}
+
+\begin{enumerate}
+  \item Desarrollar el módulo de inventario del sistema ERP para mejorar el control de stock mediante registros en tiempo real, alertas de stock mínimo y trazabilidad de movimientos a través del kardex digital en las ocho sedes.
+  \item Desarrollar el módulo de pedidos del sistema ERP para optimizar los tiempos de atención mediante pedidos por código QR y seguimiento de estados en tiempo real.
+  \item Desarrollar el módulo de caja y facturación electrónica del sistema ERP para mejorar el control financiero mediante la integración con la API de SUNAT y la unificación de los registros contables por sede.
+  \item Desarrollar el módulo de producción del sistema ERP para manejar las órdenes de trabajo y controlar los insumos que se usan en las ocho sedes.
+  \item Desarrollar el módulo de usuarios y roles del sistema ERP para controlar los accesos y permisos del personal en las ocho sedes.
+\end{enumerate}

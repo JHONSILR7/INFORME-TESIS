@@ -16,7 +16,12 @@
 \usepackage{caption}
 \usepackage{pdflscape}
 \usepackage{multirow}
+\usepackage{tabularx}
 \usepackage{float}
+\newcolumntype{J}{>{\RaggedRight\arraybackslash}X}
+\newcommand{\notaTabla}[1]{%
+  \vspace{-4pt}\par\noindent{\footnotesize\textit{Nota.} #1}\par\vspace{8pt}%
+}
 \usepackage{array}
 \usepackage{setspace}
 \usepackage{indentfirst}

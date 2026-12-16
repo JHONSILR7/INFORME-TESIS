@@ -1,0 +1,34 @@
+\babel@toc {spanish}{}\relax 
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {4.1}{\ignorespaces Diagrama de casos de uso - Actor Almacenero\relax }}{38}{figure.caption.46}%
+\contentsline {figure}{\numberline {4.2}{\ignorespaces Diagrama de casos de uso - Actor Administrador\relax }}{38}{figure.caption.47}%
+\contentsline {figure}{\numberline {4.3}{\ignorespaces Diagrama de casos de uso - Actor Cajero\relax }}{39}{figure.caption.48}%
+\contentsline {figure}{\numberline {4.4}{\ignorespaces Diagrama de casos de uso - Actor Cliente\relax }}{40}{figure.caption.49}%
+\contentsline {figure}{\numberline {4.5}{\ignorespaces Diagrama de casos de uso - Actor Mesero\relax }}{40}{figure.caption.50}%
+\contentsline {figure}{\numberline {4.6}{\ignorespaces Diagrama de casos de uso - Actor Cocina\relax }}{41}{figure.caption.51}%
+\contentsline {figure}{\numberline {4.7}{\ignorespaces Diagrama de casos de uso - Actor Barrista\relax }}{42}{figure.caption.52}%
+\contentsline {figure}{\numberline {4.8}{\ignorespaces Diagrama de casos de uso - Actor Repartidor\relax }}{42}{figure.caption.53}%
+\contentsline {figure}{\numberline {4.9}{\ignorespaces Diagrama de secuencia - CU-01: Registrar entrada de productos\relax }}{49}{figure.caption.64}%
+\contentsline {figure}{\numberline {4.10}{\ignorespaces Diagrama de secuencia - CU-02: Realizar pedido desde mesa\relax }}{50}{figure.caption.65}%
+\contentsline {figure}{\numberline {4.11}{\ignorespaces Diagrama de secuencia - CU-03: Emitir comprobante electrónico\relax }}{51}{figure.caption.66}%
+\contentsline {figure}{\numberline {4.12}{\ignorespaces Diagrama de secuencia - CU-04: Gestionar comandas de barra\relax }}{52}{figure.caption.67}%
+\contentsline {figure}{\numberline {4.13}{\ignorespaces Diagrama de secuencia - CU-05: Enviar ubicación de repartidor\relax }}{53}{figure.caption.68}%
+\contentsline {figure}{\numberline {4.14}{\ignorespaces Diagrama de actividad - Registrar entrada de productos\relax }}{54}{figure.caption.69}%
+\contentsline {figure}{\numberline {4.15}{\ignorespaces Diagrama de actividad - Flujo completo de pedido en mesa (cliente, mesero, cocina, cajero)\relax }}{55}{figure.caption.70}%
+\contentsline {figure}{\numberline {4.16}{\ignorespaces Diagrama de actividad - Procesar pago y emitir comprobante electrónico\relax }}{56}{figure.caption.71}%
+\contentsline {figure}{\numberline {4.17}{\ignorespaces Diagrama de clases del sistema ERP Fusión San Roque\relax }}{57}{figure.caption.72}%
+\contentsline {figure}{\numberline {4.18}{\ignorespaces Arquitectura general del sistema ERP Fusión San Roque\relax }}{58}{figure.caption.73}%
+\contentsline {figure}{\numberline {4.19}{\ignorespaces Arquitectura hexagonal del \textit {backend} (Go)\relax }}{59}{figure.caption.74}%
+\contentsline {figure}{\numberline {4.20}{\ignorespaces Arquitectura del \textit {frontend} (Next.js)\relax }}{59}{figure.caption.75}%
+\contentsline {figure}{\numberline {4.21}{\ignorespaces Interfaz de inicio de sesión del sistema ERP\relax }}{60}{figure.caption.77}%
+\contentsline {figure}{\numberline {4.22}{\ignorespaces Panel principal del sistema ERP, vista del administrador\relax }}{60}{figure.caption.79}%
+\contentsline {figure}{\numberline {4.23}{\ignorespaces Gestión de sedes del sistema ERP\relax }}{61}{figure.caption.81}%
+\contentsline {figure}{\numberline {4.24}{\ignorespaces Gestión de pisos por sede\relax }}{61}{figure.caption.82}%
+\contentsline {figure}{\numberline {4.25}{\ignorespaces Gestión de mesas por piso y sede\relax }}{62}{figure.caption.83}%
+\contentsline {figure}{\numberline {4.26}{\ignorespaces Gestión de empleados y asignación de roles por sede\relax }}{62}{figure.caption.85}%
+\contentsline {figure}{\numberline {4.27}{\ignorespaces Interfaz de creación y gestión de productos\relax }}{63}{figure.caption.87}%
+\contentsline {figure}{\numberline {4.28}{\ignorespaces Módulo de reportes operativos y gerenciales\relax }}{63}{figure.caption.89}%
+\addvspace {10\p@ }

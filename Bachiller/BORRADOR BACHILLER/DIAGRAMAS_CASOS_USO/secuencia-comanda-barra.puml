@@ -1,0 +1,20 @@
+@startuml secuencia-comanda-barra
+skinparam backgroundColor #FEFEFE
+skinparam defaultTextAlignment center
+
+actor "Barrista" as B
+participant "Sistema\nERP" as S
+participant "Mesero" as M
+
+B -> S: Consulta comandas\npendientes de barra
+activate S
+S --> B: Muestra pedidos agrupados\ncon tiempo transcurrido
+B -> S: Selecciona producto y marca\n«Iniciar preparación»
+S -> S: Actualiza estado\na EN_PREPARACION
+B -> S: Marca producto\ncomo «Listo»
+S -> S: Actualiza estado\na LISTO
+S --> M: Notifica producto\nlisto para servir (SSE)
+activate M
+deactivate M
+deactivate S
+@enduml

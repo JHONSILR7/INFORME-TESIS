@@ -1,0 +1,23 @@
+@startuml secuencia-ingreso-producto
+skinparam backgroundColor #FEFEFE
+skinparam defaultTextAlignment center
+
+actor "Almacenero" as A
+participant "Sistema\nERP" as S
+database "Kardex\nDigital" as K
+
+A -> S: Selecciona «Registrar entrada\nde productos»
+activate S
+S --> A: Muestra formulario de entrada
+A -> S: Completa producto, cantidad,\ncosto unitario y proveedor
+A -> S: Confirma el registro
+S -> S: Valida datos
+S -> K: Crea movimiento de entrada\n(producto, cantidad, saldo anterior,\nsaldo nuevo, usuario, fecha)
+activate K
+K --> S: Movimiento registrado
+deactivate K
+S -> S: Actualiza stock del producto
+S --> A: Muestra mensaje de confirmación
+deactivate S
+
+@enduml
