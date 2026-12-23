@@ -2,7 +2,7 @@
 
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
-\usepackage[spanish,es-tabla]{babel}
+\usepackage[spanish,es-tabla,es-nodecimaldot]{babel}
 \shorthandoff{>}
 
 % Formato general APA 7: Times New Roman equivalente, márgenes de
@@ -20,7 +20,7 @@
 \usepackage{pgfplots}
 \pgfplotsset{compat=1.18}
 \usepgfplotslibrary{statistics}
-\usetikzlibrary{babel}
+\usetikzlibrary{babel,positioning,arrows.meta}
 \definecolor{azulres}{HTML}{285879}
 \definecolor{ocreres}{HTML}{C38A3E}
 \usepackage{array}
@@ -29,6 +29,7 @@
 \usepackage{ragged2e}
 \usepackage{titlesec}
 \usepackage{tocloft}
+\usepackage{chngcntr}
 \usepackage{fancyhdr}
 \usepackage{xurl}
 \usepackage[hidelinks]{hyperref}
@@ -60,7 +61,7 @@
 \DeclareDelimFormat{nameyeardelim}{\addcomma\space}
 \DeclareDelimFormat[bib,biblist]{multinamedelim}{\addcomma\space}
 \DeclareDelimFormat[bib,biblist]{finalnamedelim}{%
-  \ifnumgreater{\value{liststop}}{2}{\finalandcomma}{}%
+  \ifnumgreater{\value{liststop}}{1}{\finalandcomma}{}%
   \addspace\&\space}
 \DeclareFieldFormat[article]{title}{#1\isdot}
 \DeclareFieldFormat[article]{journaltitle}{\mkbibemph{#1}}
@@ -68,8 +69,11 @@
 \DeclareFieldFormat[article]{number}{\mkbibparens{#1}}
 \DeclareFieldFormat[article]{pages}{#1}
 \DeclareFieldFormat[article]{eid}{#1}
+\DeclareFieldFormat[inproceedings]{title}{#1\isdot}
+\DeclareFieldFormat[inproceedings]{booktitle}{\mkbibemph{#1}}
 \DeclareFieldFormat[thesis]{title}{\mkbibemph{#1}}
 \DeclareFieldFormat[online]{title}{\mkbibemph{#1}}
+\DeclareListFormat{publisher}{#1\addperiod}
 \DeclareFieldFormat{doi}{\url{https://doi.org/#1}}
 \DeclareFieldFormat{url}{\url{#1}}
 \urlstyle{same}
@@ -83,7 +87,7 @@
   \renewcommand*{\finalandcomma}{\addcomma}%
   \DeclareDelimFormat{multinamedelim}{\addcomma\space}%
   \DeclareDelimFormat{finalnamedelim}{%
-    \ifnumgreater{\value{liststop}}{2}{\finalandcomma}{}%
+    \ifnumgreater{\value{liststop}}{1}{\finalandcomma}{}%
     \addspace\&\space}}
 
 % Artículos: Autor. (Año). Título. Revista, volumen(número), páginas. DOI
@@ -105,6 +109,28 @@
     {\setunit{\addcomma\space}\printfield{pages}}%
   \newunit\newblock
   \printfield{doi}%
+  \usebibmacro{finentry}\par}
+
+% Ponencias: Autor. (Año). Título. En Título de actas, páginas. Editorial. DOI
+\DeclareBibliographyDriver{inproceedings}{%
+  \usebibmacro{bibindex}%
+  \usebibmacro{begentry}%
+  \printfield{usera}%
+  \setunit{\addspace}%
+  \printtext[parens]{\printdate}%
+  \newunit\newblock
+  \printfield{title}%
+  \newunit\newblock
+  \printtext{En\space}%
+  \printfield{booktitle}%
+  \iffieldundef{pages}
+    {}
+    {\setunit{\addcomma\space}\printfield{pages}}%
+  \newunit\newblock
+  \printlist{publisher}%
+  \iffieldundef{doi}
+    {}
+    {\setunit{\addspace}\printfield{doi}}%
   \usebibmacro{finentry}\par}
 
 % Tesis: Autor. (Año). Título [Tipo de trabajo, Universidad]. URL
@@ -202,12 +228,35 @@
 \setcounter{secnumdepth}{2}
 \setcounter{tocdepth}{2}
 
+% Las tablas, figuras y ecuaciones usan numeración continua, no por capítulo.
+\counterwithout{table}{chapter}
+\counterwithout{figure}{chapter}
+\counterwithout{equation}{chapter}
+\newlistof{myequations}{loe}{Índice de ecuaciones}
+\newcommand{\equationentry}[1]{%
+  \addcontentsline{loe}{myequations}{\protect\numberline{\theequation}#1}}
+
 % Presentación uniforme del índice.
-\addto\captionsspanish{\renewcommand{\contentsname}{Índice}}
+\addto\captionsspanish{%
+  \renewcommand{\contentsname}{Índice de contenidos}%
+  \renewcommand{\listtablename}{Índice de tablas}%
+  \renewcommand{\listfigurename}{Índice de figuras}}
 \renewcommand{\cfttoctitlefont}{\hfill\normalfont\bfseries\normalsize}
 \renewcommand{\cftaftertoctitle}{\hfill\mbox{}\par}
 \setlength{\cftbeforetoctitleskip}{-0.75\baselineskip}
 \setlength{\cftaftertoctitleskip}{0.25\baselineskip}
+\renewcommand{\cftlottitlefont}{\hfill\normalfont\bfseries\normalsize}
+\renewcommand{\cftafterlottitle}{\hfill\mbox{}\par}
+\setlength{\cftbeforelottitleskip}{-0.75\baselineskip}
+\setlength{\cftafterlottitleskip}{0.25\baselineskip}
+\renewcommand{\cftloftitlefont}{\hfill\normalfont\bfseries\normalsize}
+\renewcommand{\cftafterloftitle}{\hfill\mbox{}\par}
+\setlength{\cftbeforeloftitleskip}{-0.75\baselineskip}
+\setlength{\cftafterloftitleskip}{0.25\baselineskip}
+\renewcommand{\cftloetitlefont}{\hfill\normalfont\bfseries\normalsize}
+\renewcommand{\cftafterloetitle}{\hfill\mbox{}\par}
+\setlength{\cftbeforeloetitleskip}{-0.75\baselineskip}
+\setlength{\cftafterloetitleskip}{0.25\baselineskip}
 \setlength{\cftbeforechapskip}{0pt}
 \renewcommand{\cftchapfont}{\normalfont}
 \renewcommand{\cftchappagefont}{\normalfont}
@@ -216,25 +265,27 @@
 \justifying
 \hyphenpenalty=10000
 \exhyphenpenalty=10000
+\pagenumbering{roman}
 
 %  CARÁTULA
 
 \begin{titlepage}
 \thispagestyle{empty}
+\addcontentsline{toc}{chapter}{Carátula}
 \begin{center}
 {\large\bfseries UNIVERSIDAD NACIONAL JOSÉ MARÍA ARGUEDAS}\\[0.2cm]
 {\normalsize\bfseries FACULTAD DE INGENIERÍA}\\[0.1cm]
 {\normalsize\bfseries ESCUELA PROFESIONAL DE INGENIERÍA DE SISTEMAS}\\[0.8cm]
 
-\includegraphics[width=6cm]{logo.jpg}\\[0.6cm]
+\includegraphics[width=5.5cm]{logo.jpg}\\[0.4cm]
 
-{\normalsize\bfseries TESIS}\\[0.15cm]
-{\small PARA OPTAR EL GRADO ACADÉMICO DE INGENIERO DE SISTEMAS}\\[0.5cm]
+{\normalsize\bfseries PROYECTO DE TESIS}\\[0.15cm]
+{\small PARA OPTAR EL TÍTULO PROFESIONAL DE INGENIERO DE SISTEMAS}\\[0.5cm]
 
 \rule{\textwidth}{1.5pt}\\[0.3cm]
 {\large\bfseries
-Impacto de la plataforma web ERP «VS» en la gestión operativa 
-de la empresa Fusión San Roque, Andahuaylas, 2026.
+Impacto de la plataforma web ERP ``VS'' en la gestión operativa
+de la empresa Fusión San Roque, Andahuaylas, 2027.
 }\\[0.3cm]
 \rule{\textwidth}{1.5pt}\\[1.2cm]
 
@@ -242,17 +293,64 @@ de la empresa Fusión San Roque, Andahuaylas, 2026.
   \textbf{Autores:} & Jhon Danny Silvera Rojas \\
                      & Juan Salomon Villano Castro \\[0.5cm]
   \textbf{Asesor:}  & Norma Lorena Catacora Flores \\
-\end{tabular}\\[2cm]
+\end{tabular}\\[1cm]
 
 \vfill
 {\normalsize Andahuaylas - Apurímac - Perú}\\[0.2cm]
-{\normalsize 2026}
+{\normalsize Diciembre de 2026}
 \end{center}
 \end{titlepage}
 \setcounter{page}{2}
+\phantomsection
+\begin{center}\textbf{Datos generales}\end{center}
+\addcontentsline{toc}{chapter}{Datos generales}
+\begin{tabular}{>{\bfseries}p{5.2cm}p{9.2cm}}
+Título del proyecto: & Impacto de la plataforma web ERP ``VS'' en la gestión operativa de la empresa Fusión San Roque, Andahuaylas, 2027.\\[0.2cm]
+Autores: & Jhon Danny Silvera Rojas; Juan Salomon Villano Castro.\\[0.2cm]
+Escuela profesional: & Ingeniería de Sistemas.\\[0.2cm]
+Correo electrónico: & Pendiente de registro por los autores.\\[0.2cm]
+Línea de investigación: & Pendiente de confirmación por la Escuela Profesional.\\[0.2cm]
+Área priorizada: & Pendiente de confirmación por la Escuela Profesional.\\[0.2cm]
+Lugar de ejecución: & Empresa Fusión San Roque, Andahuaylas, Apurímac.\\[0.2cm]
+Duración prevista: & Enero a diciembre de 2027.\\[0.2cm]
+Fecha de presentación: & Diciembre de 2026.
+\end{tabular}
+\clearpage
 
+\addcontentsline{toc}{chapter}{Índice de contenidos}
 \tableofcontents
 \clearpage
+\addcontentsline{toc}{chapter}{Índice de tablas}
+\listoftables
+\clearpage
+\addcontentsline{toc}{chapter}{Índice de figuras}
+\listoffigures
+\clearpage
+\addcontentsline{toc}{chapter}{Índice de ecuaciones}
+\listofmyequations
+\clearpage
+\chapter*{Lista de abreviaturas y siglas}
+\addcontentsline{toc}{chapter}{Lista de abreviaturas y siglas}
+\begin{description}
+  \item[API] Interfaz de programación de aplicaciones (\textit{Application Programming Interface}, en inglés).
+  \item[ERP] Planificación de recursos empresariales (\textit{Enterprise Resource Planning}, en inglés).
+  \item[HTTP] Protocolo de transferencia de hipertexto (\textit{Hypertext Transfer Protocol}, en inglés).
+  \item[IEC] Comisión Electrotécnica Internacional (\textit{International Electrotechnical Commission}, en inglés).
+  \item[IoT] Internet de las cosas (\textit{Internet of Things}, IoT, en inglés).
+  \item[ISO] Organización Internacional de Normalización (\textit{International Organization for Standardization}, en inglés).
+  \item[JSON] Notación de objetos de JavaScript (\textit{JavaScript Object Notation}, en inglés).
+  \item[REST] Transferencia de estado representacional (\textit{Representational State Transfer}, en inglés).
+  \item[RUP] Proceso Unificado de Rational (\textit{Rational Unified Process}, en inglés).
+  \item[SQL] Lenguaje de consultas estructuradas (\textit{Structured Query Language}, SQL, en inglés).
+  \item[SUNAT] Superintendencia Nacional de Aduanas y de Administración Tributaria.
+  \item[USB] Bus universal en serie (\textit{Universal Serial Bus}, USB, en inglés).
+  \item[VD] Variable dependiente.
+  \item[VI] Variable independiente.
+  \item[VPS] Servidor privado virtual (\textit{Virtual Private Server}, en inglés).
+  \item[VS] Denominación propia de la plataforma desarrollada por Villano y Silvera.
+\end{description}
+\clearpage
+\pagenumbering{arabic}
 
 % CAPÍTULOS
 \input{cap01-planteamiento}
@@ -260,7 +358,6 @@ de la empresa Fusión San Roque, Andahuaylas, 2026.
 \input{cap03-marco-teorico}
 \input{cap04-hipotesis}
 \input{cap05-metodologia}
-\input{cap06-resultados}
 \input{cap06-admin}
 
 \clearpage

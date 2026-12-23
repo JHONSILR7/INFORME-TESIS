@@ -1,4 +1,4 @@
-% Ocho fichas de recolección: cuatro VI y cuatro VD; veinte indicadores.
+% Ocho fichas de recolección: cuatro VI y cuatro VD; dieciséis indicadores.
 \newcolumntype{F}[1]{>{\RaggedRight\arraybackslash\hspace{0pt}}p{\dimexpr#1\linewidth-2\tabcolsep-1.5\arrayrulewidth\relax}}
 \newcommand{\seccion}[1]{\par\addvspace{5pt}\noindent\textbf{#1}\par\nobreak\smallskip}
 \newcommand{\tablaCampos}[1]{\begin{longtable}[l]{|F{.38}|F{.62}|}\hline\textbf{Campo} & \textbf{Registro}\\\hline#1\end{longtable}}
@@ -15,7 +15,7 @@
   \textbf{Técnica:} #4\par \textbf{Unidad de análisis:} #5\par
   \textbf{Aplicación:} #6\par}
 \newcommand{\instrucciones}[1]{}
-\newcommand{\contextoVI}{\seccion{II. Contexto}Versión de ERP VS: \rule{4cm}{.4pt}\par}
+\newcommand{\contextoVI}{\seccion{II. Contexto}Versión de ERP ``VS'': \rule{4cm}{.4pt}\par}
 \newcommand{\contextoVD}{\seccion{II. Contexto}Etapa: $\square$ Antes $\square$ Después\quad Sede: \rule{4cm}{.4pt}\par}
 \newcommand{\filasPapel}[1]{%
   \rule{0pt}{.58cm}1 #1\\\hline
@@ -33,10 +33,10 @@
 \newcommand{\finIndicadores}{}
 \newcommand{\cerrarFicha}{\endgroup}
 
-\anexoInstrumentos{B}{Instrumentos de la variable independiente: plataforma web ERP VS}
+\anexoInstrumentos{B}{Instrumentos de la variable independiente: plataforma web ERP ``VS''}
 \primeraFichatrue
 
-\iniciarFicha{VI-1}{Adecuación funcional}{plataforma web ERP VS (independiente)}
+\iniciarFicha{VI-1}{Adecuación funcional}{plataforma web ERP ``VS'' (independiente)}
  {revisión documental y prueba funcional}{un requisito y un caso de prueba}
  {desarrollo o aceptación, sobre una versión identificada; no usa Antes/Después}
  {VI-1A Requisitos y VI-1B Pruebas}
@@ -52,47 +52,47 @@
  {N.º & Caso ID & Requisito ID & Resultado esperado & Resultado observado & Aprobada S/N/NE & Evidencia}
  {& & & & & &}
 \inicioIndicadores
-\indicador{Porcentaje de funciones requeridas que fueron implementadas}{$\frac{\text{Implementada=S}}{\text{Implementada=S o N}}\times100$}{VI-1A: Implementada. Informe NE aparte.}{\%}
-\indicador{Porcentaje de pruebas funcionales aprobadas}{$\frac{\text{Aprobada=S}}{\text{Aprobada=S o N}}\times100$}{VI-1B: Aprobada; use el intento definido para la versión.}{\%}
+\indicador{Funciones requeridas implementadas}{$\frac{\text{Implementada=S}}{\text{Implementada=S o N}}\times100$}{VI-1A: Implementada. Informe NE aparte.}{\%}
+\indicador{Pruebas funcionales aprobadas}{$\frac{\text{Aprobada=S}}{\text{Aprobada=S o N}}\times100$}{VI-1B: Aprobada; use el intento definido para la versión.}{\%}
 \finIndicadores\cerrarFicha
 
-\iniciarFicha{VI-2}{Eficiencia de desempeño}{plataforma web ERP VS (independiente)}
+\iniciarFicha{VI-2}{Eficiencia de desempeño}{plataforma web ERP ``VS'' (independiente)}
  {prueba de desempeño}{una solicitud de una operación principal}
  {desarrollo o aceptación, sobre una versión identificada; no usa Antes/Después}
  {VI-2 Desempeño}
-\instrucciones{Fije las operaciones principales y el tiempo esperado antes de probar. Registre una solicitud por fila, con F/H completas y evidencia.}
+\instrucciones{Fije las operaciones principales y la carga antes de probar. Registre una solicitud por fila, su tiempo de respuesta en milisegundos y la evidencia.}
 \contextoVI
 \seccion{III. Registro}
 \registro{VI-2. Desempeño (una fila por solicitud)}
- {|F{.05}|F{.15}|F{.22}|F{.15}|F{.15}|F{.13}|F{.15}|}
- {N.º & Solicitud ID & Operación principal & F/H inicio & F/H respuesta & Tiempo esperado (s) & Evidencia}
- {& & & & & &}
+ {|F{.06}|F{.18}|F{.30}|F{.20}|F{.26}|}
+ {N.º & Solicitud ID & Operación principal & Tiempo de respuesta (ms) & Evidencia}
+ {& & & &}
 \inicioIndicadores
-\indicador{Tiempo de respuesta de las operaciones principales}{Por solicitud: $(\mathrm{F/H\ respuesta}-\mathrm{F/H\ inicio})\times86400$. Informe el p95 por operación.}{VI-2: ambas F/H; solo pares válidos. No promedie percentiles.}{segundos}
-\indicador{Porcentaje de solicitudes respondidas dentro del tiempo esperado}{$\frac{\text{Dentro del tiempo=S}}{\text{Dentro del tiempo=S o N}}\times100$}{VI-2: compare Tiempo respuesta con Tiempo esperado.}{\%}
+\indicador{Percentil 95 del tiempo de respuesta}{Percentil 95 de los tiempos válidos por operación.}{VI-2: tiempo de respuesta. No promedie percentiles.}{ms}
+\indicador{Porcentaje de solicitudes atendidas en dos segundos o menos}{$\frac{\text{Tiempo de respuesta}\leq2000\text{ ms}}{\text{solicitudes evaluables}}\times100$}{VI-2: tiempo de respuesta.}{\%}
 \finIndicadores\cerrarFicha
 
-\iniciarFicha{VI-3}{Fiabilidad}{plataforma web ERP VS (independiente)}
- {prueba funcional y revisión de respuesta SUNAT}{una transacción y un comprobante electrónico de ensayo}
+\iniciarFicha{VI-3}{Fiabilidad}{plataforma web ERP ``VS'' (independiente)}
+ {prueba funcional y revisión de respuesta SUNAT beta}{una solicitud y un comprobante electrónico de ensayo}
  {desarrollo o aceptación, sobre una versión identificada; no usa Antes/Después}
- {VI-3A Transacciones y VI-3B Comprobantes}
-\instrucciones{Use datos de ensayo. En transacciones contraste el resultado esperado y marque si terminó sin errores. En comprobantes registre la respuesta final de SUNAT al corte.}
+ {VI-3A Solicitudes y VI-3B Comprobantes}
+\instrucciones{Use datos de ensayo. En solicitudes contraste el resultado esperado y marque si terminó sin errores. En comprobantes registre la respuesta final de SUNAT beta al corte.}
 \contextoVI
 \seccion{III. Registro}
-\registro{VI-3A. Transacciones (una fila por transacción)}
+\registro{VI-3A. Solicitudes (una fila por solicitud)}
  {|F{.04}|F{.14}|F{.16}|F{.22}|F{.22}|F{.11}|F{.11}|}
- {N.º & Transacción ID & Operación & Resultado esperado & Resultado observado & Sin errores S/N/NE & Evidencia}
+ {N.º & Solicitud ID & Operación & Resultado esperado & Resultado observado & Sin error S/N/NE & Evidencia}
  {& & & & & &}
 \registro{VI-3B. Comprobantes (una fila por comprobante)}
  {|F{.06}|F{.25}|F{.23}|F{.23}|F{.23}|}
- {N.º & Comprobante ID & F/H emisión & Estado SUNAT & Evidencia}
+ {N.º & Comprobante ID & F/H emisión & Estado SUNAT beta & Evidencia}
  {& & & &}
 \inicioIndicadores
-\indicador{Porcentaje de transacciones realizadas sin errores}{$\frac{\text{Sin errores=S}}{\text{Sin errores=S o N}}\times100$}{VI-3A: Sin errores.}{\%}
-\indicador{Porcentaje de comprobantes electrónicos aceptados por SUNAT}{$\frac{\text{Aceptados}}{\text{Aceptados+Rechazados+Pendientes}}\times100$}{VI-3B: Estado SUNAT y evidencia.}{\%}
+\indicador{Solicitudes sin error}{$\frac{\text{Sin error=S}}{\text{Sin error=S o N}}\times100$}{VI-3A: Sin error.}{\%}
+\indicador{Comprobantes aceptados por SUNAT beta}{$\frac{\text{Aceptados}}{\text{Aceptados+Rechazados+Pendientes}}\times100$}{VI-3B: Estado SUNAT beta y evidencia.}{\%}
 \finIndicadores\cerrarFicha
 
-\iniciarFicha{VI-4}{Seguridad}{plataforma web ERP VS (independiente)}
+\iniciarFicha{VI-4}{Seguridad}{plataforma web ERP ``VS'' (independiente)}
  {prueba de permisos por rol}{una acción o acceso con cuenta de ensayo}
  {desarrollo o aceptación, sobre una versión identificada; no usa Antes/Después}
  {VI-4 Seguridad}
@@ -104,8 +104,8 @@
  {N.º & Caso ID & Rol & Acción o recurso & Permiso esperado & Resultado observado & Evidencia}
  {& & & & & &}
 \inicioIndicadores
-\indicador{Porcentaje de permisos por rol aplicados correctamente}{$\frac{\text{Permiso correcto=S}}{\text{Permiso correcto=S o N}}\times100$}{VI-4: resultado esperado y observado.}{\%}
-\indicador{Porcentaje de accesos no autorizados bloqueados}{$\frac{\text{Bloqueado=S}}{\text{pruebas evaluables con esperado=Denegar}}\times100$}{VI-4: solo pruebas que debían denegarse.}{\%}
+\indicador{Permisos aplicados correctamente}{$\frac{\text{Permiso correcto=S}}{\text{Permiso correcto=S o N}}\times100$}{VI-4: resultado esperado y observado.}{\%}
+\indicador{Accesos no autorizados bloqueados}{$\frac{\text{Bloqueado=S}}{\text{pruebas evaluables con esperado=Denegar}}\times100$}{VI-4: solo pruebas que debían denegarse.}{\%}
 \finIndicadores\cerrarFicha
 
 \anexoInstrumentos{C}{Instrumentos de la variable dependiente: gestión operativa}
@@ -114,75 +114,59 @@
 \iniciarFicha{VD-1}{Pedidos}{gestión operativa (dependiente)}
  {observación directa y revisión documental}{un pedido recibido}
  {casos seleccionados por etapa y sede}{VD-1 Pedidos}
-\instrucciones{Inicio es la recepción de la solicitud y fin es la entrega completa. El tiempo requiere observación directa. Marque productos, cantidades y problema con S/N/NE.}
+\instrucciones{Registre el inicio del pedido y el momento de envío al área de preparación. Compruebe si el pedido fue entregado correctamente.}
 \contextoVD
 \seccion{III. Registro}
 \registro{VD-1. Pedidos (una fila por pedido)}
- {|F{.05}|F{.12}|F{.14}|F{.14}|F{.11}|F{.12}|F{.12}|F{.09}|F{.11}|}
- {N.º & Pedido ID & F/H inicio & F/H entrega & Estado & Productos correctos & Cantidades correctas & Problema & Evidencia}
- {& & & & & & & &}
+ {|F{.06}|F{.16}|F{.19}|F{.19}|F{.18}|F{.22}|}
+ {N.º & Pedido ID & F/H inicio del registro & F/H envío & Entregado correctamente S/N/NE & Evidencia}
+ {& & & & &}
 \inicioIndicadores
-\indicador{Tiempo promedio de atención de pedidos}{$\bar t=\frac{\sum m_i}{n}$, $m_i=(\mathrm{entrega}-\mathrm{inicio})\times1440$.}{Solo pedidos con observación directa y dos F/H válidas.}{minutos}
-\indicador{Porcentaje de pedidos entregados correctamente}{$PEC=\frac{PC}{N_e}\times100$. PC: entregado completo, productos S, cantidades S y problema N.}{VD-1: Estado y tres comprobaciones; $N_e$: pedidos evaluables.}{\%}
-\indicador{Porcentaje de pedidos con problemas}{$\frac{\text{Problema=S}}{\text{Problema=S o N}}\times100$}{VD-1: Problema. Informe NE aparte.}{\%}
+\indicador{Tiempo promedio de registro y envío}{$\bar t=\frac{\sum m_i}{n}$, $m_i=(\mathrm{envío}-\mathrm{inicio})\times1440$.}{Solo pedidos con dos F/H válidas.}{minutos}
+\indicador{Pedidos entregados correctamente}{$\frac{\text{Entregado correctamente=S}}{\text{Entregado correctamente=S o N}}\times100$}{VD-1: entrega correcta. Informe NE aparte.}{\%}
 \finIndicadores\cerrarFicha
 
 \iniciarFicha{VD-2}{Inventarios}{gestión operativa (dependiente)}
- {conteo físico y revisión documental}{un producto, una solicitud o un movimiento}
- {casos seleccionados por etapa y sede}{VD-2A Stock, VD-2B Solicitudes y VD-2C Movimientos}
-\instrucciones{Use la misma unidad y corte. En movimientos compruebe solo cantidad, fecha y motivo/documento; no exija campos que el backend no almacena.}
+ {conteo físico, observación y revisión documental}{un producto contado o una consulta de existencias}
+ {casos seleccionados por etapa y sede}{VD-2 Stock y consulta de existencias}
+\instrucciones{Use la misma unidad y corte para comparar el stock. Registre también el inicio y el resultado de cada consulta de existencias.}
 \contextoVD
 \seccion{III. Registro}
-\registro{VD-2A. Stock (una fila por producto contado)}
- {|F{.06}|F{.20}|F{.15}|F{.20}|F{.20}|F{.19}|}
- {N.º & Producto ID & Unidad & Stock sistema & Stock físico & Evidencia}
- {& & & & &}
-\registro{VD-2B. Solicitudes (una fila por producto solicitado)}
- {|F{.05}|F{.17}|F{.16}|F{.12}|F{.19}|F{.19}|F{.12}|}
- {N.º & Solicitud ID & Producto ID & Unidad & Cantidad solicitada & Disponible al momento & Evidencia}
- {& & & & & &}
-\registro{VD-2C. Movimientos (una fila por movimiento)}
- {|F{.06}|F{.20}|F{.18}|F{.18}|F{.20}|F{.18}|}
- {N.º & Movimiento ID & Cantidad registrada S/N/NE & Fecha registrada S/N/NE & Motivo/documento S/N/NE & Evidencia}
- {& & & & &}
+\registro{VD-2. Stock y consultas (una fila por producto o consulta)}
+ {|F{.05}|F{.13}|F{.09}|F{.13}|F{.13}|F{.17}|F{.17}|F{.13}|}
+ {N.º & Producto ID & Unidad & Stock sistema & Stock físico & F/H inicio consulta & F/H resultado & Evidencia}
+ {& & & & & & &}
 \inicioIndicadores
-\indicador{Porcentaje de productos con stock correcto}{$\frac{\text{Stock sistema=Stock físico}}{\text{productos con ambas cantidades}}\times100$}{VD-2A: cantidades de la misma unidad y corte.}{\%}
-\indicador{Porcentaje de solicitudes con falta de stock}{$\frac{\text{Disponible al momento < Solicitada}}{\text{solicitudes evaluables}}\times100$}{VD-2B: cantidades de la misma unidad.}{\%}
-\indicador{Porcentaje de movimientos con registro completo}{$\frac{\text{tres comprobaciones=S}}{\text{movimientos evaluables}}\times100$}{VD-2C: cantidad, fecha y motivo/documento.}{\%}
+\indicador{Productos con stock correcto}{$\frac{\text{Stock sistema=Stock físico}}{\text{productos con ambas cantidades}}\times100$}{VD-2: cantidades de la misma unidad y corte.}{\%}
+\indicador{Tiempo promedio de consulta de existencias}{$\bar t=\frac{\sum m_i}{n}$, $m_i=(\mathrm{resultado}-\mathrm{inicio})\times1440$.}{VD-2: consultas con dos F/H válidas.}{minutos}
 \finIndicadores\cerrarFicha
 
 \iniciarFicha{VD-3}{Producción}{gestión operativa (dependiente)}
- {revisión documental y observación}{una orden de producción}
- {casos seleccionados por etapa y sede}{VD-3A Órdenes y VD-3B Etapas}
-\instrucciones{En 3A, Completada es estado cerrado; En proceso y Pendiente son estados abiertos; Cancelada se informa aparte. En 3B registre una etapa por fila y compare su posición esperada con la registrada.}
+ {revisión documental y observación}{una consolidación de requerimientos}
+ {casos seleccionados por etapa y sede}{VD-3 Consolidación}
+\instrucciones{Registre el inicio y fin de cada consolidación y compare productos y cantidades con los requerimientos de origen.}
 \contextoVD
 \seccion{III. Registro}
-\registro{VD-3A. Órdenes (una fila por orden)}
- {|F{.06}|F{.19}|F{.19}|F{.19}|F{.18}|F{.19}|}
- {N.º & Orden ID & Fecha de corte & Fecha requerida & Estado & Evidencia}
- {& & & & &}
-\registro{VD-3B. Etapas (una fila por etapa comprobada)}
- {|F{.06}|F{.17}|F{.25}|F{.18}|F{.18}|F{.16}|}
- {N.º & Orden ID & Etapa de producción & Posición esperada & Posición registrada & Evidencia}
- {& & & & &}
+\registro{VD-3. Consolidación (una fila por consolidado)}
+ {|F{.05}|F{.15}|F{.16}|F{.16}|F{.18}|F{.14}|F{.16}|}
+ {N.º & Consolidación ID & F/H inicio & F/H fin & Documentos de origen & Correcta S/N/NE & Evidencia}
+ {& & & & & &}
 \inicioIndicadores
-\indicador{Porcentaje de órdenes de producción completadas}{$\frac{\text{Estado=Completada}}{\text{órdenes evaluables}}\times100$}{VD-3A: Estado. Canceladas se informan aparte.}{\%}
-\indicador{Porcentaje de órdenes vencidas y pendientes}{$\frac{\text{abiertas con corte posterior a requerida}}{\text{órdenes evaluables}}\times100$}{VD-3A: fechas y estado En proceso o Pendiente.}{\%}
-\indicador{Porcentaje de etapas completadas en el orden correcto}{$\frac{\text{Orden correcto=S}}{\text{Orden correcto=S o N}}\times100$}{VD-3B: posiciones esperada y registrada.}{\%}
+\indicador{Tiempo promedio de consolidación}{$\bar t=\frac{\sum m_i}{n}$, $m_i=(\mathrm{fin}-\mathrm{inicio})\times1440$.}{VD-3: consolidaciones con dos F/H válidas.}{minutos}
+\indicador{Requerimientos consolidados correctamente}{$\frac{\text{Correcta=S}}{\text{Correcta=S o N}}\times100$}{VD-3: contraste con documentos de origen.}{\%}
 \finIndicadores\cerrarFicha
 
 \iniciarFicha{VD-4}{Cajas}{gestión operativa (dependiente)}
  {revisión documental y observación}{un cierre de caja}
  {casos seleccionados por etapa y sede}{VD-4 Cierres}
-\instrucciones{Registre los montos en soles, la F/H del cierre y la F/H en que tesorería lo recibe. La diferencia es absoluta.}
+\instrucciones{Registre el inicio y fin de la elaboración del cierre y los montos en soles. La diferencia es absoluta.}
 \contextoVD
 \seccion{III. Registro}
 \registro{VD-4. Cierres (una fila por cierre)}
  {|F{.06}|F{.16}|F{.17}|F{.17}|F{.17}|F{.18}|F{.09}|}
- {N.º & Cierre ID & Monto esperado (S/) & Monto declarado (S/) & F/H cierre & F/H recepción tesorería & Evidencia}
+ {N.º & Cierre ID & F/H inicio & F/H fin & Monto esperado (S/) & Monto declarado (S/) & Evidencia}
  {& & & & & &}
 \inicioIndicadores
-\indicador{Diferencia promedio de caja}{$\frac{\sum |\text{declarado}-\text{esperado}|}{n}$}{VD-4: montos válidos registrados en soles.}{S/}
-\indicador{Porcentaje de cierres sin diferencias}{$\frac{\text{Diferencia absoluta=0}}{\text{cierres con ambos montos}}\times100$}{VD-4: montos esperado y declarado.}{\%}
-\indicador{Tiempo promedio de entrega del cierre a tesorería}{$\bar t=\frac{\sum m_i}{n}$, $m_i=(f_i-s_i)\times1440$.}{VD-4: $s_i$ es F/H cierre y $f_i$ es F/H recepción; use pares válidos.}{minutos}
+\indicador{Tiempo promedio de elaboración del cierre}{$\bar t=\frac{\sum m_i}{n}$, $m_i=(\mathrm{fin}-\mathrm{inicio})\times1440$.}{VD-4: cierres con dos F/H válidas.}{minutos}
+\indicador{Diferencia promedio absoluta de caja}{$\frac{\sum |\text{declarado}-\text{esperado}|}{n}$}{VD-4: montos válidos registrados en soles.}{S/}
 \finIndicadores\cerrarFicha

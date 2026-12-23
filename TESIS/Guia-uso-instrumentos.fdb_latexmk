@@ -1,7 +1,6 @@
 # Fdb version 4
-["pdflatex"] 1797012281.67575 "Guia-uso-instrumentos.tex" "Guia-uso-instrumentos.pdf" "Guia-uso-instrumentos" 1797012285.08992 0
+["pdflatex"] 1797011397.41241 "Guia-uso-instrumentos.tex" "Guia-uso-instrumentos.pdf" "Guia-uso-instrumentos" 1797011402.94319 0
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/newtx/ntx-ec-tlf.enc" 1640468671 2914 8283dfc24eaf1964346f843d7605c2b0 ""
-  "/usr/share/texlive/texmf-dist/fonts/enc/dvips/tex-gyre/q-ts1.enc" 1529098226 3124 3813fd4c981d99822890a2861b0d274c ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/jknappen/ec/ecrm1095.tfm" 1136768653 3584 929cdff2b7a8c11bd4d49fd68cb0ae70 ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/public/cm/cmr10.tfm" 1136768653 1296 45809c5a464d5f32c8f98ba97c1bb47f ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/public/newtx/ntx-Bold-tlf-t1.tfm" 1640468671 11304 f2348f846c9496e73c2ffa3ee3e37703 ""
@@ -18,11 +17,9 @@
   "/usr/share/texlive/texmf-dist/fonts/tfm/public/newtx/ntxsy7.tfm" 1634244313 1964 4014158e8fc3b36011b2c5716946c6e0 ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/public/newtx/ntxsyc.tfm" 1589834365 1028 2f6cbe812325cff65b38e4c0a517f4cb ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/public/newtx/ntxsym.tfm" 1589834365 1572 ee1610f2b8e0679b918f57086595f5a6 ""
-  "/usr/share/texlive/texmf-dist/fonts/tfm/public/tex-gyre/ts1-qtmr.tfm" 1255129411 1600 20cdf11dab97d5d39e847571f9314407 ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/public/txfonts/t1xtt.tfm" 1136768653 1384 8943063000d26272532f74ca134dfecd ""
   "/usr/share/texlive/texmf-dist/fonts/type1/public/newtx/ztmb.pfb" 1640468671 239149 b459cdf3364a26072e94167b64f425b2 ""
   "/usr/share/texlive/texmf-dist/fonts/type1/public/newtx/ztmr.pfb" 1640468671 269694 aaa4ec66041f739d25146321feddb50c ""
-  "/usr/share/texlive/texmf-dist/fonts/type1/public/tex-gyre/qtmr.pfb" 1255129411 133302 8dca243a80ecf4cfe00077d4bd995bd7 ""
   "/usr/share/texlive/texmf-dist/fonts/type1/public/txfonts/t1xtt.pfb" 1136849748 26301 f08b3c26ea42c3177a262c2ac37d6a91 ""
   "/usr/share/texlive/texmf-dist/tex/generic/babel-spanish/spanish.ldf" 1622145181 26965 3b6d1655ad716f98e788b1fb9f2e87b8 ""
   "/usr/share/texlive/texmf-dist/tex/generic/babel/babel.sty" 1676321701 151363 1f5971af3ef874d432e8fb43e0edb71d ""
@@ -66,7 +63,6 @@
   "/usr/share/texlive/texmf-dist/tex/latex/newtx/ot1minntx.fd" 1646341564 2292 afc44864f7d63e485c0ce1dbd16467eb ""
   "/usr/share/texlive/texmf-dist/tex/latex/newtx/t1ntxtlf.fd" 1641850547 2211 2794559346df5bbb0dbf1a757c3cc21f ""
   "/usr/share/texlive/texmf-dist/tex/latex/newtx/t1ntxtt.fd" 1336691118 1500 76616326ae68ec568910194063e7101c ""
-  "/usr/share/texlive/texmf-dist/tex/latex/newtx/ts1ntxtlf.fd" 1423006468 1219 06811c362a6c86c10e17f80577d8ceee ""
   "/usr/share/texlive/texmf-dist/tex/latex/newtx/untxexa.fd" 1376004569 558 91031960917530f42e0f8fc4d1db1550 ""
   "/usr/share/texlive/texmf-dist/tex/latex/newtx/untxmia.fd" 1596661975 3832 57dfbcfb6f19c9f63a28ca1bfda0abe2 ""
   "/usr/share/texlive/texmf-dist/tex/latex/newtx/untxsyc.fd" 1376004569 558 e8967b9c8273bc0c05b993fe92a9b757 ""
@@ -82,8 +78,8 @@
   "/usr/share/texlive/texmf-dist/web2c/texmf.cnf" 1775001600 40900 887e0dc8cac988a9e9c574af364cf837 ""
   "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1779768681.07228 998885 23179f66ac43882a5f2557ed83b4725d ""
   "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1779769348 6459126 c4b70596b6f4c2bad9bc57fcb8fa78a3 ""
-  "Guia-uso-instrumentos.aux" 1797012284.66418 1711 2d53c1cf07d4c7daea812c118bda6718 "pdflatex"
-  "Guia-uso-instrumentos.tex" 1797012262.51437 12893 15d91d851ab3ad4dd16b28f96b56baa9 ""
+  "Guia-uso-instrumentos.aux" 1797011401.98831 301 6b1c46df42839a4db640d6b7572b3b7c "pdflatex"
+  "Guia-uso-instrumentos.tex" 1797011339.11159 6271 eb3df0e37925dd918cabc2c7e12194d4 ""
   "instrumentos-guia.tex" 1797011027.93165 2078 0dcfd98a95627b0082f13ba61cce4912 ""
   (generated)
   "Guia-uso-instrumentos.aux"

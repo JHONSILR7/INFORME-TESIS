@@ -1,4 +1,4 @@
-"""Genera el libro de captura de las ocho fichas y sus veinte indicadores."""
+"""Genera el libro de captura de las ocho fichas y sus dieciséis indicadores."""
 from pathlib import Path
 
 import xlsxwriter
@@ -15,105 +15,76 @@ def minutes(start, end):
     return f'=IF(AND(ISNUMBER({start}{{r}}),ISNUMBER({end}{{r}}),{end}{{r}}>={start}{{r}}),({end}{{r}}-{start}{{r}})*1440,"")'
 
 
-def seconds(start, end):
-    return f'=IF(AND(ISNUMBER({start}{{r}}),ISNUMBER({end}{{r}}),{end}{{r}}>={start}{{r}}),({end}{{r}}-{start}{{r}})*86400,"")'
-
-
-# nombre, ficha, regla breve, indicadores, columnas, fórmulas, listas
 SHEETS = [
     ("VI-1A Requisitos", "VI-1 Adecuación funcional",
      "Una fila por función requerida de la versión evaluada.",
-     ["Porcentaje de funciones requeridas que fueron implementadas"],
+     ["Porcentaje de funciones requeridas implementadas"],
      VI_CONTEXT + ["Requisito ID", "Función requerida", "Implementada", "Evidencia"], {},
      {"Implementada": SNNE}),
     ("VI-1B Pruebas", "VI-1 Adecuación funcional",
      "Una fila por caso e intento. Fije el resultado esperado antes de ejecutar.",
-      ["Porcentaje de pruebas funcionales aprobadas"],
-      VI_CONTEXT + ["Caso ID", "Requisito ID", "Resultado esperado", "Resultado observado",
-                    "Aprobada", "Evidencia"], {}, {"Aprobada": SNNE}),
+     ["Porcentaje de pruebas funcionales aprobadas"],
+     VI_CONTEXT + ["Caso ID", "Requisito ID", "Resultado esperado", "Resultado observado",
+                   "Aprobada", "Evidencia"], {}, {"Aprobada": SNNE}),
     ("VI-2 Desempeño", "VI-2 Eficiencia de desempeño",
-     "Una fila por solicitud de una operación principal. Fije el tiempo esperado antes de probar.",
-     ["Tiempo de respuesta de las operaciones principales",
-      "Porcentaje de solicitudes respondidas dentro del tiempo esperado"],
-      VI_CONTEXT + ["Solicitud ID", "Operación principal", "F/H inicio", "F/H respuesta",
-                    "Tiempo esperado (s)", "Evidencia", "Tiempo respuesta (s)", "Dentro del tiempo"],
-      {"Tiempo respuesta (s)": seconds("D", "E"),
-       "Dentro del tiempo": '=IF(AND(ISNUMBER(F{r}),ISNUMBER(H{r})),IF(H{r}<=F{r},"S","N"),"")'}, {}),
-    ("VI-3A Transacciones", "VI-3 Fiabilidad", "Una fila por transacción de prueba.",
-     ["Porcentaje de transacciones realizadas sin errores"],
-     VI_CONTEXT + ["Transacción ID", "Operación", "Resultado esperado", "Resultado observado",
-                   "Sin errores", "Evidencia"], {}, {"Sin errores": SNNE}),
+     "Una fila por solicitud de una operación principal. Registre el tiempo de respuesta en milisegundos.",
+     ["Percentil 95 del tiempo de respuesta",
+      "Porcentaje de solicitudes atendidas en dos segundos o menos"],
+     VI_CONTEXT + ["Solicitud ID", "Operación principal", "Tiempo de respuesta (ms)",
+                   "Atendida en dos segundos o menos", "Evidencia"],
+     {"Atendida en dos segundos o menos": '=IF(ISNUMBER(D{r}),IF(D{r}<=2000,"S","N"),"")'}, {}),
+    ("VI-3A Solicitudes", "VI-3 Fiabilidad",
+     "Una fila por solicitud de prueba. Contraste el resultado esperado con el observado.",
+     ["Porcentaje de solicitudes sin error"],
+     VI_CONTEXT + ["Solicitud ID", "Operación", "Resultado esperado", "Resultado observado",
+                   "Sin error", "Evidencia"], {}, {"Sin error": SNNE}),
     ("VI-3B Comprobantes", "VI-3 Fiabilidad",
-     "Una fila por comprobante de ensayo; use la respuesta final de SUNAT al corte.",
-      ["Porcentaje de comprobantes electrónicos aceptados por SUNAT"],
-      VI_CONTEXT + ["Comprobante ID", "F/H emisión", "Estado SUNAT", "Evidencia", "Aceptado"],
-      {"Aceptado": '=IF(D{r}="","",IF(D{r}="Aceptado","S",IF(OR(D{r}="Rechazado",D{r}="Pendiente"),"N","")))'},
-      {"Estado SUNAT": ["Aceptado", "Rechazado", "Pendiente"]}),
+     "Una fila por comprobante de ensayo; registre el estado final comunicado por SUNAT beta.",
+     ["Porcentaje de comprobantes electrónicos aceptados por SUNAT beta"],
+     VI_CONTEXT + ["Comprobante ID", "F/H emisión", "Estado SUNAT beta", "Evidencia", "Aceptado"],
+     {"Aceptado": '=IF(D{r}="","",IF(D{r}="Aceptado","S",IF(OR(D{r}="Rechazado",D{r}="Pendiente"),"N","")))'},
+     {"Estado SUNAT beta": ["Aceptado", "Rechazado", "Pendiente"]}),
     ("VI-4 Seguridad", "VI-4 Seguridad",
      "Una fila por prueba de permiso. Incluya acciones permitidas y accesos que deban bloquearse.",
      ["Porcentaje de permisos por rol aplicados correctamente",
       "Porcentaje de accesos no autorizados bloqueados"],
-      VI_CONTEXT + ["Caso ID", "Rol", "Acción o recurso", "Permiso esperado", "Resultado observado",
-                    "Evidencia", "Permiso correcto", "Acceso no autorizado bloqueado"],
-      {"Permiso correcto": '=IF(OR(E{r}="",F{r}="",F{r}="NE"),"",IF(E{r}=F{r},"S","N"))',
-       "Acceso no autorizado bloqueado": '=IF(E{r}="Denegar",IF(OR(F{r}="",F{r}="NE"),"",IF(F{r}="Denegar","S","N")),"")'},
+     VI_CONTEXT + ["Caso ID", "Rol", "Acción o recurso", "Permiso esperado", "Resultado observado",
+                   "Evidencia", "Permiso correcto", "Acceso no autorizado bloqueado"],
+     {"Permiso correcto": '=IF(OR(E{r}="",F{r}="",F{r}="NE"),"",IF(E{r}=F{r},"S","N"))',
+      "Acceso no autorizado bloqueado": '=IF(E{r}="Denegar",IF(OR(F{r}="",F{r}="NE"),"",IF(F{r}="Denegar","S","N")),"")'},
      {"Permiso esperado": ["Permitir", "Denegar"], "Resultado observado": ["Permitir", "Denegar", "NE"]}),
     ("VD-1 Pedidos", "VD-1 Pedidos",
-     "Inicio = recepción de la solicitud; fin = entrega completa. El tiempo exige observación directa.",
-     ["Tiempo promedio de atención de pedidos", "Porcentaje de pedidos entregados correctamente",
-      "Porcentaje de pedidos con problemas"],
-      VD_CONTEXT + ["Pedido ID", "F/H inicio", "F/H entrega", "Estado", "Productos correctos",
-                    "Cantidades correctas", "Problema", "Evidencia",
-                    "Minutos atención", "Entregado correctamente", "Pedido con problema"],
-      {"Minutos atención": minutes("D", "E"),
-       "Entregado correctamente": '=IF(OR(F{r}="",G{r}="",H{r}="",I{r}=""),"",IF(OR(G{r}="NE",H{r}="NE",I{r}="NE"),"",IF(AND(F{r}="Entregado completo",G{r}="S",H{r}="S",I{r}="N"),"S","N")))',
-       "Pedido con problema": '=IF(OR(I{r}="",I{r}="NE"),"",I{r})'},
-     {"Etapa": ["Antes", "Después"], "Estado": ["Entregado completo", "Pendiente", "Cancelado"],
-      "Productos correctos": SNNE, "Cantidades correctas": SNNE, "Problema": SNNE}),
-    ("VD-2A Stock", "VD-2 Inventarios", "Una fila por producto contado, en la misma unidad y corte.",
-      ["Porcentaje de productos con stock correcto"],
-      VD_CONTEXT + ["Producto ID", "Unidad", "Stock sistema", "Stock físico", "Evidencia", "Stock correcto"],
-      {"Stock correcto": '=IF(AND(ISNUMBER(E{r}),ISNUMBER(F{r})),IF(E{r}=F{r},"S","N"),"")'},
+     "Una fila por pedido. Inicio = comienzo del registro; fin = envío al área de preparación.",
+     ["Tiempo promedio de registro y envío", "Porcentaje de pedidos entregados correctamente"],
+     VD_CONTEXT + ["Pedido ID", "F/H inicio del registro", "F/H envío", "Entregado correctamente",
+                   "Evidencia", "Minutos registro y envío"],
+     {"Minutos registro y envío": minutes("D", "E")},
+     {"Etapa": ["Antes", "Después"], "Entregado correctamente": SNNE}),
+    ("VD-2 Stock y consultas", "VD-2 Inventarios",
+     "Una fila por producto contado o consulta de existencias; use la misma unidad y corte para el stock.",
+     ["Porcentaje de productos con stock correcto", "Tiempo promedio de consulta de existencias"],
+     VD_CONTEXT + ["Producto ID", "Unidad", "Stock sistema", "Stock físico",
+                   "F/H inicio consulta", "F/H resultado", "Evidencia", "Stock correcto",
+                   "Minutos consulta"],
+     {"Stock correcto": '=IF(AND(ISNUMBER(E{r}),ISNUMBER(F{r})),IF(E{r}=F{r},"S","N"),"")',
+      "Minutos consulta": minutes("G", "H")},
      {"Etapa": ["Antes", "Después"]}),
-    ("VD-2B Solicitudes", "VD-2 Inventarios",
-     "Una fila por producto solicitado; compare en la misma unidad y en el momento de la solicitud.",
-     ["Porcentaje de solicitudes con falta de stock"],
-      VD_CONTEXT + ["Solicitud ID", "Producto ID", "Unidad", "Cantidad solicitada",
-                    "Cantidad disponible al momento", "Evidencia", "Falta de stock"],
-      {"Falta de stock": '=IF(AND(ISNUMBER(F{r}),ISNUMBER(G{r})),IF(G{r}<F{r},"S","N"),"")'},
+    ("VD-3 Consolidación", "VD-3 Producción",
+     "Una fila por consolidación de requerimientos; contraste productos y cantidades con los documentos de origen.",
+     ["Tiempo promedio de consolidación", "Porcentaje de requerimientos consolidados correctamente"],
+     VD_CONTEXT + ["Consolidación ID", "F/H inicio", "F/H fin", "Documentos de origen",
+                   "Correcta", "Evidencia", "Minutos consolidación"],
+     {"Minutos consolidación": minutes("D", "E")},
+     {"Etapa": ["Antes", "Después"], "Correcta": SNNE}),
+    ("VD-4 Cierres", "VD-4 Cajas",
+     "Una fila por cierre de caja. Registre inicio y fin de elaboración y montos en soles (S/).",
+     ["Tiempo promedio de elaboración del cierre", "Diferencia promedio absoluta de caja"],
+     VD_CONTEXT + ["Cierre ID", "F/H inicio", "F/H fin", "Monto esperado (S/)",
+                   "Monto declarado (S/)", "Evidencia", "Minutos elaboración",
+                   "Diferencia absoluta (S/)"],
+     {"Minutos elaboración": minutes("D", "E"),
+      "Diferencia absoluta (S/)": '=IF(AND(ISNUMBER(F{r}),ISNUMBER(G{r})),ABS(G{r}-F{r}),"")'},
      {"Etapa": ["Antes", "Después"]}),
-    ("VD-2C Movimientos", "VD-2 Inventarios",
-     "Una fila por movimiento; no exija otros datos si el sistema no los almacena.",
-     ["Porcentaje de movimientos con registro completo"],
-      VD_CONTEXT + ["Movimiento ID", "Cantidad registrada", "Fecha registrada",
-                    "Motivo/documento", "Evidencia", "Registro completo"],
-      {"Registro completo": '=IF(OR(D{r}="",E{r}="",F{r}=""),"",IF(OR(D{r}="NE",E{r}="NE",F{r}="NE"),"",IF(AND(D{r}="S",E{r}="S",F{r}="S"),"S","N")))'},
-      {"Etapa": ["Antes", "Después"],
-       "Cantidad registrada": SNNE, "Fecha registrada": SNNE, "Motivo/documento": SNNE}),
-    ("VD-3A Órdenes", "VD-3 Producción",
-     "Completada es estado cerrado. En proceso y Pendiente son abiertos; se consideran vencidos si la fecha de corte supera la requerida.",
-     ["Porcentaje de órdenes de producción completadas", "Porcentaje de órdenes vencidas y pendientes"],
-      VD_CONTEXT + ["Orden ID", "Fecha de corte", "Fecha requerida", "Estado", "Evidencia",
-                    "Completada", "Vencida y pendiente"],
-      {"Completada": '=IF(OR(F{r}="",F{r}="Cancelada"),"",IF(F{r}="Completada","S",IF(OR(F{r}="En proceso",F{r}="Pendiente"),"N","")))',
-       "Vencida y pendiente": '=IF(OR(NOT(ISNUMBER(D{r})),NOT(ISNUMBER(E{r})),F{r}="",F{r}="Cancelada"),"",IF(AND(D{r}>E{r},OR(F{r}="En proceso",F{r}="Pendiente")),"S","N"))'},
-     {"Etapa": ["Antes", "Después"], "Estado": ["Completada", "En proceso", "Pendiente", "Cancelada"]}),
-    ("VD-3B Etapas", "VD-3 Producción", "Una fila por etapa cuya posición pueda comprobarse.",
-      ["Porcentaje de etapas completadas en el orden correcto"],
-      VD_CONTEXT + ["Orden ID", "Etapa de producción", "Posición esperada", "Posición registrada",
-                    "Orden correcto", "Evidencia"],
-      {"Orden correcto": '=IF(AND(ISNUMBER(E{r}),ISNUMBER(F{r})),IF(E{r}=F{r},"S","N"),"")'},
-      {"Etapa": ["Antes", "Después"]}),
-    ("VD-4 Cierres", "VD-4 Cajas", "Una fila por cierre. Registre todos los montos en soles (S/).",
-     ["Diferencia promedio de caja", "Porcentaje de cierres sin diferencias",
-      "Tiempo promedio de entrega del cierre a tesorería"],
-      VD_CONTEXT + ["Cierre ID", "Monto esperado (S/)", "Monto declarado (S/)", "F/H cierre",
-                    "F/H recepción tesorería", "Evidencia", "Diferencia absoluta",
-                    "Cierre sin diferencia", "Minutos a tesorería"],
-      {"Diferencia absoluta": '=IF(AND(ISNUMBER(D{r}),ISNUMBER(E{r})),ABS(E{r}-D{r}),"")',
-       "Cierre sin diferencia": '=IF(AND(ISNUMBER(D{r}),ISNUMBER(E{r})),IF(D{r}=E{r},"S","N"),"")',
-       "Minutos a tesorería": minutes("F", "G")},
-      {"Etapa": ["Antes", "Después"]}),
 ]
 
 
@@ -131,24 +102,27 @@ def build(path=OUT):
     guide = wb.add_worksheet("Guía")
     guide.merge_range("A1:E1", "Guía de llenado", title)
     rules = [
-        "El libro contiene ocho fichas y veinte indicadores. Una fila representa un caso; no invente datos.",
+        "El libro contiene ocho fichas, diez bloques de registro y dieciséis indicadores. Una fila representa un caso; no invente datos.",
         "S = sí; N = no; NE = no evaluable por falta de evidencia. NE y vacío se excluyen del denominador y se informan aparte.",
         "F/H = fecha y hora completas (dd/mm/aaaa hh:mm:ss). Evidencia = código del documento, captura o fotografía de respaldo.",
-        "Las columnas verdes se calculan automáticamente. No las edite. Los porcentajes usan solo casos evaluables.",
+        "Las columnas verdes se calculan automáticamente y no se llenan en papel. Los porcentajes usan solo casos evaluables.",
         "VI se aplica durante desarrollo o aceptación sobre una versión identificada; no usa Antes/Después.",
         "VD usa Etapa y Sede. Antes/Después se analiza por separado y nunca se mezcla en un porcentaje o promedio.",
         "Promedio = suma de resultados válidos / número de casos válidos. No asigne cero a casos pendientes o no evaluables.",
-        "Pedidos: inicio es la recepción de la solicitud y fin la entrega completa; el tiempo requiere observación directa.",
-        "Órdenes: Completada es cerrada; En proceso y Pendiente son abiertas. Cancelada se informa aparte.",
-        "Desempeño: calcule el percentil 95 (p95) de los tiempos válidos por operación; no promedie percentiles.",
+        "VI-1A registra funciones requeridas; VI-1B, pruebas funcionales con resultado esperado fijado antes de ejecutar.",
+        "VI-2 registra tiempos de respuesta en milisegundos. Calcule el percentil 95 de los tiempos válidos por operación; no promedie percentiles.",
+        "VI-3A registra solicitudes; VI-3B, comprobantes de ensayo con el estado final de SUNAT beta. VI-4 contrasta permisos por rol.",
+        "VD-1: inicio = comienzo del registro; fin = envío al área de preparación. VD-2: misma unidad y corte para stock; F/H para la consulta.",
+        "VD-3: contraste productos y cantidades con los documentos de origen. VD-4: registre montos en soles (S/); la diferencia es absoluta.",
     ]
     for row, rule in enumerate(rules, 1):
         guide.merge_range(row, 0, row, 4, rule, note)
-        guide.set_row(row, 30)
+        guide.set_row(row, max(30, 15 * (len(rule) // 150 + 1)))
+    guide_header_row = len(rules) + 1
     guide_headers = ["Hoja", "Ficha", "Qué se registra", "Indicadores", "Filas disponibles"]
     for col, value in enumerate(guide_headers):
-        guide.write(11, col, value, header)
-    for row, (name, ficha, rule, inds, *_rest) in enumerate(SHEETS, 12):
+        guide.write(guide_header_row, col, value, header)
+    for row, (name, ficha, rule, inds, *_rest) in enumerate(SHEETS, guide_header_row + 1):
         values = [name, ficha, rule, "\n".join(inds), ROWS]
         for col, value in enumerate(values):
             guide.write(row, col, value, text)
@@ -157,8 +131,8 @@ def build(path=OUT):
     guide.set_column("B:B", 28)
     guide.set_column("C:D", 62)
     guide.set_column("E:E", 16)
-    guide.freeze_panes(12, 0)
-    guide.autofilter(11, 0, 11 + len(SHEETS), 4)
+    guide.freeze_panes(guide_header_row + 1, 0)
+    guide.autofilter(guide_header_row, 0, guide_header_row + len(SHEETS), 4)
 
     for name, ficha, rule, inds, headers, formulas, choices in SHEETS:
         sh = wb.add_worksheet(name)

@@ -1,68 +1,99 @@
 \chapter{Resultados}
 
 \section{Análisis descriptivo}
-Los resultados comparan los ocho indicadores de la gestión operativa antes y después de ERP VS. El pretest se realizó en las jornadas del 12 y el 15 de agosto de 2026, y el postest, el 8 y el 11 de diciembre de 2026; el conteo de stock y el consolidado de producción se registraron en la primera jornada de cada periodo. Por periodo se analizaron 25 pedidos, 20 productos de stock emparejados, 30 consultas de existencias, un consolidado de requerimientos y cuatro cierres de caja. No hubo datos faltantes ni casos no evaluables. Los cálculos se realizaron en Python 3.14.7 con NumPy 2.3.5 y SciPy 1.18.0.
 
-La tabla \ref{tab:res-descriptivos} presenta los resultados descriptivos de cada indicador. La estrella ($\star$) identifica los indicadores principales definidos en el capítulo metodológico.
+Esta sección presenta la línea de base de la gestión operativa de Fusión San Roque. El análisis se organiza en cuatro dimensiones: pedidos, inventarios, producción y cajas. Cada dimensión contiene tres indicadores, para un total de 12. Solo se muestran los datos del pretest que pueden relacionarse de manera directa con estos indicadores. El postest todavía no se ha aplicado y, por ello, figura como pendiente.
 
-\begingroup\footnotesize
-\renewcommand{\arraystretch}{1.05}
-\setlength{\tabcolsep}{3pt}
-\begin{longtable}{|>{\RaggedRight\arraybackslash}p{1.8cm}|>{\RaggedRight\arraybackslash}p{4.6cm}|>{\RaggedRight\arraybackslash}p{2.4cm}|>{\RaggedRight\arraybackslash}p{2.4cm}|>{\RaggedRight\arraybackslash}p{2.5cm}|}
-\caption{Resultados descriptivos pretest y postest por indicador}\label{tab:res-descriptivos}\\
+Los resultados se presentan en cuatro tablas. No se incluyen figuras porque no se dispone de los datos individuales necesarios para representar todos los indicadores de manera comparable. La estrella ($\star$) identifica el indicador principal de cada dimensión.
+
+\newcommand{\encabezadoResultados}{%
 \hline
-\textbf{Dimensión} & \textbf{Indicador} & \textbf{Pretest} & \textbf{Postest} & \textbf{Cambio} \\ \hline
-\endfirsthead
-\hline
-\textbf{Dimensión} & \textbf{Indicador} & \textbf{Pretest} & \textbf{Postest} & \textbf{Cambio} \\ \hline
-\endhead
-\hline
-\endfoot
-Pedidos & $\star$ Tiempo promedio de registro y envío (s) & 144,36 (21,14); Me=147 & 60,36 (8,06); Me=61 & $-$84,00 s ($-$58,19 \%) \\ \hline
-Pedidos & Porcentaje de pedidos entregados correctamente & 20/25 (80,00 \%) & 24/25 (96,00 \%) & $+$16,00 pp \\ \hline
-Inventarios & $\star$ Porcentaje de productos con stock correcto & 15/20 (75,00 \%) & 19/20 (95,00 \%) & $+$20,00 pp \\ \hline
-Inventarios & Tiempo promedio de consulta de existencias (s) & 154,17 (31,93); Me=149 & 1,00 (0,00); Me=1 & $-$153,17 s ($-$99,35 \%) \\ \hline
-Producción & Tiempo promedio de consolidación (s) & 2606 & 684 & $-$1922 s ($-$73,75 \%) \\ \hline
-Producción & $\star$ Porcentaje de consolidados correctos & 13/15 (86,67 \%) & 15/15 (100,00 \%) & $+$13,33 pp \\ \hline
-Cajas & Tiempo promedio de elaboración del cierre (s) & 460,25 (25,49); Me=453,5 & 192,00 (10,86); Me=192,5 & $-$268,25 s ($-$58,28 \%) \\ \hline
-Cajas & $\star$ Diferencia promedio absoluta de caja (S/) & 15,25 (5,85); Me=15,0 & 1,50 (1,29); Me=1,5 & $-$13,75 S/ ($-$90,16 \%) \\ \hline
+\textbf{Indicador} & \textbf{Unidad} & \textbf{Resultado pretest} & \textbf{n} & \textbf{Resultado postest} \\ \hline}
+
+\subsection{Gestión de pedidos}
+
+En esta dimensión se evaluaron 10 pedidos. El tiempo promedio de atención fue de 25,70 minutos y 8 de los 10 pedidos se entregaron correctamente.
+
+\begin{landscape}
+\begingroup
+\singlespacing\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.2}
+\begin{longtable}{|>{\RaggedRight\arraybackslash}p{7.2cm}|>{\centering\arraybackslash}p{2.2cm}|>{\centering\arraybackslash}p{4.5cm}|>{\centering\arraybackslash}p{1.5cm}|>{\centering\arraybackslash}p{3.5cm}|}
+\caption{Resultados de la gestión de pedidos}\label{tab:res-pedidos}\\
+\encabezadoResultados\endfirsthead
+\encabezadoResultados\endhead
+$\star$ Tiempo promedio de atención & min & 25,70 $\pm$ 5,08 & 10 & Pend. \\ \hline
+Pedidos entregados correctamente & n (\%) & 8/10 (80,00 \%) & 10 & Pend. \\ \hline
+Pedidos con problemas & n (\%) & 2/10 (20,00 \%) & 10 & Pend. \\ \hline
 \end{longtable}
-
-\noindent\textit{Nota.} $\star$ = indicador principal. En tiempos y diferencias monetarias, cada periodo presenta media (desviación estándar); Me = mediana. En porcentajes se presenta n/N (\%). En el tiempo de consolidación n = 1 por periodo y el valor coincide con la media y la mediana; el porcentaje de consolidados se calculó sobre 15 líneas de producto por periodo. El cambio es el postest menos el pretest; en tiempos y diferencias, el porcentaje entre paréntesis es el cambio relativo; en porcentajes, pp = puntos porcentuales. La muestra por periodo fue de 25 pedidos, 20 productos emparejados, 30 consultas, un consolidado y cuatro cierres.
+\vspace{-0.5\baselineskip}
+\noindent\textit{Nota.} n = número de casos; $\pm$ = más/menos una desviación estándar. Pend. significa que el dato todavía no está disponible y no representa un valor de cero. El pretest comprende solo 10 pedidos, por lo que los resultados deben interpretarse con cautela. $\star$ = indicador principal.\par
 \endgroup
+\end{landscape}
 
-\section{Verificación de supuestos y elección de pruebas}
-El tiempo de registro y envío de pedidos no rechazó normalidad en el pretest (Shapiro-Wilk $W=0{,}944$; $p=0{,}184$) ni en el postest ($W=0{,}977$; $p=0{,}817$), pero la prueba de Levene rechazó igualdad de varianzas ($F=9{,}68$; $p=0{,}003$); por ello se aplicó la prueba $t$ de Welch. En consultas, el pretest no rechazó normalidad ($W=0{,}972$; $p=0{,}582$), mientras que el postest tuvo varianza cero porque las 30 duraciones fueron de 1 s; al no poder asumir normalidad ni homocedasticidad, se usó la prueba $U$ de Mann-Whitney bilateral.
+\subsection{Gestión de inventarios}
 
-Para el porcentaje de pedidos correctos, con casos independientes y frecuencias pequeñas, se usó la prueba exacta de Fisher. Para el porcentaje de stock, los mismos 20 productos se evaluaron en ambos periodos, por lo que se usó la prueba exacta de McNemar sobre los pares discordantes: cuatro pares mejoraron y ninguno empeoró. Producción y cajas no se sometieron a prueba inferencial porque el plan muestral definió su comparación como descriptiva, debido a que producción cuenta con un consolidado por periodo y cajas con cuatro cierres por periodo.
+Los indicadores de inventarios usan denominadores distintos: 10 productos, 6 solicitudes y 8 movimientos. Por ello, sus porcentajes no deben compararse como si provinieran de una misma muestra.
 
-\section{Contraste de hipótesis}
-La tabla \ref{tab:res-pruebas} presenta las pruebas aplicadas a los indicadores que admitían contraste inferencial. Se conservó el nivel $\alpha=0{,}0125$ para los indicadores principales, según el ajuste de Bonferroni preespecificado; los indicadores secundarios se reportan como evidencia complementaria con $\alpha=0{,}05$.
-
-\begingroup\small
-\begin{longtable}{|>{\RaggedRight\arraybackslash}p{3.6cm}|>{\RaggedRight\arraybackslash}p{2.35cm}|>{\RaggedRight\arraybackslash}p{2.2cm}|>{\centering\arraybackslash}p{1.25cm}|>{\RaggedRight\arraybackslash}p{4.2cm}|}
-\caption{Pruebas de contraste pretest-postest}\label{tab:res-pruebas}\\
-\hline
-\textbf{Indicador} & \textbf{Prueba} & \textbf{Estadístico / resultado} & \textbf{\textit{p}} & \textbf{IC 95\,\% / efecto} \\ \hline
-\endfirsthead
-\hline
-\textbf{Indicador} & \textbf{Prueba} & \textbf{Estadístico / resultado} & \textbf{\textit{p}} & \textbf{IC 95\,\% / efecto} \\ \hline
-\endhead
-\hline
-\endfoot
-Tiempo de registro y envío de pedidos ($\star$) & Welch & $t(30{,}84)=18{,}56$ & $<0{,}001$ & Dif. [$-$93,23; $-$74,77] s; $g=-5{,}17$ \\ \hline
-Porcentaje de productos con stock correcto ($\star$) & McNemar exacto & 4 vs. 0 pares & 0,125 & 4 mejoran; 0 empeoran \\ \hline
-Porcentaje de pedidos entregados correctamente & Fisher exacto & OR $=6{,}00$ & 0,189 & Dif. [$-$3,12; 35,41] pp \\ \hline
-Tiempo de consulta de existencias & Mann-Whitney & $U=0{,}000$ & $<0{,}001$ & $r_b=-1{,}00$ \\ \hline
+\begin{landscape}
+\begingroup
+\singlespacing\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.2}
+\begin{longtable}{|>{\RaggedRight\arraybackslash}p{7.2cm}|>{\centering\arraybackslash}p{2.2cm}|>{\centering\arraybackslash}p{4.5cm}|>{\centering\arraybackslash}p{1.5cm}|>{\centering\arraybackslash}p{3.5cm}|}
+\caption{Resultados de la gestión de inventarios}\label{tab:res-inventarios}\\
+\encabezadoResultados\endfirsthead
+\encabezadoResultados\endhead
+$\star$ Productos con stock correcto & n (\%) & 7/10 (70,00 \%) & 10 & Pend. \\ \hline
+Solicitudes con falta de stock & n (\%) & 2/6 (33,33 \%) & 6 & Pend. \\ \hline
+Movimientos con registro completo & n (\%) & 8/8 (100,00 \%) & 8 & Pend. \\ \hline
 \end{longtable}
-
-\noindent\textit{Nota.} Pruebas bilaterales. En McNemar, los pares son los 20 productos evaluados en ambos periodos. En Mann-Whitney, $U$ se calculó con el postest frente al pretest; $r_b$ es la correlación biserial de rangos y su signo negativo indica menores tiempos en el postest. $g$ = tamaño del efecto de Hedges; OR = razón de momios del postest respecto del pretest; pp = puntos porcentuales. El intervalo de confianza de la diferencia de proporciones se calculó por el método de Newcombe. $\star$ = indicador principal.
+\vspace{-0.5\baselineskip}
+\noindent\textit{Nota.} n = número de casos. Pend. significa que el dato todavía no está disponible y no representa un valor de cero. Las muestras son pequeñas y cada indicador tiene su propio denominador. El resultado de 8/8 movimientos con registro completo requiere contrastarse con los documentos de respaldo. $\star$ = indicador principal.\par
 \endgroup
+\end{landscape}
 
-\subsection{Decisión sobre las hipótesis}
-Con el nivel $\alpha=0{,}0125$, el tiempo de registro y envío de pedidos fue el único indicador principal con prueba inferencial que rechazó su hipótesis nula ($p<0{,}001$); el porcentaje de stock correcto no alcanzó significancia ($p=0{,}125$). En consecuencia, se rechaza la hipótesis general nula y se concluye que ERP VS tuvo un impacto estadísticamente significativo en la gestión operativa, sostenido por la dimensión de pedidos. Este resultado no permite afirmar que todas las dimensiones mejoraron significativamente.
+\subsection{Gestión de producción}
 
-En pedidos, la disminución del tiempo de registro y envío respalda la hipótesis específica de la dimensión; el porcentaje de pedidos correctos aumentó, pero su contraste no fue significativo ($p=0{,}189$). En inventarios, el porcentaje de stock correcto no mostró cambio significativo ($p=0{,}125$), por lo que la hipótesis específica no se sustenta con su indicador principal; no obstante, el tiempo de consulta, indicador secundario, se redujo significativamente ($p<0{,}001$) y constituye evidencia complementaria de mejora. En producción y cajas no se aplicó prueba inferencial: los resultados descriptivos muestran menores tiempos y diferencias, así como mayor porcentaje de consolidados correctos en producción, pero no permiten declarar significancia estadística.
+Los resultados previos disponibles permiten identificar 3 órdenes completadas de un total de 5. La situación de las otras 2 órdenes se presenta solo como una derivación provisional y debe comprobarse con la fecha requerida y el estado de cada orden.
 
-\section{Limitaciones del análisis}
-El diseño preexperimental de un solo grupo, sin control ni asignación aleatoria, no permite atribuir causalmente los cambios a ERP VS. Los resultados de producción y cajas son descriptivos debido al reducido número de casos por periodo. El porcentaje de stock se basa en 20 productos emparejados y el de pedidos correctos en 25 pedidos por periodo. Además, las fechas efectivas del postest no coincidieron con el criterio inicial de miércoles y sábado del plan muestral, y las consultas del postest se registraron en segundos enteros con un valor mínimo de 1 s, por lo que la duración real pudo ser menor que la registrada. La generalización se limita a las operaciones observadas en la empresa.
+\begin{landscape}
+\begingroup
+\singlespacing\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.2}
+\begin{longtable}{|>{\RaggedRight\arraybackslash}p{7.2cm}|>{\centering\arraybackslash}p{2.2cm}|>{\centering\arraybackslash}p{4.5cm}|>{\centering\arraybackslash}p{1.5cm}|>{\centering\arraybackslash}p{3.5cm}|}
+\caption{Resultados de la gestión de producción}\label{tab:res-produccion}\\
+\encabezadoResultados\endfirsthead
+\encabezadoResultados\endhead
+$\star$ Órdenes completadas & n (\%) & 3/5 (60,00 \%) & 5 & Pend. \\ \hline
+Órdenes vencidas y pendientes (derivación provisional) & n (\%) & 2/5 (40,00 \%) & 5 & Pend. \\ \hline
+Etapas realizadas en el orden correcto & n (\%) & Pend. (no hay datos) & Pend. & Pend. \\ \hline
+\end{longtable}
+\vspace{-0.5\baselineskip}
+\noindent\textit{Nota.} n = número de casos. Pend. significa que el dato todavía no está disponible y no representa un valor de cero. El 2/5 (40,00 \%) se deriva provisionalmente de los estados disponibles; no confirma por sí solo que las órdenes estén vencidas y pendientes. Se debe comprobar la fecha requerida y el estado de cada orden. No hay datos para evaluar el orden de las etapas. El total de cinco órdenes es pequeño, por lo que los resultados deben interpretarse con cautela. $\star$ = indicador principal.\par
+\endgroup
+\end{landscape}
+
+\subsection{Gestión de cajas}
+
+En esta dimensión solo se dispone de un cierre de caja. La diferencia observada fue de S/ 5,00 y ese único cierre presentó una diferencia.
+
+\begin{landscape}
+\begingroup
+\singlespacing\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.2}
+\begin{longtable}{|>{\RaggedRight\arraybackslash}p{7.2cm}|>{\centering\arraybackslash}p{2.2cm}|>{\centering\arraybackslash}p{4.5cm}|>{\centering\arraybackslash}p{1.5cm}|>{\centering\arraybackslash}p{3.5cm}|}
+\caption{Resultados de la gestión de cajas}\label{tab:res-cajas}\\
+\encabezadoResultados\endfirsthead
+\encabezadoResultados\endhead
+$\star$ Diferencia promedio de caja & S/ & 5,00 & 1 & Pend. \\ \hline
+Cierres sin diferencias & n (\%) & 0/1 (0,00 \%) & 1 & Pend. \\ \hline
+Tiempo de entrega a tesorería & min & Pend. (no hay fecha de recepción) & Pend. & Pend. \\ \hline
+\end{longtable}
+\vspace{-0.5\baselineskip}
+\noindent\textit{Nota.} n = número de casos. Pend. significa que el dato todavía no está disponible y no representa un valor de cero. El 0/1 de cierres sin diferencias sí es un resultado observado. La diferencia promedio se basa en un solo cierre ($n = 1$), por lo que no permite describir el comportamiento habitual de las cajas. El tiempo de entrega a tesorería no puede calcularse porque no hay fecha de recepción. $\star$ = indicador principal.\par
+\endgroup
+\end{landscape}
