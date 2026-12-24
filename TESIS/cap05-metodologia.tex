@@ -1,170 +1,19 @@
 \chapter{Metodología de la investigación}
 
 \section{Tipo y nivel de investigación}
-Nuestra investigación será aplicada porque utilizará la plataforma web ERP ``VS'' para atender un problema concreto de Fusión San Roque. Tendrá enfoque cuantitativo, pues medirá tiempos, cantidades, errores y cumplimiento mediante registros verificables. Su nivel será explicativo; nuestro diseño con un solo grupo nos permitirá medir el cambio, pero no atribuir por sí solo todos los cambios a la intervención \parencite{hernandezMendoza2018,campbellStanley1963}.
-
-La plataforma web ERP ``VS'' es la variable independiente y la gestión operativa es la variable dependiente. Mediremos cada variable con ocho indicadores definidos en el capítulo III.
 
 \section{Diseño de investigación}
-Seguiremos un diseño preexperimental con un solo grupo, medido antes y después de implementar ERP ``VS'' \parencite{campbellStanley1963}. La Ecuación~\ref{eq:diseno} representa el diseño:
-\begin{equation}
-\label{eq:diseno}
-O_1\quad X\quad O_2.
-\end{equation}
-\equationentry{Diseño preexperimental con pretest y postest}
-\noindent\textit{Nota.} Adaptado de \textcite{campbellStanley1963}.\par
-$O_1$ representa la medición de los procesos actuales; $X$, la implementación de ERP ``VS''; y $O_2$, la medición posterior. Antes de $O_1$ fijaremos las fechas, la duración y las reglas de selección de ambos periodos. Registraremos sede, día, turno, tipo de operación y carga observada. Describiremos la carga con la misma regla y su fuente, sin suponer umbrales. Los datos de contexto que no tengan una columna propia irán en un adjunto con el código del caso. Registraremos la puesta en marcha y la adaptación por separado.
-
-En el capítulo VI proponemos $O_1$ en agosto y $O_2$ en octubre de 2027, sujetos a revisión, permisos y factibilidad. Podremos adelantar inicio, elaboración y construcción de RUP en un entorno de ensayo; comenzaremos el uso operativo de ERP ``VS'' después de cerrar $O_1$. Entre ambas mediciones separaremos la transición y la adaptación. Confirmaremos las fechas y la duración antes de $O_1$.
-
-Llevaremos una bitácora de cambios de personal, demanda, equipos, precios o reglas de trabajo que puedan influir en los resultados. Nuestro diseño no tiene un grupo de comparación externo y lo realizamos en una sola empresa; por ello, nuestras conclusiones sobre el impacto tendrán ese límite \parencite{nianogoEtAl2023}.
 
 \section{Población}
-\subsection{Características y delimitación}
-La población estará formada por las operaciones de pedidos, inventarios, producción y cajas de las sedes participantes de Fusión San Roque durante los periodos de medición de 2027.
-
-\subsection{Unidades de análisis}
-Usaremos como unidades de análisis el pedido, en gestión de pedidos; el producto contado y la consulta de existencias, en inventarios; la consolidación de requerimientos, en producción; y el cierre de caja, en cajas. Para evaluar ERP ``VS'' usaremos como unidades la función requerida, la prueba funcional, la solicitud de una operación principal, el comprobante electrónico y la prueba de acceso. Cada unidad tendrá un código para vincularla con su evidencia.
-
-\subsection{Ubicación y espacio temporal}
-Realizaremos el estudio en las sedes autorizadas de Fusión San Roque en Andahuaylas, Apurímac, durante 2027. Antes de la recolección registraremos con la empresa el número de sedes, los turnos, las fechas exactas y la cantidad de operaciones disponibles.
 
 \section{Muestra}
-\subsection{Técnicas de muestreo}
-Prepararemos una lista de operaciones elegibles por sede, dimensión, turno y día. Si la lista está completa, elegiremos casos al azar dentro de esos grupos y dejaremos constancia de cómo hicimos la selección. Para eventos poco frecuentes, como los cierres de caja, procuraremos revisar todos los casos del periodo si es posible. Si no contamos con una lista completa, informaremos qué parte pudimos observar y no presentaremos esa selección como aleatoria.
-
-Incluiremos las operaciones reales de las sedes y periodos elegidos. Dejaremos fuera las pruebas, demostraciones y operaciones ajenas al estudio. Una copia de captura no la contaremos como otro caso, pero conservaremos el registro original. Un duplicado operativo comprobado sí lo registraremos como posible error. Anotaremos las cancelaciones, órdenes pendientes, fallas y datos faltantes con su motivo, aunque afecten los resultados.
-
-\subsection{Tamaño y cálculo de muestra}
-Calcularemos la cantidad necesaria por separado para los cuatro indicadores principales de la sección 4.7; fijaremos el tamaño cuando conozcamos los datos requeridos. Tres indicadores son promedios: tiempo promedio de registro y envío, tiempo promedio de consolidación y diferencia promedio absoluta de caja. Si los casos de ambos periodos fueran independientes, usaremos el cálculo inicial de la Ecuación~\ref{eq:muestra}:
-\begin{equation}
-\label{eq:muestra}
-n\simeq\frac{2\sigma^2(z_{1-\alpha/2}+z_{1-\beta})^2}{\delta^2}.
-\end{equation}
-\equationentry{Tamaño inicial por periodo para comparar dos promedios}
-\noindent\textit{Nota.} Adaptado de \textcite{ranganathanEtAl2024}.\par
-Aquí $\sigma$ es la desviación estándar esperada, $\delta$ es el cambio mínimo que deseamos detectar, $\alpha=0.0125$ y $1-\beta=0.80$. El cuarto indicador principal es la proporción de productos con stock correcto. Para este usaremos un cálculo de dos proporciones; si observamos los mismos productos en ambos momentos, emplearemos un cálculo para datos emparejados. El piloto nos permitirá estimar las desviaciones estándar, las proporciones y el volumen disponible. Dejaremos escritos el procedimiento y sus datos de entrada antes de la medición final \parencite{ranganathanEtAl2024}. Si no alcanzamos la cantidad necesaria, presentaremos resultados descriptivos y explicaremos la limitación con la muestra disponible.
-
-Para cada resultado principal completaremos una hoja de cálculo de factibilidad: unidad de análisis, casos disponibles por sede y periodo, desviación estándar o proporción estimada en el piloto, cambio mínimo esperado, posible emparejamiento y dependencia entre registros. Confirmaremos esos valores y el tamaño final con la empresa.
 
 \section{Procedimiento de la investigación}
-\begin{enumerate}
-\item Solicitaremos autorización a la empresa, identificaremos sedes y procesos, y prepararemos la lista de operaciones que podremos observar.
-\item Revisaremos las fichas con especialistas y las probaremos en casos piloto. Contrastaremos la evidencia, corregiremos las instrucciones y repetiremos los casos afectados antes del cierre.
-\item Registraremos, antes de $O_1$, un plan fechado con versión y responsables: fechas, muestra, selección, resultados principales, emparejamiento, tratamiento de faltantes y análisis. Lo conservaremos; cada cambio posterior llevará fecha, motivo y distinción entre análisis previsto y exploratorio.
-\item Mediremos el funcionamiento actual de pedidos, inventarios, producción y cajas con observación y documentos de respaldo.
-\item Desarrollaremos e implementaremos ERP ``VS'' siguiendo las fases de inicio, elaboración, construcción y transición de RUP. Registraremos requisitos, versiones, pruebas, capacitación, aceptación e interrupciones.
-\item Separaremos la adaptación. Autorizaremos $O_2$ solo tras comprobar la versión aceptada, la disponibilidad de las cuatro dimensiones operativas y los criterios de uso acordados antes de $O_1$. Si no se cumplen, pospondremos la medición y registraremos el motivo; no trataremos el uso parcial como el postest previsto.
-\item Volveremos a medir las operaciones con las mismas fichas y reglas. Revisaremos los datos, conservaremos las correcciones y compararemos ambos periodos.
-\end{enumerate}
-
-Seguiremos RUP en cuatro fases: en inicio definiremos el alcance y los requisitos; en elaboración, el diseño de los flujos y el plan de pruebas; en construcción, las versiones con resultados de pruebas y defectos trazables; y en transición, los registros de despliegue, capacitación y aceptación. Revisaremos cada versión contra sus requisitos y evidencias antes de aceptarla. Acordaremos previamente los responsables, los criterios de aceptación, la duración de adaptación y las condiciones para iniciar $O_2$. La bitácora documentará estos pasos como parte de nuestro procedimiento.
 
 \section{Técnicas e instrumentos de recolección de datos}
-La técnica indica cómo se obtiene el dato; el instrumento es la ficha donde lo anotamos y comprobamos. Seguiremos la cadena variable $\rightarrow$ dimensión $\rightarrow$ indicador $\rightarrow$ ficha $\rightarrow$ bloque $\rightarrow$ fórmula. Así, cada dato tendrá un lugar de registro y una regla de cálculo relacionada con la matriz del capítulo III. Proponemos ocho fichas: cuatro para la plataforma web ERP ``VS'' y cuatro para los procesos operativos delimitados.
-
-\subsection{Técnicas}
-Aplicaremos técnicas simples y verificables con la misma regla en ambos periodos. La Tabla~\ref{tab:tecnicas} presenta su uso.
-\begingroup\singlespacing\small
-\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.15}
-\begin{longtable}{|>{\RaggedRight\arraybackslash}p{3.3cm}|>{\RaggedRight\arraybackslash}p{6cm}|>{\RaggedRight\arraybackslash}p{5.3cm}|}
-\caption{Técnicas de recolección de datos}\label{tab:tecnicas}\\
-\hline\textbf{Técnica} & \textbf{En qué consiste} & \textbf{Dónde se usa}\\\hline\endfirsthead
-\hline\textbf{Técnica} & \textbf{En qué consiste} & \textbf{Dónde se usa}\\\hline\endhead
-Observación directa & Registrar tiempos, resultados, conteos y diferencias mientras ocurre cada operación. & Fichas VD-1 a VD-4.\\\hline
-Revisión documental & Comparar cada registro con su solicitud, conteo, orden, cierre, comprobante u otro respaldo identificado con código. & Las ocho fichas, según la evidencia que corresponda.\\\hline
-Pruebas de sistema & Ejecutar funciones, operaciones, transacciones y accesos previstos, y comparar el resultado esperado con el observado. & Fichas VI-1 a VI-4 durante el desarrollo y la aceptación.\\\hline
-\end{longtable}
-\noindent\textit{Nota.} Elaboración propia.
-\endgroup
-
-\subsection{Instrumentos}
-Usaremos fichas de registro, no un cuestionario de opiniones. Los 16 indicadores, ocho de la variable independiente y ocho de la variable dependiente, tienen escala de razón: miden tiempos, diferencias, cantidades o porcentajes comprobables. Cada ficha contiene datos generales, contexto y registro por bloques. La Tabla~\ref{tab:instrumentos} resume los instrumentos.
-
-\begingroup\singlespacing\fontsize{10}{12}\selectfont
-\hyphenpenalty=50\exhyphenpenalty=50
-\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.15}
-\begin{longtable}{|>{\RaggedRight\arraybackslash}p{.9cm}|>{\RaggedRight\arraybackslash}p{1.3cm}|>{\RaggedRight\arraybackslash}p{2.3cm}|>{\RaggedRight\arraybackslash}p{2.8cm}|>{\RaggedRight\arraybackslash}p{3cm}|>{\RaggedRight\arraybackslash}p{2.3cm}|>{\RaggedRight\arraybackslash}p{1cm}|}
-\caption{Fichas propuestas para las variables del estudio}\label{tab:instrumentos}\\
-\hline\textbf{Ficha} & \textbf{Variable} & \textbf{Dimensión} & \textbf{Unidad de análisis} & \textbf{Bloques} & \textbf{Momento de aplicación} & \textbf{Anexo}\\\hline\endfirsthead
-\hline\textbf{Ficha} & \textbf{Variable} & \textbf{Dimensión} & \textbf{Unidad de análisis} & \textbf{Bloques} & \textbf{Momento de aplicación} & \textbf{Anexo}\\\hline\endhead
-VI-1 & ERP ``VS'' & Adecuación funcional & Función requerida y prueba funcional & VI-1A: funciones; VI-1B: pruebas funcionales & Desarrollo y aceptación & B\\\hline
-VI-2 & ERP ``VS'' & Eficiencia de desempeño & Solicitud de una operación principal & VI-2: operaciones y tiempos de respuesta & Aceptación & B\\\hline
-VI-3 & ERP ``VS'' & Fiabilidad & Solicitud; comprobante electrónico & VI-3A: solicitudes; VI-3B: comprobantes & Desarrollo y aceptación & B\\\hline
-VI-4 & ERP ``VS'' & Seguridad & Prueba de acceso por rol & VI-4: pruebas de acceso por rol & Desarrollo y aceptación & B\\\hline
-VD-1 & Gestión operativa & Gestión de pedidos & Pedido & VD-1: registro, envío y entrega & Antes y después & C\\\hline
-VD-2 & Gestión operativa & Gestión de inventarios & Producto contado o consulta & VD-2: stock y consulta & Antes y después & C\\\hline
-VD-3 & Gestión operativa & Gestión de producción & Consolidación de requerimientos & VD-3: consolidación & Antes y después & C\\\hline
-VD-4 & Gestión operativa & Gestión de cajas & Cierre de caja & VD-4: elaboración y diferencia & Antes y después & C\\\hline
-\end{longtable}
-\noindent\textit{Nota.} Elaboración propia. VI = variable independiente; VD = variable dependiente.
-\endgroup
-
-Las fichas completas están en los anexos B y C y en el archivo \nolinkurl{hojas-instrumentos.pdf}; las indicaciones para su uso están en \nolinkurl{Guia-uso-instrumentos.pdf}. Primero las llenaremos a mano en papel y después transcribiremos cada fila a la pestaña del mismo código en \nolinkurl{Instrumentos-recoleccion.xlsx}. El libro tendrá una pestaña por bloque y una pestaña Guía; las columnas verdes se calculan automáticamente y no requieren llenado manual. Conservaremos las fichas originales para comprobar la transcripción. Los datos relacionados mantendrán sus códigos entre bloques.
-
-\subsection{Reglas comunes de llenado}
-La Tabla~\ref{tab:reglas-instrumentos} presenta las reglas comunes para completar las ocho fichas y distingue los códigos de respuesta, los campos temporales y las columnas calculadas.
-
-\input{instrumentos-guia}
-
-Para los tiempos conservaremos las fechas y horas originales. Calcularemos el promedio con los minutos de los casos terminados e informaremos cuántos son. Usaremos la hora de término, no la del corte. Relacionaremos cada cantidad de merma con su consumo único en lugar de sumar porcentajes de eventos. Comprobaremos estas reglas en el piloto antes de la medición definitiva.
-
-\subsection{Fichas de la variable independiente: ERP ``VS''}
-Las fichas VI-1 a VI-4 siguen el orden de las dimensiones de la matriz: adecuación funcional, eficiencia de desempeño, fiabilidad y seguridad. Registraremos los flujos entre módulos como pruebas funcionales en VI-1. Las aplicaremos con datos de ensayo y resultados esperados que fijaremos antes de ejecutar las pruebas. Conservaremos un defecto encontrado aunque después lo corrijamos; identificaremos la nueva prueba como otro intento. Anotaremos la fecha de implementación y las interrupciones en la bitácora del proyecto para separar las mediciones anterior y posterior. Esa bitácora documenta el procedimiento; las fichas contienen las dimensiones y los indicadores.
-
-\subsection{Fichas de la variable dependiente: gestión operativa}
-Para cada indicador compararemos el mismo tipo de operación y la misma regla antes y después. Pedidos, productos, consultas, consolidaciones y cierres tendrán códigos propios, no nombres personales. La solicitud original, el conteo físico, los requerimientos o el cierre nos permitirán verificar lo anotado por la empresa o por ERP ``VS''. Separaremos los tipos de caso en bloques sin crear nuevas fichas de dimensión.
-
-\subsection{Validez y confiabilidad}
-Someteremos las fichas a juicio de expertos con el formulario del Anexo D. Revisaremos pertinencia, relevancia y claridad de cada indicador, y suficiencia de cada ficha. Definiremos el perfil y el número de especialistas. Antes del piloto también acordaremos los casos y su cobertura, el criterio de acuerdo entre observadores y los límites aceptables de diferencias en tiempos y cantidades.
-
-Dos personas registrarán los mismos casos y contrastarán sus anotaciones con la evidencia, incluidos faltantes, ceros, cambios de fecha y vínculos entre registros. Revisaremos las discrepancias, corregiremos las instrucciones y repetiremos los casos afectados. Al cierre tendremos una versión identificada de cada ficha y evidencia de revisión para ambos periodos. Toda corrección posterior conservará el valor original, la fecha y el motivo.
-
-\subsection{Resguardo y aspectos éticos}
-Antes de acceder a registros o involucrar al personal solicitaremos las autorizaciones correspondientes e informaremos el propósito, las actividades y el uso de los datos. Acordaremos las condiciones de participación y retiro, el custodio, las personas con acceso, el lugar de almacenamiento, las copias de respaldo, el plazo de conservación y el destino final de los archivos. Gestionaremos estas autorizaciones y condiciones antes de iniciar el trabajo de campo. Guardaremos los datos de identidad y su clave de códigos separados de la base de análisis; presentaremos los resultados agrupados y usaremos datos de ensayo en las pruebas de fallos y permisos.
 
 \section{Plan de tratamiento de datos}
+
 \subsection{Técnicas estadísticas}
-Prepararemos una base con una fila por caso y códigos que permitan relacionarla con su ficha y su documento de respaldo. Revisaremos fechas, unidades, duplicados y cálculos. Ante un dato ausente, lo marcaremos como faltante en lugar de reemplazarlo por cero. También informaremos los casos pendientes, cancelados y no evaluables.
-
-Para cada indicador mostraremos los resultados antes y después de usar ERP ``VS''. En los tiempos presentaremos la cantidad de casos terminados, el promedio, la mediana y la dispersión; contaremos los casos sin término aparte. En porcentajes indicaremos siempre el número de casos que cumplen y el total que pudimos comprobar. Las cantidades de dinero, insumos y errores conservarán sus unidades originales. Mantendremos los indicadores por separado, sin resumirlos en una calificación única.
-
-Tomaremos cuatro indicadores principales, uno por cada dimensión de la variable dependiente. Los demás nos ayudarán a interpretar los cambios observados. La Tabla~\ref{tab:principales} los presenta.
-\begingroup\singlespacing\small
-\setlength{\tabcolsep}{4pt}
-\begin{longtable}{|>{\RaggedRight\arraybackslash}p{3cm}|>{\RaggedRight\arraybackslash}p{8cm}|>{\RaggedRight\arraybackslash}p{3.8cm}|}
-\caption{Indicadores principales para comparar ambos periodos}\label{tab:principales}\\ \hline
-\textbf{Dimensión} & \textbf{Indicador principal} & \textbf{Unidad y cambio favorable}\\ \hline\endfirsthead
-\hline\textbf{Dimensión} & \textbf{Indicador principal} & \textbf{Unidad y cambio favorable}\\ \hline\endhead
-Pedidos & Tiempo promedio de registro y envío & Pedido; menor tiempo\\ \hline
-Inventarios & Productos con stock correcto & Producto contado; mayor porcentaje\\ \hline
-Producción & Tiempo promedio de consolidación & Consolidación; menor tiempo\\ \hline
-Cajas & Diferencia promedio absoluta de caja & Cierre de caja; menor diferencia\\ \hline
-\end{longtable}
-\noindent\textit{Nota.} Elaboración propia.
-\endgroup
-
-Compararemos teniendo en cuenta sede, turno, día, carga de trabajo y periodo cuando esos datos puedan influir en el resultado. Informaremos cuánto cambió cada indicador, no solo si el resultado de una prueba estadística fue significativo. Describiremos las incidencias de implementación aparte, conservando sus registros.
 
 \subsection{Diseño estadístico para probar la hipótesis}
-\paragraph{a) Hipótesis estadísticas}
-Para cada indicador principal, $\Delta_j$ será el resultado después de ERP ``VS'' menos el resultado anterior. Compararemos los promedios del tiempo de registro y envío, el tiempo de consolidación y la diferencia absoluta de caja, además de la proporción de productos con stock correcto. Presentamos las hipótesis estadísticas en la Ecuación~\ref{eq:hipotesis}:
-\begin{equation}
-\label{eq:hipotesis}
-H_{0j}:\Delta_j=0,\qquad H_{1j}:\Delta_j\ne0,
-\quad j=1,\ldots,4.
-\end{equation}
-\equationentry{Hipótesis estadísticas para los cuatro indicadores principales}
-\noindent\textit{Nota.} Elaboración propia.\par
-La hipótesis general nula indica que ninguno de los cuatro indicadores principales cambió; la alternativa indica que cambió por lo menos uno. Informaremos un cambio estadístico desfavorable como deterioro. Tampoco consideraremos que un cambio en un indicador demuestre mejora en todas las dimensiones.
-
-\paragraph{b) Estadístico}
-Elegiremos la prueba antes de conocer los resultados finales, según la forma en que hayamos recogido los casos. Para los tres promedios con casos independientes usaremos la prueba $t$ de Welch. Si medimos exactamente la misma unidad en ambos periodos, usaremos la prueba $t$ para pares. Para la proporción usaremos una prueba de Pearson o Fisher si los casos son independientes; si comparamos los mismos productos en ambos momentos, usaremos McNemar. Identificaremos los pares por sus códigos; no formaremos un par con dos operaciones diferentes solo porque aparezcan en el mismo orden.
-
-Cuando varios casos provengan de la misma sede, turno, trabajador o periodo, evaluaremos un modelo que tenga en cuenta esa relación. Si los datos no nos permiten hacerlo de manera confiable, presentaremos comparaciones descriptivas sin afirmar significancia. Tendremos en cuenta que muchas operaciones de una sola empresa no equivalen a muchas empresas independientes. La elección final de la prueba, sus condiciones y el programa utilizado quedarán en el plan cerrado antes del análisis.
-
-\paragraph{c) Nivel de significancia}
-Reservaremos un nivel global de 5\% para los cuatro indicadores principales. Para evitar declarar cambios por casualidad al hacer cuatro pruebas, evaluaremos cada una con el límite de $0.05/4=0.0125$ (ajuste de Bonferroni) \parencite{ungerEtAl2025}. Informaremos el valor $p$, el cambio observado y su intervalo de confianza cuando el método permita calcularlo.
-
-\paragraph{d) Regla de decisión}
-Rechazaremos la hipótesis nula de un indicador si su prueba es válida y $p\leq0.0125$. Rechazaremos la hipótesis general nula si al menos uno de los cuatro indicadores principales cumple esa regla. Si ninguno la cumple, solo diremos que no encontramos evidencia suficiente de cambio; no afirmaremos que ERP ``VS'' no tiene efecto. Interpretaremos la dirección del cambio, los otros indicadores y la limitación de comparar una sola empresa antes y después, sin grupo de control.

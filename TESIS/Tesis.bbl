@@ -19,48 +19,104 @@
 
 \refsection{0}
   \datalist[entry]{nyt/global//global/global/global}
-    \entry{aguirreAlvaradoTinoco2023}{thesis}{}{}
-      \name{author}{2}{}{%
-        {{un=0,uniquepart=base,hash=056ae70d3018088d3d84a05b1d26b219}{%
-           family={Aguirre\bibnamedelima Alvarado},
-           familyi={A\bibinitperiod\bibinitdelim A\bibinitperiod},
-           given={Bryan\bibnamedelima Alessandro},
-           giveni={B\bibinitperiod\bibinitdelim A\bibinitperiod},
+    \entry{aguedoEtAl2024}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=af5d8e008ae0b55a36b83058747f9ff0}{%
+           family={Aguedo},
+           familyi={A\bibinitperiod},
+           given={Cristhian},
+           giveni={C\bibinitperiod},
            givenun=0}}%
-        {{un=0,uniquepart=base,hash=2f34a3ef8ea3ebb0ea9b2bd18d993894}{%
-           family={Tinoco\bibnamedelima Castillo},
-           familyi={T\bibinitperiod\bibinitdelim C\bibinitperiod},
-           given={Palmira},
-           giveni={P\bibinitperiod},
+        {{un=0,uniquepart=base,hash=bf5fb08813cc6988c1a417f66bc4e564}{%
+           family={Espinoza},
+           familyi={E\bibinitperiod},
+           given={José},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=18ecb14d721d43548f3bf491716d4218}{%
+           family={Pacheco},
+           familyi={P\bibinitperiod},
+           given={Alex},
+           giveni={A\bibinitperiod},
            givenun=0}}%
       }
-      \list{institution}{1}{%
-        {Universidad César Vallejo}%
-      }
-      \strng{namehash}{98d6add6d553a0a7cd34fd0f623f89ec}
-      \strng{fullhash}{98d6add6d553a0a7cd34fd0f623f89ec}
-      \strng{fullhashraw}{98d6add6d553a0a7cd34fd0f623f89ec}
-      \strng{bibnamehash}{98d6add6d553a0a7cd34fd0f623f89ec}
-      \strng{authorbibnamehash}{98d6add6d553a0a7cd34fd0f623f89ec}
-      \strng{authornamehash}{98d6add6d553a0a7cd34fd0f623f89ec}
-      \strng{authorfullhash}{98d6add6d553a0a7cd34fd0f623f89ec}
-      \strng{authorfullhashraw}{98d6add6d553a0a7cd34fd0f623f89ec}
+      \strng{namehash}{38fe01066ae3489fb0a45fbf8d54505e}
+      \strng{fullhash}{ba1e2f5c19ddde139ae119ff25da2c1b}
+      \strng{fullhashraw}{ba1e2f5c19ddde139ae119ff25da2c1b}
+      \strng{bibnamehash}{ba1e2f5c19ddde139ae119ff25da2c1b}
+      \strng{authorbibnamehash}{ba1e2f5c19ddde139ae119ff25da2c1b}
+      \strng{authornamehash}{38fe01066ae3489fb0a45fbf8d54505e}
+      \strng{authorfullhash}{ba1e2f5c19ddde139ae119ff25da2c1b}
+      \strng{authorfullhashraw}{ba1e2f5c19ddde139ae119ff25da2c1b}
       \field{sortinit}{A}
       \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{title}{Autonomía en la gestión de pedidos a través de un aplicativo web en un restaurant Sullanero, 2023}
-      \field{type}{Tesis de licenciatura}
-      \field{usera}{Aguirre Alvarado, B. A., \& Tinoco Castillo, P.}
-      \field{year}{2023}
+      \field{eid}{252}
+      \field{journaltitle}{F1000Research}
+      \field{title}{Improving inventory control through a web-based system in a retail company}
+      \field{usera}{Aguedo, C., Espinoza, J., \& Pacheco, A.}
+      \field{volume}{13}
+      \field{year}{2024}
       \field{dateera}{ce}
-      \verb{urlraw}
-      \verb https://hdl.handle.net/20.500.12692/167417
+      \verb{doi}
+      \verb 10.12688/f1000research.145178.1
       \endverb
-      \verb{url}
-      \verb https://hdl.handle.net/20.500.12692/167417
+    \endentry
+    \entry{arguedasEtAl2025}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=4f348da55a482867707306100355ce93}{%
+           family={Arguedas\bibnamedelima Villa},
+           familyi={A\bibinitperiod\bibinitdelim V\bibinitperiod},
+           given={Jennifer},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=197a870814d1c3f31a8e946ffd4050d6}{%
+           family={Francia\bibnamedelima Rivera},
+           familyi={F\bibinitperiod\bibinitdelim R\bibinitperiod},
+           given={Brigith\bibnamedelima Alexi},
+           giveni={B\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=bc65a183d1a3e30f7a098272913fc881}{%
+           family={Angoma\bibnamedelima Astucuri},
+           familyi={A\bibinitperiod\bibinitdelim A\bibinitperiod},
+           given={Miriam},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=bc346a79026082983c5008151441ba6b}{%
+           family={Almidón\bibnamedelima Ortiz},
+           familyi={A\bibinitperiod\bibinitdelim O\bibinitperiod},
+           given={Carlos\bibnamedelima Alcides},
+           giveni={C\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{35f2399f9e7d65b863b7695c3c567269}
+      \strng{fullhash}{76ba84ae1372cf69726907265a581571}
+      \strng{fullhashraw}{76ba84ae1372cf69726907265a581571}
+      \strng{bibnamehash}{76ba84ae1372cf69726907265a581571}
+      \strng{authorbibnamehash}{76ba84ae1372cf69726907265a581571}
+      \strng{authornamehash}{35f2399f9e7d65b863b7695c3c567269}
+      \strng{authorfullhash}{76ba84ae1372cf69726907265a581571}
+      \strng{authorfullhashraw}{76ba84ae1372cf69726907265a581571}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Revista Científica COINTECI}
+      \field{number}{1}
+      \field{title}{Sistema web en el proceso logístico de la Empresa System Phone Joshua}
+      \field{usera}{Arguedas Villa, J., Francia Rivera, B. A., Angoma Astucuri, M., \& Almidón Ortiz, C. A.}
+      \field{volume}{1}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \field{pages}{1\bibrangedash 15}
+      \range{pages}{15}
+      \verb{doi}
+      \verb 10.60091/nh7cwm66
       \endverb
     \endentry
     \entry{asthana2024}{online}{}{}
@@ -102,231 +158,42 @@
       \verb https://blog.postman.com/announcing-postman-v11/
       \endverb
     \endentry
-    \entry{betalleluzEtAl2024}{thesis}{}{}
-      \name{author}{5}{}{%
-        {{un=0,uniquepart=base,hash=4430598f3cd6eb0d69f069b86cc8ebcc}{%
-           family={Betalleluz\bibnamedelima Tobar},
-           familyi={B\bibinitperiod\bibinitdelim T\bibinitperiod},
-           given={Angela},
-           giveni={A\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=b58738aa9a3dcc0140f73f079541b8e1}{%
-           family={Ramos\bibnamedelima Lapa},
-           familyi={R\bibinitperiod\bibinitdelim L\bibinitperiod},
-           given={Claudia},
-           giveni={C\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=16a2ab0d09073b6e7fac896d7e3722f7}{%
-           family={Ramos\bibnamedelima Canahuire},
-           familyi={R\bibinitperiod\bibinitdelim C\bibinitperiod},
-           given={Mery\bibnamedelima Gina},
-           giveni={M\bibinitperiod\bibinitdelim G\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=18aad84ea5681abe90015e179045e037}{%
-           family={Neyra\bibnamedelima Camarena},
-           familyi={N\bibinitperiod\bibinitdelim C\bibinitperiod},
-           given={Angie\bibnamedelima Samara},
-           giveni={A\bibinitperiod\bibinitdelim S\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=fdbcdac890ec35fe1fe2ca1004e4647e}{%
-           family={Villegas\bibnamedelima Rivera},
-           familyi={V\bibinitperiod\bibinitdelim R\bibinitperiod},
-           given={Ana\bibnamedelima Isabel},
-           giveni={A\bibinitperiod\bibinitdelim I\bibinitperiod},
+    \entry{chaparroRojas2026}{thesis}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=c8f23fb5d95d54816764b900ff135916}{%
+           family={Chaparro\bibnamedelima Rojas},
+           familyi={C\bibinitperiod\bibinitdelim R\bibinitperiod},
+           given={Lida},
+           giveni={L\bibinitperiod},
            givenun=0}}%
       }
       \list{institution}{1}{%
-        {Universidad ESAN}%
+        {Universidad Nacional Micaela Bastidas de Apurímac}%
       }
-      \strng{namehash}{bcebae221f29cdd34854a767e6d0c937}
-      \strng{fullhash}{a038f0396ae345c8ba42d24aafa06a2e}
-      \strng{fullhashraw}{a038f0396ae345c8ba42d24aafa06a2e}
-      \strng{bibnamehash}{a038f0396ae345c8ba42d24aafa06a2e}
-      \strng{authorbibnamehash}{a038f0396ae345c8ba42d24aafa06a2e}
-      \strng{authornamehash}{bcebae221f29cdd34854a767e6d0c937}
-      \strng{authorfullhash}{a038f0396ae345c8ba42d24aafa06a2e}
-      \strng{authorfullhashraw}{a038f0396ae345c8ba42d24aafa06a2e}
-      \field{sortinit}{B}
-      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{title}{La implementación de {ERP} para la mejora en el rendimiento de ventas de una pyme: {Macronegocios EIRL}}
-      \field{type}{Trabajo de suficiencia profesional}
-      \field{usera}{Betalleluz Tobar, A., Ramos Lapa, C., Ramos Canahuire, M. G., Neyra Camarena, A. S., \& Villegas Rivera, A. I.}
-      \field{year}{2024}
-      \field{dateera}{ce}
-      \verb{urlraw}
-      \verb https://hdl.handle.net/20.500.12640/3928
-      \endverb
-      \verb{url}
-      \verb https://hdl.handle.net/20.500.12640/3928
-      \endverb
-    \endentry
-    \entry{bravoHuivinMaranon2023}{inproceedings}{}{}
-      \name{author}{2}{}{%
-        {{un=0,uniquepart=base,hash=c73812c49b9d5a301610dda7cee25cbb}{%
-           family={Bravo-Huivin},
-           familyi={B\bibinithyphendelim H\bibinitperiod},
-           given={Elizabeth\bibnamedelima Kristina},
-           giveni={E\bibinitperiod\bibinitdelim K\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=b5bdb70f5d8e727af35e1be62488ef01}{%
-           family={Marañón-Fernández},
-           familyi={M\bibinithyphendelim F\bibinitperiod},
-           given={Luis\bibnamedelimb Jack\bibnamedelima Breayam},
-           giveni={L\bibinitperiod\bibinitdelim J\bibinitperiod\bibinitdelim B\bibinitperiod},
-           givenun=0}}%
-      }
-      \list{publisher}{1}{%
-        {Latin American and Caribbean Consortium of Engineering Institutions}%
-      }
-      \strng{namehash}{4e2d95747d31f494250028ae20df0c71}
-      \strng{fullhash}{4e2d95747d31f494250028ae20df0c71}
-      \strng{fullhashraw}{4e2d95747d31f494250028ae20df0c71}
-      \strng{bibnamehash}{4e2d95747d31f494250028ae20df0c71}
-      \strng{authorbibnamehash}{4e2d95747d31f494250028ae20df0c71}
-      \strng{authornamehash}{4e2d95747d31f494250028ae20df0c71}
-      \strng{authorfullhash}{4e2d95747d31f494250028ae20df0c71}
-      \strng{authorfullhashraw}{4e2d95747d31f494250028ae20df0c71}
-      \field{sortinit}{B}
-      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{booktitle}{Proceedings of the 21st LACCEI International Multi-Conference for Engineering, Education and Technology (LACCEI 2023)}
-      \field{title}{{ERP} {ODOO} in the sale process of an {PYME} in the Gastronomy Sector}
-      \field{usera}{Bravo-Huivin, E. K., \& Marañón-Fernández, L. J. B.}
-      \field{year}{2023}
-      \field{dateera}{ce}
-      \verb{doi}
-      \verb 10.18687/LACCEI2023.1.1.696
-      \endverb
-    \endentry
-    \entry{campbellStanley1963}{book}{}{}
-      \name{author}{2}{}{%
-        {{un=0,uniquepart=base,hash=b82d4be5d69907887d37ff8d9a6a1656}{%
-           family={Campbell},
-           familyi={C\bibinitperiod},
-           given={Donald\bibnamedelima T.},
-           giveni={D\bibinitperiod\bibinitdelim T\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=10f0119039999dcae92e552538119952}{%
-           family={Stanley},
-           familyi={S\bibinitperiod},
-           given={Julian\bibnamedelima C.},
-           giveni={J\bibinitperiod\bibinitdelim C\bibinitperiod},
-           givenun=0}}%
-      }
-      \list{publisher}{1}{%
-        {Houghton Mifflin}%
-      }
-      \strng{namehash}{34dfc8553814216c74bc7fbf6a2507a0}
-      \strng{fullhash}{34dfc8553814216c74bc7fbf6a2507a0}
-      \strng{fullhashraw}{34dfc8553814216c74bc7fbf6a2507a0}
-      \strng{bibnamehash}{34dfc8553814216c74bc7fbf6a2507a0}
-      \strng{authorbibnamehash}{34dfc8553814216c74bc7fbf6a2507a0}
-      \strng{authornamehash}{34dfc8553814216c74bc7fbf6a2507a0}
-      \strng{authorfullhash}{34dfc8553814216c74bc7fbf6a2507a0}
-      \strng{authorfullhashraw}{34dfc8553814216c74bc7fbf6a2507a0}
+      \strng{namehash}{c8f23fb5d95d54816764b900ff135916}
+      \strng{fullhash}{c8f23fb5d95d54816764b900ff135916}
+      \strng{fullhashraw}{c8f23fb5d95d54816764b900ff135916}
+      \strng{bibnamehash}{c8f23fb5d95d54816764b900ff135916}
+      \strng{authorbibnamehash}{c8f23fb5d95d54816764b900ff135916}
+      \strng{authornamehash}{c8f23fb5d95d54816764b900ff135916}
+      \strng{authorfullhash}{c8f23fb5d95d54816764b900ff135916}
+      \strng{authorfullhashraw}{c8f23fb5d95d54816764b900ff135916}
       \field{sortinit}{C}
       \field{sortinithash}{4d103a86280481745c9c897c925753c0}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{title}{Experimental and quasi-experimental designs for research}
-      \field{year}{1963}
-      \field{dateera}{ce}
-    \endentry
-    \entry{chavezMercadoDeLaCruz2024}{thesis}{}{}
-      \name{author}{2}{}{%
-        {{un=0,uniquepart=base,hash=f24c8a5ffd3bcd40102b66eea5a59348}{%
-           family={Chavez\bibnamedelima Mercado},
-           familyi={C\bibinitperiod\bibinitdelim M\bibinitperiod},
-           given={Rosnny\bibnamedelima Silvana},
-           giveni={R\bibinitperiod\bibinitdelim S\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=d68a9a876a20236bdbccf3dff4d8bdb1}{%
-           family={De\bibnamedelima la\bibnamedelimb Cruz\bibnamedelima Bacilio},
-           familyi={D\bibinitperiod\bibinitdelim l\bibinitperiod\bibinitdelim C\bibinitperiod\bibinitdelim B\bibinitperiod},
-           given={Jorge\bibnamedelima Luis},
-           giveni={J\bibinitperiod\bibinitdelim L\bibinitperiod},
-           givenun=0}}%
-      }
-      \list{institution}{1}{%
-        {Universidad Privada del Norte}%
-      }
-      \strng{namehash}{9d7f01a1990772c8fae8ac4985945ff6}
-      \strng{fullhash}{9d7f01a1990772c8fae8ac4985945ff6}
-      \strng{fullhashraw}{9d7f01a1990772c8fae8ac4985945ff6}
-      \strng{bibnamehash}{9d7f01a1990772c8fae8ac4985945ff6}
-      \strng{authorbibnamehash}{9d7f01a1990772c8fae8ac4985945ff6}
-      \strng{authornamehash}{9d7f01a1990772c8fae8ac4985945ff6}
-      \strng{authorfullhash}{9d7f01a1990772c8fae8ac4985945ff6}
-      \strng{authorfullhashraw}{9d7f01a1990772c8fae8ac4985945ff6}
-      \field{sortinit}{C}
-      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{title}{Implementación del {ERP} {Odoo} y su influencia en la gestión de inventario de una pyme del sector restaurante en Casa Grande, 2024}
+      \field{title}{Gestión logística y su relación con el control de inventario de bienes muebles en la Municipalidad Distrital de Tamburco, Apurímac, 2025}
       \field{type}{Tesis de licenciatura}
-      \field{usera}{Chavez Mercado, R. S., \& De la Cruz Bacilio, J. L.}
-      \field{year}{2024}
+      \field{usera}{Chaparro Rojas, L.}
+      \field{year}{2026}
       \field{dateera}{ce}
       \verb{urlraw}
-      \verb https://repositorio.upn.edu.pe/item/265fd43b-47da-4a7d-a19f-acf1a9a5bdda
+      \verb https://hdl.handle.net/20.500.14195/1610
       \endverb
       \verb{url}
-      \verb https://repositorio.upn.edu.pe/item/265fd43b-47da-4a7d-a19f-acf1a9a5bdda
-      \endverb
-    \endentry
-    \entry{cordovaGil2023}{thesis}{}{}
-      \name{author}{2}{}{%
-        {{un=0,uniquepart=base,hash=adece4f4c6dff46e7823cb5a491b93b3}{%
-           family={Córdova\bibnamedelima Velásquez},
-           familyi={C\bibinitperiod\bibinitdelim V\bibinitperiod},
-           given={Samir\bibnamedelimb Alberto\bibnamedelima Martín},
-           giveni={S\bibinitperiod\bibinitdelim A\bibinitperiod\bibinitdelim M\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=f1e7e7512334a123f07ea68d83112db4}{%
-           family={Gil\bibnamedelima Lizarraga},
-           familyi={G\bibinitperiod\bibinitdelim L\bibinitperiod},
-           given={Heidy\bibnamedelima Esther},
-           giveni={H\bibinitperiod\bibinitdelim E\bibinitperiod},
-           givenun=0}}%
-      }
-      \list{institution}{1}{%
-        {Universidad Tecnológica del Perú}%
-      }
-      \strng{namehash}{b67c477421debd774b10084a5c740034}
-      \strng{fullhash}{b67c477421debd774b10084a5c740034}
-      \strng{fullhashraw}{b67c477421debd774b10084a5c740034}
-      \strng{bibnamehash}{b67c477421debd774b10084a5c740034}
-      \strng{authorbibnamehash}{b67c477421debd774b10084a5c740034}
-      \strng{authornamehash}{b67c477421debd774b10084a5c740034}
-      \strng{authorfullhash}{b67c477421debd774b10084a5c740034}
-      \strng{authorfullhashraw}{b67c477421debd774b10084a5c740034}
-      \field{sortinit}{C}
-      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{title}{Implementación de un sistema integrado de la metodología {5S} e {IoT} para la mejora de la productividad en un restaurante en el distrito de Lima}
-      \field{type}{Tesis de licenciatura}
-      \field{usera}{Córdova Velásquez, S. A. M., \& Gil Lizarraga, H. E.}
-      \field{year}{2023}
-      \field{dateera}{ce}
-      \verb{urlraw}
-      \verb https://hdl.handle.net/20.500.12867/8106
-      \endverb
-      \verb{url}
-      \verb https://hdl.handle.net/20.500.12867/8106
+      \verb https://hdl.handle.net/20.500.14195/1610
       \endverb
     \endentry
     \entry{deOliveiraEtAl2024}{online}{useprefix=true}{}
@@ -425,7 +292,7 @@
       \field{labeltitlesource}{title}
       \field{booktitle}{2024 International Conference on Information Management and Technology (ICIMTech)}
       \field{title}{Inventory management process efficiency with enterprise resource planning customization and configuration (Case study: Catering industry)}
-      \field{usera}{Firmansyah, D. I., Kusumasari, T. F., Firdaus, T. M., \& Prihandoko}
+      \field{usera}{Firmansyah, D. I., Kusumasari, T. F., Firdaus, T. M., \& Prihandoko.}
       \field{year}{2024}
       \field{dateera}{ce}
       \field{pages}{1\bibrangedash 6}
@@ -433,42 +300,6 @@
       \verb{doi}
       \verb 10.1109/ICIMTech63123.2024.10780784
       \endverb
-    \endentry
-    \entry{hernandezMendoza2018}{book}{}{}
-      \name{author}{2}{}{%
-        {{un=0,uniquepart=base,hash=14430b76cb0a2926c90bb6f77b8e3cb3}{%
-           family={Hernández-Sampieri},
-           familyi={H\bibinithyphendelim S\bibinitperiod},
-           given={Roberto},
-           giveni={R\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=734c74b1d9b92cbfd72b68543087b885}{%
-           family={Mendoza\bibnamedelima Torres},
-           familyi={M\bibinitperiod\bibinitdelim T\bibinitperiod},
-           given={Christian\bibnamedelima Paulina},
-           giveni={C\bibinitperiod\bibinitdelim P\bibinitperiod},
-           givenun=0}}%
-      }
-      \list{publisher}{1}{%
-        {McGraw-Hill Education}%
-      }
-      \strng{namehash}{0bb7b39b263c5ee22275a06db66ae889}
-      \strng{fullhash}{0bb7b39b263c5ee22275a06db66ae889}
-      \strng{fullhashraw}{0bb7b39b263c5ee22275a06db66ae889}
-      \strng{bibnamehash}{0bb7b39b263c5ee22275a06db66ae889}
-      \strng{authorbibnamehash}{0bb7b39b263c5ee22275a06db66ae889}
-      \strng{authornamehash}{0bb7b39b263c5ee22275a06db66ae889}
-      \strng{authorfullhash}{0bb7b39b263c5ee22275a06db66ae889}
-      \strng{authorfullhashraw}{0bb7b39b263c5ee22275a06db66ae889}
-      \field{sortinit}{H}
-      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{title}{Metodología de la investigación: Las rutas cuantitativa, cualitativa y mixta}
-      \field{year}{2018}
-      \field{dateera}{ce}
     \endentry
     \entry{hetzner2024}{online}{}{}
       \name{author}{1}{}{%
@@ -496,7 +327,7 @@
       \field{day}{25}
       \field{month}{6}
       \field{title}{{FAQ}: {Hetzner Cloud} technical details}
-      \field{usera}{Hetzner Online GmbH}
+      \field{usera}{Hetzner Online GmbH.}
       \field{year}{2024}
       \field{dateera}{ce}
       \verb{urlraw}
@@ -504,151 +335,6 @@
       \endverb
       \verb{url}
       \verb https://docs.hetzner.com/cloud/technical-details/faq/
-      \endverb
-    \endentry
-    \entry{hinojosaSalazar2021}{thesis}{}{}
-      \name{author}{2}{}{%
-        {{un=0,uniquepart=base,hash=7d75bf969e9334500dce5c69d6bca3c0}{%
-           family={Hinojosa\bibnamedelima Coral},
-           familyi={H\bibinitperiod\bibinitdelim C\bibinitperiod},
-           given={Ronald\bibnamedelima Stacy},
-           giveni={R\bibinitperiod\bibinitdelim S\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=6cc57668dbb402b203c48d790e6bdbfa}{%
-           family={Salazar\bibnamedelima Montesinos},
-           familyi={S\bibinitperiod\bibinitdelim M\bibinitperiod},
-           given={John\bibnamedelima Elmer},
-           giveni={J\bibinitperiod\bibinitdelim E\bibinitperiod},
-           givenun=0}}%
-      }
-      \list{institution}{1}{%
-        {Universidad Peruana de Ciencias Aplicadas}%
-      }
-      \strng{namehash}{985b7a9efd980ea5a39da12e3302cf5d}
-      \strng{fullhash}{985b7a9efd980ea5a39da12e3302cf5d}
-      \strng{fullhashraw}{985b7a9efd980ea5a39da12e3302cf5d}
-      \strng{bibnamehash}{985b7a9efd980ea5a39da12e3302cf5d}
-      \strng{authorbibnamehash}{985b7a9efd980ea5a39da12e3302cf5d}
-      \strng{authornamehash}{985b7a9efd980ea5a39da12e3302cf5d}
-      \strng{authorfullhash}{985b7a9efd980ea5a39da12e3302cf5d}
-      \strng{authorfullhashraw}{985b7a9efd980ea5a39da12e3302cf5d}
-      \field{sortinit}{H}
-      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{title}{Propuesta de mejora de los procesos {BackOffice} y {Core} para un holding gastronómico en el Perú, 2021}
-      \field{type}{Tesis de licenciatura}
-      \field{usera}{Hinojosa Coral, R. S., \& Salazar Montesinos, J. E.}
-      \field{year}{2021}
-      \field{dateera}{ce}
-      \verb{urlraw}
-      \verb https://hdl.handle.net/10757/661057
-      \endverb
-      \verb{url}
-      \verb https://hdl.handle.net/10757/661057
-      \endverb
-    \endentry
-    \entry{hongEtAl2024}{article}{}{}
-      \name{author}{4}{}{%
-        {{un=0,uniquepart=base,hash=26ef28714c1a7a63b8c2cd8c689d9464}{%
-           family={Hong},
-           familyi={H\bibinitperiod},
-           given={Poh\bibnamedelima Wai},
-           giveni={P\bibinitperiod\bibinitdelim W\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=2d89bd892ca541aaa1b52d7ee62426a6}{%
-           family={Dorasamy},
-           familyi={D\bibinitperiod},
-           given={Magiswary},
-           giveni={M\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=a1086489dc87e315a6f8d18cddcbcce2}{%
-           family={Low},
-           familyi={L\bibinitperiod},
-           given={Jing\bibnamedelima Hong},
-           giveni={J\bibinitperiod\bibinitdelim H\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=24f0b9d0e16551562abd7928e1d8dfee}{%
-           family={Malarvizhi},
-           familyi={M\bibinitperiod},
-           given={Chinnasamy\bibnamedelimb Agamudai\bibnamedelima Nambi},
-           giveni={C\bibinitperiod\bibinitdelim A\bibinitperiod\bibinitdelim N\bibinitperiod},
-           givenun=0}}%
-      }
-      \strng{namehash}{54b8e2fe108f8fbed8d7d01c7b6d7636}
-      \strng{fullhash}{7727831c2cc3c709904394e273308b65}
-      \strng{fullhashraw}{7727831c2cc3c709904394e273308b65}
-      \strng{bibnamehash}{7727831c2cc3c709904394e273308b65}
-      \strng{authorbibnamehash}{7727831c2cc3c709904394e273308b65}
-      \strng{authornamehash}{54b8e2fe108f8fbed8d7d01c7b6d7636}
-      \strng{authorfullhash}{7727831c2cc3c709904394e273308b65}
-      \strng{authorfullhashraw}{7727831c2cc3c709904394e273308b65}
-      \field{sortinit}{H}
-      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{eid}{100418}
-      \field{journaltitle}{Journal of Open Innovation: Technology, Market, and Complexity}
-      \field{number}{4}
-      \field{title}{Exploring cloud enterprise resource planning and open innovation for small and medium enterprises: Insights from practitioners}
-      \field{usera}{Hong, P. W., Dorasamy, M., Low, J. H., \& Malarvizhi, C. A. N.}
-      \field{volume}{10}
-      \field{year}{2024}
-      \field{dateera}{ce}
-      \verb{doi}
-      \verb 10.1016/j.joitmc.2024.100418
-      \endverb
-    \endentry
-    \entry{hsuEtAl2015}{article}{}{}
-      \name{author}{3}{}{%
-        {{un=0,uniquepart=base,hash=740bc54892679585f5fe452c7d6c355f}{%
-           family={Hsu},
-           familyi={H\bibinitperiod},
-           given={Tsuen-Ho},
-           giveni={T\bibinithyphendelim H\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=3b0bf8b050ef22975aee1f169a220fa3}{%
-           family={Lin},
-           familyi={L\bibinitperiod},
-           given={Ling-Zhong},
-           giveni={L\bibinithyphendelim Z\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=acae7a99c74d275a0c8ed65b92517109}{%
-           family={Yang},
-           familyi={Y\bibinitperiod},
-           given={Chih-Kwang},
-           giveni={C\bibinithyphendelim K\bibinitperiod},
-           givenun=0}}%
-      }
-      \strng{namehash}{0c20be2834316eb1a779d03bbfc44968}
-      \strng{fullhash}{bdc31ccf0a0f260888e386672706bff1}
-      \strng{fullhashraw}{bdc31ccf0a0f260888e386672706bff1}
-      \strng{bibnamehash}{bdc31ccf0a0f260888e386672706bff1}
-      \strng{authorbibnamehash}{bdc31ccf0a0f260888e386672706bff1}
-      \strng{authornamehash}{0c20be2834316eb1a779d03bbfc44968}
-      \strng{authorfullhash}{bdc31ccf0a0f260888e386672706bff1}
-      \strng{authorfullhashraw}{bdc31ccf0a0f260888e386672706bff1}
-      \field{sortinit}{H}
-      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{International Journal of Electronic Commerce Studies}
-      \field{number}{1}
-      \field{title}{Usage intention for real-time production capability information system}
-      \field{usera}{Hsu, T.-H., Lin, L.-Z., \& Yang, C.-K.}
-      \field{volume}{6}
-      \field{year}{2015}
-      \field{dateera}{ce}
-      \field{pages}{69\bibrangedash 86}
-      \range{pages}{18}
-      \verb{doi}
-      \verb 10.7903/ijecs.1396
       \endverb
     \endentry
     \entry{isoIec25010_2023}{manual}{}{}
@@ -689,7 +375,7 @@
       \field{edition}{2}
       \field{number}{ISO/IEC 25010:2023}
       \field{title}{Systems and software engineering --- Systems and software Quality Requirements and Evaluation ({SQuaRE}) --- Product quality model}
-      \field{usera}{International Organization for Standardization, \& International Electrotechnical Commission}
+      \field{usera}{International Organization for Standardization, \& International Electrotechnical Commission.}
       \field{year}{2023}
       \field{dateera}{ce}
       \verb{urlraw}
@@ -739,168 +425,231 @@
       \verb 10.1038/s41598-023-39787-y
       \endverb
     \endentry
-    \entry{kwak2025}{article}{}{}
-      \name{author}{1}{}{%
-        {{un=0,uniquepart=base,hash=4356bc747c9f7718fa56da992782e8bf}{%
-           family={Kwak},
-           familyi={K\bibinitperiod},
-           given={Jin\bibnamedelima Kyung},
-           giveni={J\bibinitperiod\bibinitdelim K\bibinitperiod},
+    \entry{jodlbauerEtAl2023}{article}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=0175a96cd365b951749b262fa8b10bc9}{%
+           family={Jodlbauer},
+           familyi={J\bibinitperiod},
+           given={Herbert},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b7f4204bc8502ebe57f939164c9eb709}{%
+           family={Brunner},
+           familyi={B\bibinitperiod},
+           given={Manuel},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9c51d08cd55dcecab52f531bfd91d5b7}{%
+           family={Bachmann},
+           familyi={B\bibinitperiod},
+           given={Nadine},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1ff765345e47b3ae95b3c5c07cf6f816}{%
+           family={Tripathi},
+           familyi={T\bibinitperiod},
+           given={Shailesh},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e1bd6504ff4615d44cdc5c1ecc858a49}{%
+           family={Thürer},
+           familyi={T\bibinitperiod},
+           given={Matthias},
+           giveni={M\bibinitperiod},
            givenun=0}}%
       }
-      \strng{namehash}{4356bc747c9f7718fa56da992782e8bf}
-      \strng{fullhash}{4356bc747c9f7718fa56da992782e8bf}
-      \strng{fullhashraw}{4356bc747c9f7718fa56da992782e8bf}
-      \strng{bibnamehash}{4356bc747c9f7718fa56da992782e8bf}
-      \strng{authorbibnamehash}{4356bc747c9f7718fa56da992782e8bf}
-      \strng{authornamehash}{4356bc747c9f7718fa56da992782e8bf}
-      \strng{authorfullhash}{4356bc747c9f7718fa56da992782e8bf}
-      \strng{authorfullhashraw}{4356bc747c9f7718fa56da992782e8bf}
+      \strng{namehash}{44bf63bb47b2ffb70d5a66994b3f4ced}
+      \strng{fullhash}{7f1b77fa06314a467b2b3b27e8d7f06c}
+      \strng{fullhashraw}{7f1b77fa06314a467b2b3b27e8d7f06c}
+      \strng{bibnamehash}{7f1b77fa06314a467b2b3b27e8d7f06c}
+      \strng{authorbibnamehash}{7f1b77fa06314a467b2b3b27e8d7f06c}
+      \strng{authornamehash}{44bf63bb47b2ffb70d5a66994b3f4ced}
+      \strng{authorfullhash}{7f1b77fa06314a467b2b3b27e8d7f06c}
+      \strng{authorfullhashraw}{7f1b77fa06314a467b2b3b27e8d7f06c}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{70}
+      \field{journaltitle}{Logistics}
+      \field{number}{4}
+      \field{title}{Supply chain management: A structured narrative review of current challenges and recommendations for action}
+      \field{usera}{Jodlbauer, H., Brunner, M., Bachmann, N., Tripathi, S., \& Thürer, M.}
+      \field{volume}{7}
+      \field{year}{2023}
+      \field{dateera}{ce}
+      \verb{doi}
+      \verb 10.3390/logistics7040070
+      \endverb
+    \endentry
+    \entry{karttunenEtAl2023}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=619ef5f7ed69953bafd16ded41ec3ec1}{%
+           family={Karttunen},
+           familyi={K\bibinitperiod},
+           given={Elina\bibnamedelima Maritta},
+           giveni={E\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=370cf57b8b77c5d185b544a3ea3d91d3}{%
+           family={Lintukangas},
+           familyi={L\bibinitperiod},
+           given={Katrina},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=148094ad652eb8a6e86c1ef3e458754c}{%
+           family={Hallikas},
+           familyi={H\bibinitperiod},
+           given={Jukka},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{33e9f82b0f921667f811c0efe31d518c}
+      \strng{fullhash}{723f8b4998f52a088afd10be8086318e}
+      \strng{fullhashraw}{723f8b4998f52a088afd10be8086318e}
+      \strng{bibnamehash}{723f8b4998f52a088afd10be8086318e}
+      \strng{authorbibnamehash}{723f8b4998f52a088afd10be8086318e}
+      \strng{authornamehash}{33e9f82b0f921667f811c0efe31d518c}
+      \strng{authorfullhash}{723f8b4998f52a088afd10be8086318e}
+      \strng{authorfullhashraw}{723f8b4998f52a088afd10be8086318e}
       \field{sortinit}{K}
       \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{journaltitle}{Journal of Korea Service Management Society}
-      \field{number}{1}
-      \field{title}{Operational efficiency in food service industry: {DEA} and relationship with inventory turnover ratio}
-      \field{usera}{Kwak, J. K.}
-      \field{volume}{26}
-      \field{year}{2025}
-      \field{dateera}{ce}
-      \field{pages}{154\bibrangedash 169}
-      \range{pages}{16}
-      \verb{doi}
-      \verb 10.15706/jksms.2025.25.1.006
-      \endverb
-    \endentry
-    \entry{leeEtAl2024}{article}{}{}
-      \name{author}{3}{}{%
-        {{un=0,uniquepart=base,hash=43d54b05d585095a90ed5f3034339182}{%
-           family={Lee},
-           familyi={L\bibinitperiod},
-           given={Woojin},
-           giveni={W\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=868a02e1c4b738052990a7efb35af876}{%
-           family={Jang},
-           familyi={J\bibinitperiod},
-           given={SooCheong},
-           giveni={S\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=cc42d57d6f19d25b4e145a7d09ef6ee8}{%
-           family={Kim},
-           familyi={K\bibinitperiod},
-           given={Hong\bibnamedelima Soon},
-           giveni={H\bibinitperiod\bibinitdelim S\bibinitperiod},
-           givenun=0}}%
-      }
-      \strng{namehash}{b9ddcf6cf4760988a9303b38e7fda62c}
-      \strng{fullhash}{8ebadd9daae4eb629ab1576cbd32178c}
-      \strng{fullhashraw}{8ebadd9daae4eb629ab1576cbd32178c}
-      \strng{bibnamehash}{8ebadd9daae4eb629ab1576cbd32178c}
-      \strng{authorbibnamehash}{8ebadd9daae4eb629ab1576cbd32178c}
-      \strng{authornamehash}{b9ddcf6cf4760988a9303b38e7fda62c}
-      \strng{authorfullhash}{8ebadd9daae4eb629ab1576cbd32178c}
-      \strng{authorfullhashraw}{8ebadd9daae4eb629ab1576cbd32178c}
-      \field{sortinit}{L}
-      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{eid}{103896}
-      \field{journaltitle}{International Journal of Hospitality Management}
-      \field{title}{The effect of digital transformation: Boosting productivity in the restaurant industry}
-      \field{usera}{Lee, W., Jang, S., \& Kim, H. S.}
-      \field{volume}{123}
-      \field{year}{2024}
-      \field{dateera}{ce}
-      \verb{doi}
-      \verb 10.1016/j.ijhm.2024.103896
-      \endverb
-    \endentry
-    \entry{marroquinValverde2023}{thesis}{}{}
-      \name{author}{2}{}{%
-        {{un=0,uniquepart=base,hash=ee0a57b6db2fe6f6d8f15488396302a9}{%
-           family={Marroquin\bibnamedelima Herrera},
-           familyi={M\bibinitperiod\bibinitdelim H\bibinitperiod},
-           given={Anderson\bibnamedelima Hernan},
-           giveni={A\bibinitperiod\bibinitdelim H\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=31c20bbd9dc566c308f5ed953ca2bdca}{%
-           family={Valverde\bibnamedelima Sifuentes},
-           familyi={V\bibinitperiod\bibinitdelim S\bibinitperiod},
-           given={Julio\bibnamedelima Alonso},
-           giveni={J\bibinitperiod\bibinitdelim A\bibinitperiod},
-           givenun=0}}%
-      }
-      \list{institution}{1}{%
-        {Universidad César Vallejo}%
-      }
-      \strng{namehash}{887893e405ed07aa00254a0892418ccb}
-      \strng{fullhash}{887893e405ed07aa00254a0892418ccb}
-      \strng{fullhashraw}{887893e405ed07aa00254a0892418ccb}
-      \strng{bibnamehash}{887893e405ed07aa00254a0892418ccb}
-      \strng{authorbibnamehash}{887893e405ed07aa00254a0892418ccb}
-      \strng{authornamehash}{887893e405ed07aa00254a0892418ccb}
-      \strng{authorfullhash}{887893e405ed07aa00254a0892418ccb}
-      \strng{authorfullhashraw}{887893e405ed07aa00254a0892418ccb}
-      \field{sortinit}{M}
-      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{title}{Sistema web para la gestión de pedidos en el restaurante {Zari}, Chimbote 2023}
-      \field{type}{Tesis de licenciatura}
-      \field{usera}{Marroquin Herrera, A. H., \& Valverde Sifuentes, J. A.}
+      \field{journaltitle}{International Journal of Physical Distribution \& Logistics Management}
+      \field{number}{5/6}
+      \field{title}{Digital transformation of the purchasing and supply management process}
+      \field{usera}{Karttunen, E. M., Lintukangas, K., \& Hallikas, J.}
+      \field{volume}{53}
       \field{year}{2023}
       \field{dateera}{ce}
-      \verb{urlraw}
-      \verb https://hdl.handle.net/20.500.12692/113093
-      \endverb
-      \verb{url}
-      \verb https://hdl.handle.net/20.500.12692/113093
+      \field{pages}{685\bibrangedash 706}
+      \range{pages}{22}
+      \verb{doi}
+      \verb 10.1108/IJPDLM-06-2022-0199
       \endverb
     \endentry
-    \entry{martinez2024}{thesis}{}{}
-      \name{author}{1}{}{%
-        {{un=0,uniquepart=base,hash=0d622192faa613357e0146c2a0f95200}{%
-           family={Martínez\bibnamedelima Avellaneda},
-           familyi={M\bibinitperiod\bibinitdelim A\bibinitperiod},
-           given={Aracely\bibnamedelimb del\bibnamedelima Rocío},
-           giveni={A\bibinitperiod\bibinitdelim d\bibinitperiod\bibinitdelim R\bibinitperiod},
+    \entry{maryEtAl2023}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=1931d045272bd61c8742f6aa3a14459b}{%
+           family={Mary},
+           familyi={M\bibinitperiod},
+           given={Siama},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4493205c07115475699baa8d7efd5ec4}{%
+           family={Kaijage},
+           familyi={K\bibinitperiod},
+           given={Shubi\bibnamedelima Felix},
+           giveni={S\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a481a1f7edf5f1b093ad213b2147eeaa}{%
+           family={Mayengo},
+           familyi={M\bibinitperiod},
+           given={Maranya\bibnamedelima M.},
+           giveni={M\bibinitperiod\bibinitdelim M\bibinitperiod},
            givenun=0}}%
       }
-      \list{institution}{1}{%
-        {Universidad César Vallejo}%
-      }
-      \strng{namehash}{0d622192faa613357e0146c2a0f95200}
-      \strng{fullhash}{0d622192faa613357e0146c2a0f95200}
-      \strng{fullhashraw}{0d622192faa613357e0146c2a0f95200}
-      \strng{bibnamehash}{0d622192faa613357e0146c2a0f95200}
-      \strng{authorbibnamehash}{0d622192faa613357e0146c2a0f95200}
-      \strng{authornamehash}{0d622192faa613357e0146c2a0f95200}
-      \strng{authorfullhash}{0d622192faa613357e0146c2a0f95200}
-      \strng{authorfullhashraw}{0d622192faa613357e0146c2a0f95200}
+      \strng{namehash}{90666e88b21155e066be92ea86681d95}
+      \strng{fullhash}{004991a6d9f9d23c80b88259e4939f8e}
+      \strng{fullhashraw}{004991a6d9f9d23c80b88259e4939f8e}
+      \strng{bibnamehash}{004991a6d9f9d23c80b88259e4939f8e}
+      \strng{authorbibnamehash}{004991a6d9f9d23c80b88259e4939f8e}
+      \strng{authornamehash}{90666e88b21155e066be92ea86681d95}
+      \strng{authorfullhash}{004991a6d9f9d23c80b88259e4939f8e}
+      \strng{authorfullhashraw}{004991a6d9f9d23c80b88259e4939f8e}
       \field{sortinit}{M}
       \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{title}{Control financiero y su incidencia en la gestión de tesorería, sector restaurante, Lince, 2023}
-      \field{type}{Tesis de licenciatura}
-      \field{usera}{Martínez Avellaneda, A. del R.}
+      \field{eid}{1544}
+      \field{journaltitle}{International Journal for Multidisciplinary Research}
+      \field{number}{1}
+      \field{title}{Web-based Fright forwarding information system for logistics management in East Africa}
+      \field{usera}{Mary, S., Kaijage, S. F., \& Mayengo, M. M.}
+      \field{volume}{5}
+      \field{year}{2023}
+      \field{dateera}{ce}
+      \verb{doi}
+      \verb 10.36948/ijfmr.2023.v05i01.1544
+      \endverb
+    \endentry
+    \entry{matwiejczuk2024}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=fececd9c28753fec258c9b469f4e67ad}{%
+           family={Matwiejczuk},
+           familyi={M\bibinitperiod},
+           given={Rafał},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{fececd9c28753fec258c9b469f4e67ad}
+      \strng{fullhash}{fececd9c28753fec258c9b469f4e67ad}
+      \strng{fullhashraw}{fececd9c28753fec258c9b469f4e67ad}
+      \strng{bibnamehash}{fececd9c28753fec258c9b469f4e67ad}
+      \strng{authorbibnamehash}{fececd9c28753fec258c9b469f4e67ad}
+      \strng{authornamehash}{fececd9c28753fec258c9b469f4e67ad}
+      \strng{authorfullhash}{fececd9c28753fec258c9b469f4e67ad}
+      \strng{authorfullhashraw}{fececd9c28753fec258c9b469f4e67ad}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Scientific Papers of Silesian University of Technology. Organization and Management Series}
+      \field{number}{196}
+      \field{title}{Logistics concept revisited. The logistics perspective of the distribution}
+      \field{usera}{Matwiejczuk, R.}
       \field{year}{2024}
       \field{dateera}{ce}
+      \field{pages}{319\bibrangedash 328}
+      \range{pages}{10}
+      \verb{doi}
+      \verb 10.29119/1641-3466.2024.196.21
+      \endverb
+    \endentry
+    \entry{mejia2025}{thesis}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=81329a91f4694f05a0e6fcd583223f9c}{%
+           family={Mejía\bibnamedelima Velazco},
+           familyi={M\bibinitperiod\bibinitdelim V\bibinitperiod},
+           given={Carlos},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {Universidad César Vallejo}%
+      }
+      \strng{namehash}{81329a91f4694f05a0e6fcd583223f9c}
+      \strng{fullhash}{81329a91f4694f05a0e6fcd583223f9c}
+      \strng{fullhashraw}{81329a91f4694f05a0e6fcd583223f9c}
+      \strng{bibnamehash}{81329a91f4694f05a0e6fcd583223f9c}
+      \strng{authorbibnamehash}{81329a91f4694f05a0e6fcd583223f9c}
+      \strng{authornamehash}{81329a91f4694f05a0e6fcd583223f9c}
+      \strng{authorfullhash}{81329a91f4694f05a0e6fcd583223f9c}
+      \strng{authorfullhashraw}{81329a91f4694f05a0e6fcd583223f9c}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Sistema web y su impacto en la gestión logística de requerimientos en una municipalidad en Cusco, 2025}
+      \field{type}{Tesis de maestría}
+      \field{usera}{Mejía Velazco, C.}
+      \field{year}{2025}
+      \field{dateera}{ce}
       \verb{urlraw}
-      \verb https://hdl.handle.net/20.500.12692/140943
+      \verb https://hdl.handle.net/20.500.12692/172653
       \endverb
       \verb{url}
-      \verb https://hdl.handle.net/20.500.12692/140943
+      \verb https://hdl.handle.net/20.500.12692/172653
       \endverb
     \endentry
     \entry{microsoft2024}{online}{}{}
@@ -928,7 +677,7 @@
       \field{labeltitlesource}{title}
       \field{month}{10}
       \field{title}{October 2024 (version 1.95)}
-      \field{usera}{Microsoft}
+      \field{usera}{Microsoft.}
       \field{year}{2024}
       \field{dateera}{ce}
       \verb{urlraw}
@@ -938,134 +687,42 @@
       \verb https://code.visualstudio.com/updates/v1_95
       \endverb
     \endentry
-    \entry{morilloZavaleta2023}{thesis}{}{}
-      \name{author}{2}{}{%
-        {{un=0,uniquepart=base,hash=b7722ee6d4b220a3b0c8f4103f199d47}{%
-           family={Morillo\bibnamedelima Caballero},
-           familyi={M\bibinitperiod\bibinitdelim C\bibinitperiod},
-           given={Nayely\bibnamedelima Lizet},
-           giveni={N\bibinitperiod\bibinitdelim L\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=a59c52974c55836769c73985412ffe04}{%
-           family={Zavaleta\bibnamedelima Vega},
-           familyi={Z\bibinitperiod\bibinitdelim V\bibinitperiod},
-           given={Claudia\bibnamedelima Veronica},
-           giveni={C\bibinitperiod\bibinitdelim V\bibinitperiod},
-           givenun=0}}%
-      }
-      \list{institution}{1}{%
-        {Universidad Privada del Norte}%
-      }
-      \strng{namehash}{442c15ed4d4e8e863a8624c4d77dbc34}
-      \strng{fullhash}{442c15ed4d4e8e863a8624c4d77dbc34}
-      \strng{fullhashraw}{442c15ed4d4e8e863a8624c4d77dbc34}
-      \strng{bibnamehash}{442c15ed4d4e8e863a8624c4d77dbc34}
-      \strng{authorbibnamehash}{442c15ed4d4e8e863a8624c4d77dbc34}
-      \strng{authornamehash}{442c15ed4d4e8e863a8624c4d77dbc34}
-      \strng{authorfullhash}{442c15ed4d4e8e863a8624c4d77dbc34}
-      \strng{authorfullhashraw}{442c15ed4d4e8e863a8624c4d77dbc34}
-      \field{sortinit}{M}
-      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{title}{Estandarización de procesos para la gestión operativa en la empresa {SMC Maquinarias S. A. C.}, Trujillo 2022}
-      \field{type}{Tesis de licenciatura}
-      \field{usera}{Morillo Caballero, N. L., \& Zavaleta Vega, C. V.}
-      \field{year}{2023}
-      \field{dateera}{ce}
-      \verb{urlraw}
-      \verb https://hdl.handle.net/11537/35675
-      \endverb
-      \verb{url}
-      \verb https://hdl.handle.net/11537/35675
-      \endverb
-    \endentry
-    \entry{nianogoEtAl2023}{article}{}{}
-      \name{author}{3}{}{%
-        {{un=0,uniquepart=base,hash=cb4590776e0020297b58eeb3cd682f2f}{%
-           family={Nianogo},
-           familyi={N\bibinitperiod},
-           given={Roch\bibnamedelima A.},
-           giveni={R\bibinitperiod\bibinitdelim A\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=05cca89dc3363fe0cc33e641865de9d9}{%
-           family={Benmarhnia},
-           familyi={B\bibinitperiod},
-           given={Tarik},
-           giveni={T\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=362018d96354c4ad8e203fa3932c44d1}{%
-           family={O'Neill},
-           familyi={O\bibinitperiod},
-           given={Stephen},
-           giveni={S\bibinitperiod},
-           givenun=0}}%
-      }
-      \strng{namehash}{44fefe4b78c93afb866b7ed5b65ff693}
-      \strng{fullhash}{3c6f9b42715d03f1cd793de39d22d6f0}
-      \strng{fullhashraw}{3c6f9b42715d03f1cd793de39d22d6f0}
-      \strng{bibnamehash}{3c6f9b42715d03f1cd793de39d22d6f0}
-      \strng{authorbibnamehash}{3c6f9b42715d03f1cd793de39d22d6f0}
-      \strng{authornamehash}{44fefe4b78c93afb866b7ed5b65ff693}
-      \strng{authorfullhash}{3c6f9b42715d03f1cd793de39d22d6f0}
-      \strng{authorfullhashraw}{3c6f9b42715d03f1cd793de39d22d6f0}
-      \field{sortinit}{N}
-      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{International Journal of Epidemiology}
-      \field{number}{5}
-      \field{title}{A comparison of quasi-experimental methods with data before and after an intervention: an introduction for epidemiologists and a simulation study}
-      \field{usera}{Nianogo, R. A., Benmarhnia, T., \& O'Neill, S.}
-      \field{volume}{52}
-      \field{year}{2023}
-      \field{dateera}{ce}
-      \field{pages}{1522\bibrangedash 1533}
-      \range{pages}{12}
-      \verb{doi}
-      \verb 10.1093/ije/dyad032
-      \endverb
-    \endentry
-    \entry{orozco2024}{thesis}{}{}
+    \entry{perezLizarme2025}{thesis}{}{}
       \name{author}{1}{}{%
-        {{un=0,uniquepart=base,hash=0b125ab86c82dd3f413f5c1886286681}{%
-           family={Orozco\bibnamedelima Arboleda},
-           familyi={O\bibinitperiod\bibinitdelim A\bibinitperiod},
-           given={Abraham\bibnamedelima Joe},
-           giveni={A\bibinitperiod\bibinitdelim J\bibinitperiod},
+        {{un=0,uniquepart=base,hash=b573f4fb9ab1186ac0d9e31a920d6450}{%
+           family={Perez\bibnamedelima Lizarme},
+           familyi={P\bibinitperiod\bibinitdelim L\bibinitperiod},
+           given={Yhina\bibnamedelima Alondra},
+           giveni={Y\bibinitperiod\bibinitdelim A\bibinitperiod},
            givenun=0}}%
       }
       \list{institution}{1}{%
-        {Universidad Inca Garcilaso de la Vega}%
+        {Universidad Nacional Micaela Bastidas de Apurímac}%
       }
-      \strng{namehash}{0b125ab86c82dd3f413f5c1886286681}
-      \strng{fullhash}{0b125ab86c82dd3f413f5c1886286681}
-      \strng{fullhashraw}{0b125ab86c82dd3f413f5c1886286681}
-      \strng{bibnamehash}{0b125ab86c82dd3f413f5c1886286681}
-      \strng{authorbibnamehash}{0b125ab86c82dd3f413f5c1886286681}
-      \strng{authornamehash}{0b125ab86c82dd3f413f5c1886286681}
-      \strng{authorfullhash}{0b125ab86c82dd3f413f5c1886286681}
-      \strng{authorfullhashraw}{0b125ab86c82dd3f413f5c1886286681}
-      \field{sortinit}{O}
-      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \strng{namehash}{b573f4fb9ab1186ac0d9e31a920d6450}
+      \strng{fullhash}{b573f4fb9ab1186ac0d9e31a920d6450}
+      \strng{fullhashraw}{b573f4fb9ab1186ac0d9e31a920d6450}
+      \strng{bibnamehash}{b573f4fb9ab1186ac0d9e31a920d6450}
+      \strng{authorbibnamehash}{b573f4fb9ab1186ac0d9e31a920d6450}
+      \strng{authornamehash}{b573f4fb9ab1186ac0d9e31a920d6450}
+      \strng{authorfullhash}{b573f4fb9ab1186ac0d9e31a920d6450}
+      \strng{authorfullhashraw}{b573f4fb9ab1186ac0d9e31a920d6450}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{title}{Implementación de una aplicación web para optimizar la gestión de pedidos en un restaurant de comida Lima Perú 2023}
+      \field{title}{Gestión logística y su relación con la productividad del servicio de las empresas distribuidoras de combustible de la ciudad de Abancay, Región de Apurímac, periodo 2022}
       \field{type}{Tesis de licenciatura}
-      \field{usera}{Orozco Arboleda, A. J.}
-      \field{year}{2024}
+      \field{usera}{Perez Lizarme, Y. A.}
+      \field{year}{2025}
       \field{dateera}{ce}
       \verb{urlraw}
-      \verb https://hdl.handle.net/20.500.11818/7788
+      \verb https://hdl.handle.net/20.500.14195/1710
       \endverb
       \verb{url}
-      \verb https://hdl.handle.net/20.500.11818/7788
+      \verb https://hdl.handle.net/20.500.14195/1710
       \endverb
     \endentry
     \entry{postgresql2024}{online}{}{}
@@ -1094,7 +751,7 @@
       \field{day}{26}
       \field{month}{9}
       \field{title}{{PostgreSQL} 17 released!}
-      \field{usera}{PostgreSQL Global Development Group}
+      \field{usera}{PostgreSQL Global Development Group.}
       \field{year}{2024}
       \field{dateera}{ce}
       \verb{urlraw}
@@ -1146,52 +803,45 @@
       \verb 10.38101/sisfotek.v13i2.9678
       \endverb
     \endentry
-    \entry{ranganathanEtAl2024}{article}{}{}
-      \name{author}{3}{}{%
-        {{un=0,uniquepart=base,hash=c5dab14a2ab165237b2123a65aac7c99}{%
-           family={Ranganathan},
+    \entry{rahmanKirby2024}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=8cbaec172d0991aff9c2c924fde781ef}{%
+           family={Rahman},
            familyi={R\bibinitperiod},
-           given={Priya},
-           giveni={P\bibinitperiod},
+           given={Mohammad\bibnamedelima Anwar},
+           giveni={M\bibinitperiod\bibinitdelim A\bibinitperiod},
            givenun=0}}%
-        {{un=0,uniquepart=base,hash=8ad41da60221281be790565229198442}{%
-           family={Deo},
-           familyi={D\bibinitperiod},
-           given={Vishal},
-           giveni={V\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=fb2fadd5e973ba8d2a553d9944363b98}{%
-           family={Pramesh},
-           familyi={P\bibinitperiod},
-           given={C.\bibnamedelimi S.},
-           giveni={C\bibinitperiod\bibinitdelim S\bibinitperiod},
+        {{un=0,uniquepart=base,hash=bbf041115a4ae9d25bc4a28992d514dc}{%
+           family={Kirby},
+           familyi={K\bibinitperiod},
+           given={E.\bibnamedelimi Daniel},
+           giveni={E\bibinitperiod\bibinitdelim D\bibinitperiod},
            givenun=0}}%
       }
-      \strng{namehash}{a82de7020536b0161d1e70f5e34a5074}
-      \strng{fullhash}{963b37645ffe57cec61d7e19dbab5767}
-      \strng{fullhashraw}{963b37645ffe57cec61d7e19dbab5767}
-      \strng{bibnamehash}{963b37645ffe57cec61d7e19dbab5767}
-      \strng{authorbibnamehash}{963b37645ffe57cec61d7e19dbab5767}
-      \strng{authornamehash}{a82de7020536b0161d1e70f5e34a5074}
-      \strng{authorfullhash}{963b37645ffe57cec61d7e19dbab5767}
-      \strng{authorfullhashraw}{963b37645ffe57cec61d7e19dbab5767}
+      \strng{namehash}{a06f208ceda015d18d485f0d7b1c4e49}
+      \strng{fullhash}{a06f208ceda015d18d485f0d7b1c4e49}
+      \strng{fullhashraw}{a06f208ceda015d18d485f0d7b1c4e49}
+      \strng{bibnamehash}{a06f208ceda015d18d485f0d7b1c4e49}
+      \strng{authorbibnamehash}{a06f208ceda015d18d485f0d7b1c4e49}
+      \strng{authornamehash}{a06f208ceda015d18d485f0d7b1c4e49}
+      \strng{authorfullhash}{a06f208ceda015d18d485f0d7b1c4e49}
+      \strng{authorfullhashraw}{a06f208ceda015d18d485f0d7b1c4e49}
       \field{sortinit}{R}
       \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{journaltitle}{Perspectives in Clinical Research}
-      \field{number}{3}
-      \field{title}{Sample size calculation in clinical research}
-      \field{usera}{Ranganathan, P., Deo, V., \& Pramesh, C. S.}
-      \field{volume}{15}
+      \field{eid}{129}
+      \field{journaltitle}{Logistics}
+      \field{number}{4}
+      \field{title}{The lean advantage: Transforming e-commerce warehouse operations for competitive success}
+      \field{usera}{Rahman, M. A., \& Kirby, E. D.}
+      \field{volume}{8}
       \field{year}{2024}
       \field{dateera}{ce}
-      \field{pages}{155\bibrangedash 159}
-      \range{pages}{5}
       \verb{doi}
-      \verb 10.4103/picr.picr_100_24
+      \verb 10.3390/logistics8040129
       \endverb
     \endentry
     \entry{sariEtAl2024}{article}{}{}
@@ -1248,42 +898,40 @@
       \verb 10.17509/image.2024.018
       \endverb
     \endentry
-    \entry{taco2024}{thesis}{}{}
+    \entry{tang2023}{article}{}{}
       \name{author}{1}{}{%
-        {{un=0,uniquepart=base,hash=9520e5d4212ea867312f771a53d70631}{%
-           family={Taco\bibnamedelima Huanqui},
-           familyi={T\bibinitperiod\bibinitdelim H\bibinitperiod},
-           given={Melany\bibnamedelima Maryory},
-           giveni={M\bibinitperiod\bibinitdelim M\bibinitperiod},
+        {{un=0,uniquepart=base,hash=aec88f15ba515f673bd58aa3ba0cf3f8}{%
+           family={Tang},
+           familyi={T\bibinitperiod},
+           given={Fei},
+           giveni={F\bibinitperiod},
            givenun=0}}%
       }
-      \list{institution}{1}{%
-        {Universidad Continental}%
-      }
-      \strng{namehash}{9520e5d4212ea867312f771a53d70631}
-      \strng{fullhash}{9520e5d4212ea867312f771a53d70631}
-      \strng{fullhashraw}{9520e5d4212ea867312f771a53d70631}
-      \strng{bibnamehash}{9520e5d4212ea867312f771a53d70631}
-      \strng{authorbibnamehash}{9520e5d4212ea867312f771a53d70631}
-      \strng{authornamehash}{9520e5d4212ea867312f771a53d70631}
-      \strng{authorfullhash}{9520e5d4212ea867312f771a53d70631}
-      \strng{authorfullhashraw}{9520e5d4212ea867312f771a53d70631}
+      \strng{namehash}{aec88f15ba515f673bd58aa3ba0cf3f8}
+      \strng{fullhash}{aec88f15ba515f673bd58aa3ba0cf3f8}
+      \strng{fullhashraw}{aec88f15ba515f673bd58aa3ba0cf3f8}
+      \strng{bibnamehash}{aec88f15ba515f673bd58aa3ba0cf3f8}
+      \strng{authorbibnamehash}{aec88f15ba515f673bd58aa3ba0cf3f8}
+      \strng{authornamehash}{aec88f15ba515f673bd58aa3ba0cf3f8}
+      \strng{authorfullhash}{aec88f15ba515f673bd58aa3ba0cf3f8}
+      \strng{authorfullhashraw}{aec88f15ba515f673bd58aa3ba0cf3f8}
       \field{sortinit}{T}
       \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{title}{Diseño de una propuesta de mejora para optimizar la gestión operativa en el área logística de una empresa distribuidora de productos plásticos, Tacna, 2024}
-      \field{type}{Tesis de licenciatura}
-      \field{usera}{Taco Huanqui, M. M.}
-      \field{year}{2024}
+      \field{journaltitle}{International Journal of Information Systems and Supply Chain Management}
+      \field{number}{1}
+      \field{title}{Application of a cold-chain logistics distribution system based on cloud computing and web delivery date management}
+      \field{usera}{Tang, F.}
+      \field{volume}{16}
+      \field{year}{2023}
       \field{dateera}{ce}
-      \verb{urlraw}
-      \verb https://hdl.handle.net/20.500.12394/16063
-      \endverb
-      \verb{url}
-      \verb https://hdl.handle.net/20.500.12394/16063
+      \field{pages}{1\bibrangedash 16}
+      \range{pages}{16}
+      \verb{doi}
+      \verb 10.4018/IJISSCM.318644
       \endverb
     \endentry
     \entry{go2025}{online}{}{}
@@ -1311,7 +959,7 @@
       \field{labeltitlesource}{title}
       \field{month}{2}
       \field{title}{{Go} 1.24 release notes}
-      \field{usera}{The Go Authors}
+      \field{usera}{The Go Authors.}
       \field{year}{2025}
       \field{dateera}{ce}
       \verb{urlraw}
@@ -1321,136 +969,189 @@
       \verb https://go.dev/doc/go1.24
       \endverb
     \endentry
-    \entry{ultrerasEtAl2024}{article}{}{}
-      \name{author}{4}{}{%
-        {{un=0,uniquepart=base,hash=e898d5582fa04f46d76090711b44f214}{%
-           family={Ultreras-Rodríguez},
-           familyi={U\bibinithyphendelim R\bibinitperiod},
-           given={Andrés},
-           giveni={A\bibinitperiod},
+    \entry{tikwayoMathaba2023}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=cd7dd43c85311c62a2c5a50bce585f88}{%
+           family={Tikwayo},
+           familyi={T\bibinitperiod},
+           given={Lihle\bibnamedelima N.},
+           giveni={L\bibinitperiod\bibinitdelim N\bibinitperiod},
            givenun=0}}%
-        {{un=0,uniquepart=base,hash=bfefa27c6f74ce2f6bae0c2b2c0bd1d4}{%
-           family={Olguín-Martínez},
-           familyi={O\bibinithyphendelim M\bibinitperiod},
-           given={Cynthia\bibnamedelima Michel},
-           giveni={C\bibinitperiod\bibinitdelim M\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=58146c136b0ac77a387148336e7f1bee}{%
-           family={Cervantes-Martínez},
-           familyi={C\bibinithyphendelim M\bibinitperiod},
-           given={Liberato},
-           giveni={L\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=6b5f24a7e51bfcd78424c3345cc31298}{%
-           family={Chávez-Hernández},
-           familyi={C\bibinithyphendelim H\bibinitperiod},
-           given={Adriana},
-           giveni={A\bibinitperiod},
+        {{un=0,uniquepart=base,hash=4cb1dfea5e2b6746469e47380f2c5270}{%
+           family={Mathaba},
+           familyi={M\bibinitperiod},
+           given={Tebello\bibnamedelimb N.\bibnamedelimi D.},
+           giveni={T\bibinitperiod\bibinitdelim N\bibinitperiod\bibinitdelim D\bibinitperiod},
            givenun=0}}%
       }
-      \strng{namehash}{cad192943c51fbb120e78e4273b942e1}
-      \strng{fullhash}{f70bb52b34a7e7bd9ba03c67344aabe1}
-      \strng{fullhashraw}{f70bb52b34a7e7bd9ba03c67344aabe1}
-      \strng{bibnamehash}{f70bb52b34a7e7bd9ba03c67344aabe1}
-      \strng{authorbibnamehash}{f70bb52b34a7e7bd9ba03c67344aabe1}
-      \strng{authornamehash}{cad192943c51fbb120e78e4273b942e1}
-      \strng{authorfullhash}{f70bb52b34a7e7bd9ba03c67344aabe1}
-      \strng{authorfullhashraw}{f70bb52b34a7e7bd9ba03c67344aabe1}
-      \field{sortinit}{U}
-      \field{sortinithash}{6901a00e45705986ee5e7ca9fd39adca}
+      \strng{namehash}{7bddd269469cd49018e48dbc0acf6584}
+      \strng{fullhash}{7bddd269469cd49018e48dbc0acf6584}
+      \strng{fullhashraw}{7bddd269469cd49018e48dbc0acf6584}
+      \strng{bibnamehash}{7bddd269469cd49018e48dbc0acf6584}
+      \strng{authorbibnamehash}{7bddd269469cd49018e48dbc0acf6584}
+      \strng{authornamehash}{7bddd269469cd49018e48dbc0acf6584}
+      \strng{authorfullhash}{7bddd269469cd49018e48dbc0acf6584}
+      \strng{authorfullhashraw}{7bddd269469cd49018e48dbc0acf6584}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{journaltitle}{Revista Arbitrada Interdisciplinaria Koinonía}
-      \field{number}{18}
-      \field{title}{La planificación de recursos empresariales y su incidencia en la gestión organizacional en empresas mexicanas}
-      \field{usera}{Ultreras-Rodríguez, A., Olguín-Martínez, C. M., Cervantes-Martínez, L., \& Chávez-Hernández, A.}
-      \field{volume}{9}
-      \field{year}{2024}
+      \field{eid}{24}
+      \field{journaltitle}{Logistics}
+      \field{number}{2}
+      \field{title}{Applications of Industry 4.0 technologies in warehouse management: A systematic literature review}
+      \field{usera}{Tikwayo, L. N., \& Mathaba, T. N. D.}
+      \field{volume}{7}
+      \field{year}{2023}
       \field{dateera}{ce}
-      \field{pages}{128\bibrangedash 146}
-      \range{pages}{19}
       \verb{doi}
-      \verb 10.35381/r.k.v9i18.4194
+      \verb 10.3390/logistics7020024
       \endverb
     \endentry
-    \entry{ungerEtAl2025}{article}{}{}
-      \name{author}{8}{}{%
-        {{un=0,uniquepart=base,hash=e8e87ad0c57f2553f421547d685b1b02}{%
-           family={Unger},
-           familyi={U\bibinitperiod},
-           given={Joseph\bibnamedelima M.},
-           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod},
+    \entry{villanuevaEtAl2025}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=2e285b0b8a0fc0f1ba0eebc062fb1952}{%
+           family={Villanueva\bibnamedelima Ramos},
+           familyi={V\bibinitperiod\bibinitdelim R\bibinitperiod},
+           given={Juan\bibnamedelima Rodrigo},
+           giveni={J\bibinitperiod\bibinitdelim R\bibinitperiod},
            givenun=0}}%
-        {{un=0,uniquepart=base,hash=0cd0b402758281cfdeb9af26cbfa22bb}{%
-           family={Mazza},
-           familyi={M\bibinitperiod},
-           given={Gina\bibnamedelima L.},
-           giveni={G\bibinitperiod\bibinitdelim L\bibinitperiod},
+        {{un=0,uniquepart=base,hash=4060809a9841cd5ac4d1f55af0f76f92}{%
+           family={Vidondo\bibnamedelima Chafloc},
+           familyi={V\bibinitperiod\bibinitdelim C\bibinitperiod},
+           given={Gianfranco},
+           giveni={G\bibinitperiod},
            givenun=0}}%
-        {{un=0,uniquepart=base,hash=d7d6c0b6eced18f9caee039be5b2fedb}{%
-           family={Elsaid},
-           familyi={E\bibinitperiod},
-           given={Mohamed\bibnamedelima I.},
-           giveni={M\bibinitperiod\bibinitdelim I\bibinitperiod},
+        {{un=0,uniquepart=base,hash=bec10f20f735a363c96fce2e0e117c4f}{%
+           family={Boy\bibnamedelima Chavil},
+           familyi={B\bibinitperiod\bibinitdelim C\bibinitperiod},
+           given={Luis\bibnamedelima Enrrique},
+           giveni={L\bibinitperiod\bibinitdelim E\bibinitperiod},
            givenun=0}}%
-        {{un=0,uniquepart=base,hash=c4bd25ad606a7b6f7c6b49df9aadda16}{%
-           family={Duan},
-           familyi={D\bibinitperiod},
-           given={Fenghai},
-           giveni={F\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=dedd125180667abeec82e1aa614cd414}{%
-           family={Dressler},
-           familyi={D\bibinitperiod},
-           given={Emily\bibnamedelima V.},
-           giveni={E\bibinitperiod\bibinitdelim V\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=6e2e16af18622219fff3a1446f2b5899}{%
-           family={Snavely},
-           familyi={S\bibinitperiod},
-           given={Anna\bibnamedelima C.},
-           giveni={A\bibinitperiod\bibinitdelim C\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=dc23438443a3956506c51eb240e5aba2}{%
-           family={Enserro},
-           familyi={E\bibinitperiod},
-           given={Danielle\bibnamedelima M.},
-           giveni={D\bibinitperiod\bibinitdelim M\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=afac86d1c4c511f5071b4f2403aefe51}{%
-           family={Pugh},
-           familyi={P\bibinitperiod},
-           given={Stephanie\bibnamedelima L.},
-           giveni={S\bibinitperiod\bibinitdelim L\bibinitperiod},
+        {{un=0,uniquepart=base,hash=d262bcb76110cf61491cdc58283b2863}{%
+           family={Santos\bibnamedelima Fernández},
+           familyi={S\bibinitperiod\bibinitdelim F\bibinitperiod},
+           given={Juan\bibnamedelima Pedro},
+           giveni={J\bibinitperiod\bibinitdelim P\bibinitperiod},
            givenun=0}}%
       }
-      \strng{namehash}{5889347ef69aa4274b70632c70e8eceb}
-      \strng{fullhash}{02db9113dd5318b6d61cb21babb81267}
-      \strng{fullhashraw}{02db9113dd5318b6d61cb21babb81267}
-      \strng{bibnamehash}{02db9113dd5318b6d61cb21babb81267}
-      \strng{authorbibnamehash}{02db9113dd5318b6d61cb21babb81267}
-      \strng{authornamehash}{5889347ef69aa4274b70632c70e8eceb}
-      \strng{authorfullhash}{02db9113dd5318b6d61cb21babb81267}
-      \strng{authorfullhashraw}{02db9113dd5318b6d61cb21babb81267}
-      \field{sortinit}{U}
-      \field{sortinithash}{6901a00e45705986ee5e7ca9fd39adca}
+      \strng{namehash}{713f32a8b7fd3474abeb2dc160511a52}
+      \strng{fullhash}{2d4aa44f8d3c3ea6800cc52d9e9efb43}
+      \strng{fullhashraw}{2d4aa44f8d3c3ea6800cc52d9e9efb43}
+      \strng{bibnamehash}{2d4aa44f8d3c3ea6800cc52d9e9efb43}
+      \strng{authorbibnamehash}{2d4aa44f8d3c3ea6800cc52d9e9efb43}
+      \strng{authornamehash}{713f32a8b7fd3474abeb2dc160511a52}
+      \strng{authorfullhash}{2d4aa44f8d3c3ea6800cc52d9e9efb43}
+      \strng{authorfullhashraw}{2d4aa44f8d3c3ea6800cc52d9e9efb43}
+      \field{sortinit}{V}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{journaltitle}{{JNCI} Monographs}
-      \field{number}{68}
-      \field{title}{When to adjust for multiplicity in cancer clinical trials}
-      \field{usera}{Unger, J. M., Mazza, G. L., Elsaid, M. I., Duan, F., Dressler, E. V., Snavely, A. C., Enserro, D. M., \& Pugh, S. L.}
-      \field{volume}{2025}
+      \field{journaltitle}{Innovación y Software}
+      \field{number}{2}
+      \field{title}{Sistema web de comercialización para mejorar la eficiencia y gestión logística en {LAKTOMART S.A.}}
+      \field{usera}{Villanueva Ramos, J. R., Vidondo Chafloc, G., Boy Chavil, L. E., \& Santos Fernández, J. P.}
+      \field{volume}{6}
       \field{year}{2025}
       \field{dateera}{ce}
-      \field{pages}{3\bibrangedash 9}
-      \range{pages}{7}
+      \field{pages}{103\bibrangedash 123}
+      \range{pages}{21}
       \verb{doi}
-      \verb 10.1093/jncimonographs/lgae051
+      \verb 10.48168/innosoft.s24.a205
+      \endverb
+    \endentry
+    \entry{worldBank2023}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=32730e15a7ca0bf0686ea8d4a3a46ab9}{%
+           family={{World Bank}},
+           familyi={W\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {World Bank}%
+      }
+      \strng{namehash}{32730e15a7ca0bf0686ea8d4a3a46ab9}
+      \strng{fullhash}{32730e15a7ca0bf0686ea8d4a3a46ab9}
+      \strng{fullhashraw}{32730e15a7ca0bf0686ea8d4a3a46ab9}
+      \strng{bibnamehash}{32730e15a7ca0bf0686ea8d4a3a46ab9}
+      \strng{authorbibnamehash}{32730e15a7ca0bf0686ea8d4a3a46ab9}
+      \strng{authornamehash}{32730e15a7ca0bf0686ea8d4a3a46ab9}
+      \strng{authorfullhash}{32730e15a7ca0bf0686ea8d4a3a46ab9}
+      \strng{authorfullhashraw}{32730e15a7ca0bf0686ea8d4a3a46ab9}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{21}
+      \field{month}{4}
+      \field{title}{World Bank releases Logistics Performance Index 2023}
+      \field{usera}{World Bank.}
+      \field{year}{2023}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.worldbank.org/en/news/press-release/2023/04/21/world-bank-releases-logistics-performance-index-2023
+      \endverb
+      \verb{url}
+      \verb https://www.worldbank.org/en/news/press-release/2023/04/21/world-bank-releases-logistics-performance-index-2023
+      \endverb
+    \endentry
+    \entry{yoraeniEtAl2025}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=720ac989f77f8213726c16a5b6ed9c92}{%
+           family={Yoraeni},
+           familyi={Y\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1545b9b36629fcc79505a0c07ecf48dc}{%
+           family={Margaret},
+           familyi={M\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2b905f917099dc547d18058b8209f3af}{%
+           family={Ifadah},
+           familyi={I\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a0cd9bc4b4aac483f41ebc0717723859}{%
+           family={Mulyono},
+           familyi={M\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f01af9da46567c2e98eabb47b5fa502f}
+      \strng{fullhash}{20c7f4babbda7180e0f75d361493b71e}
+      \strng{fullhashraw}{20c7f4babbda7180e0f75d361493b71e}
+      \strng{bibnamehash}{20c7f4babbda7180e0f75d361493b71e}
+      \strng{authorbibnamehash}{20c7f4babbda7180e0f75d361493b71e}
+      \strng{authornamehash}{f01af9da46567c2e98eabb47b5fa502f}
+      \strng{authorfullhash}{20c7f4babbda7180e0f75d361493b71e}
+      \strng{authorfullhashraw}{20c7f4babbda7180e0f75d361493b71e}
+      \field{sortinit}{Y}
+      \field{sortinithash}{fd67ad5a9ef0f7456bdd9aab10fe1495}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Bit-Tech}
+      \field{number}{2}
+      \field{title}{Implementation of a web-based inventory management information system}
+      \field{usera}{Yoraeni, A., Margaret, A., Ifadah, M., \& Mulyono, A.}
+      \field{volume}{8}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \field{pages}{2338\bibrangedash 2347}
+      \range{pages}{10}
+      \verb{doi}
+      \verb 10.32877/bt.v8i2.3245
       \endverb
     \endentry
   \enddatalist

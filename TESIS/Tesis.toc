@@ -1,11 +1,9 @@
 \babel@toc {spanish}{}\relax 
 \contentsline {chapter}{Carátula}{\es@scroman {i}}{Doc-Start}%
-\contentsline {chapter}{Datos generales}{\es@scroman {ii}}{section*.1}%
-\contentsline {chapter}{Índice de contenidos}{\es@scroman {iii}}{section*.1}%
-\contentsline {chapter}{Índice de tablas}{\es@scroman {vi}}{section*.1}%
-\contentsline {chapter}{Índice de figuras}{\es@scroman {vii}}{section*.1}%
-\contentsline {chapter}{Índice de ecuaciones}{\es@scroman {viii}}{section*.1}%
-\contentsline {chapter}{Lista de abreviaturas y siglas}{\es@scroman {ix}}{chapter*.2}%
+\contentsline {chapter}{Índice de contenidos}{\es@scroman {ii}}{Doc-Start}%
+\contentsline {chapter}{Índice de tablas}{\es@scroman {iv}}{Doc-Start}%
+\contentsline {chapter}{Índice de figuras}{\es@scroman {v}}{Doc-Start}%
+\contentsline {chapter}{Índice de ecuaciones}{\es@scroman {vi}}{Doc-Start}%
 \contentsline {chapter}{\numberline {1}Planteamiento del problema}{1}{chapter.1}%
 \contentsline {section}{\numberline {1.1}Descripción del problema}{1}{section.1.1}%
 \contentsline {section}{\numberline {1.2}Formulación del problema}{3}{section.1.2}%
@@ -15,97 +13,51 @@
 \contentsline {subsection}{\numberline {1.3.1}Objetivo general}{3}{subsection.1.3.1}%
 \contentsline {subsection}{\numberline {1.3.2}Objetivos específicos}{3}{subsection.1.3.2}%
 \contentsline {section}{\numberline {1.4}Justificación}{4}{section.1.4}%
-\contentsline {section}{\numberline {1.5}Delimitación}{4}{section.1.5}%
-\contentsline {chapter}{\numberline {2}Marco teórico}{6}{chapter.2}%
-\contentsline {section}{\numberline {2.1}Antecedentes de investigación}{6}{section.2.1}%
-\contentsline {subsection}{\numberline {2.1.1}Antecedentes internacionales}{6}{subsection.2.1.1}%
-\contentsline {subsection}{\numberline {2.1.2}Antecedentes nacionales}{8}{subsection.2.1.2}%
-\contentsline {section}{\numberline {2.2}Bases teóricas}{11}{section.2.2}%
-\contentsline {subsection}{\numberline {2.2.1}Variable independiente: plataforma web ERP ``VS''}{11}{subsection.2.2.1}%
-\contentsline {subsubsection}{Plataforma web ERP ``VS''}{11}{subsubsection*.3}%
-\contentsline {paragraph}{Plataforma}{11}{paragraph*.4}%
-\contentsline {paragraph}{Web}{12}{paragraph*.5}%
-\contentsline {paragraph}{ERP}{12}{paragraph*.6}%
-\contentsline {paragraph}{Go}{12}{paragraph*.7}%
-\contentsline {paragraph}{PostgreSQL}{12}{paragraph*.8}%
-\contentsline {paragraph}{Next.js}{13}{paragraph*.9}%
-\contentsline {paragraph}{Interfaz de programación de aplicaciones}{13}{paragraph*.10}%
-\contentsline {paragraph}{Postman}{13}{paragraph*.11}%
-\contentsline {paragraph}{Visual Studio Code}{13}{paragraph*.12}%
-\contentsline {paragraph}{Servidor privado virtual de Hetzner Online GmbH}{14}{paragraph*.13}%
-\contentsline {paragraph}{Proceso Unificado de Rational}{14}{paragraph*.14}%
-\contentsline {subsubsection}{Calidad de la plataforma y delimitación de la intervención}{14}{subsubsection*.15}%
-\contentsline {paragraph}{Adecuación funcional}{15}{paragraph*.16}%
-\contentsline {paragraph}{Eficiencia de desempeño}{15}{paragraph*.17}%
-\contentsline {paragraph}{Fiabilidad}{16}{paragraph*.18}%
-\contentsline {paragraph}{Seguridad}{16}{paragraph*.19}%
-\contentsline {subsubsection}{RUP como organización del desarrollo y de la evidencia}{17}{subsubsection*.20}%
-\contentsline {subsection}{\numberline {2.2.2}Variable dependiente: gestión operativa}{18}{subsection.2.2.2}%
-\contentsline {subsubsection}{Gestión operativa delimitada}{18}{subsubsection*.21}%
-\contentsline {paragraph}{Gestión de pedidos}{18}{paragraph*.22}%
-\contentsline {paragraph}{Gestión de inventarios}{19}{paragraph*.23}%
-\contentsline {paragraph}{Gestión de producción}{19}{paragraph*.24}%
-\contentsline {paragraph}{Gestión de cajas}{20}{paragraph*.25}%
+\contentsline {section}{\numberline {1.5}Delimitación}{5}{section.1.5}%
+\contentsline {chapter}{\numberline {2}Marco teórico}{7}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Antecedentes de investigación}{7}{section.2.1}%
+\contentsline {subsection}{\numberline {2.1.1}Antecedentes internacionales}{7}{subsection.2.1.1}%
+\contentsline {subsection}{\numberline {2.1.2}Antecedentes nacionales}{9}{subsection.2.1.2}%
+\contentsline {subsection}{\numberline {2.1.3}Antecedentes locales}{10}{subsection.2.1.3}%
+\contentsline {section}{\numberline {2.2}Bases teóricas}{12}{section.2.2}%
+\contentsline {subsection}{\numberline {2.2.1}Base teórica de la variable independiente}{12}{subsection.2.2.1}%
+\contentsline {subsubsection}{Sistema web}{12}{subsubsection*.1}%
+\contentsline {subsubsection}{Calidad del sistema web}{13}{subsubsection*.2}%
+\contentsline {subsubsection}{Aporte del sistema web a la logística}{13}{subsubsection*.3}%
+\contentsline {subsection}{\numberline {2.2.2}Base teórica de la variable dependiente}{14}{subsection.2.2.2}%
+\contentsline {subsubsection}{Gestión de compras}{15}{subsubsection*.4}%
+\contentsline {subsubsection}{Gestión de almacén}{15}{subsubsection*.5}%
+\contentsline {subsubsection}{Control de inventarios}{16}{subsubsection*.6}%
+\contentsline {subsubsection}{Distribución a sucursales}{17}{subsubsection*.7}%
+\contentsline {subsection}{\numberline {2.2.3}Metodología RUP}{17}{subsection.2.2.3}%
+\contentsline {subsection}{\numberline {2.2.4}Tecnologías y herramientas de desarrollo}{18}{subsection.2.2.4}%
+\contentsline {subsubsection}{Go}{19}{subsubsection*.8}%
+\contentsline {subsubsection}{Next.js}{19}{subsubsection*.9}%
+\contentsline {subsubsection}{PostgreSQL}{19}{subsubsection*.10}%
+\contentsline {subsubsection}{Postman}{19}{subsubsection*.11}%
+\contentsline {subsubsection}{Visual Studio Code}{20}{subsubsection*.12}%
+\contentsline {subsubsection}{Servidor privado virtual en Hetzner}{20}{subsubsection*.13}%
 \contentsline {section}{\numberline {2.3}Marco conceptual}{20}{section.2.3}%
-\contentsline {subsubsection}{Comanda digital}{20}{subsubsection*.26}%
-\contentsline {subsubsection}{Error operativo}{21}{subsubsection*.27}%
-\contentsline {subsubsection}{Impacto de la plataforma}{21}{subsubsection*.28}%
-\contentsline {subsubsection}{Incidencia operativa}{21}{subsubsection*.29}%
-\contentsline {subsubsection}{Quiebre de stock}{21}{subsubsection*.30}%
-\contentsline {subsubsection}{Tiempo de ciclo}{21}{subsubsection*.31}%
 \contentsline {chapter}{\numberline {3}Hipótesis de investigación y definición de variables}{23}{chapter.3}%
 \contentsline {section}{\numberline {3.1}Hipótesis general}{23}{section.3.1}%
 \contentsline {section}{\numberline {3.2}Hipótesis específicas}{23}{section.3.2}%
 \contentsline {section}{\numberline {3.3}Definición de variables}{23}{section.3.3}%
-\contentsline {subsection}{\numberline {3.3.1}Variable independiente: plataforma web ERP ``VS''}{23}{subsection.3.3.1}%
-\contentsline {paragraph}{Definición conceptual}{23}{paragraph*.32}%
-\contentsline {paragraph}{Definición operacional}{24}{paragraph*.33}%
-\contentsline {subsection}{\numberline {3.3.2}Variable dependiente: gestión operativa}{24}{subsection.3.3.2}%
-\contentsline {paragraph}{Definición conceptual}{24}{paragraph*.34}%
-\contentsline {paragraph}{Definición operacional}{24}{paragraph*.35}%
-\contentsline {subsection}{\numberline {3.3.3}Definición operacional por dimensiones}{25}{subsection.3.3.3}%
-\contentsline {paragraph}{Adecuación funcional}{25}{paragraph*.36}%
-\contentsline {paragraph}{Eficiencia de desempeño}{25}{paragraph*.37}%
-\contentsline {paragraph}{Fiabilidad}{25}{paragraph*.38}%
-\contentsline {paragraph}{Seguridad}{25}{paragraph*.39}%
-\contentsline {paragraph}{Gestión de pedidos}{25}{paragraph*.40}%
-\contentsline {paragraph}{Gestión de inventarios}{26}{paragraph*.41}%
-\contentsline {paragraph}{Gestión de producción}{26}{paragraph*.42}%
-\contentsline {paragraph}{Gestión de cajas}{26}{paragraph*.43}%
-\contentsline {section}{\numberline {3.4}Operacionalización de variables}{26}{section.3.4}%
-\contentsline {chapter}{\numberline {4}Metodología de la investigación}{29}{chapter.4}%
-\contentsline {section}{\numberline {4.1}Tipo y nivel de investigación}{29}{section.4.1}%
-\contentsline {section}{\numberline {4.2}Diseño de investigación}{29}{section.4.2}%
-\contentsline {section}{\numberline {4.3}Población}{30}{section.4.3}%
-\contentsline {subsection}{\numberline {4.3.1}Características y delimitación}{30}{subsection.4.3.1}%
-\contentsline {subsection}{\numberline {4.3.2}Unidades de análisis}{30}{subsection.4.3.2}%
-\contentsline {subsection}{\numberline {4.3.3}Ubicación y espacio temporal}{30}{subsection.4.3.3}%
-\contentsline {section}{\numberline {4.4}Muestra}{30}{section.4.4}%
-\contentsline {subsection}{\numberline {4.4.1}Técnicas de muestreo}{30}{subsection.4.4.1}%
-\contentsline {subsection}{\numberline {4.4.2}Tamaño y cálculo de muestra}{31}{subsection.4.4.2}%
-\contentsline {section}{\numberline {4.5}Procedimiento de la investigación}{32}{section.4.5}%
-\contentsline {section}{\numberline {4.6}Técnicas e instrumentos de recolección de datos}{33}{section.4.6}%
-\contentsline {subsection}{\numberline {4.6.1}Técnicas}{33}{subsection.4.6.1}%
-\contentsline {subsection}{\numberline {4.6.2}Instrumentos}{33}{subsection.4.6.2}%
-\contentsline {subsection}{\numberline {4.6.3}Reglas comunes de llenado}{34}{subsection.4.6.3}%
-\contentsline {subsection}{\numberline {4.6.4}Fichas de la variable independiente: ERP ``VS''}{35}{subsection.4.6.4}%
-\contentsline {subsection}{\numberline {4.6.5}Fichas de la variable dependiente: gestión operativa}{36}{subsection.4.6.5}%
-\contentsline {subsection}{\numberline {4.6.6}Validez y confiabilidad}{36}{subsection.4.6.6}%
-\contentsline {subsection}{\numberline {4.6.7}Resguardo y aspectos éticos}{36}{subsection.4.6.7}%
-\contentsline {section}{\numberline {4.7}Plan de tratamiento de datos}{37}{section.4.7}%
-\contentsline {subsection}{\numberline {4.7.1}Técnicas estadísticas}{37}{subsection.4.7.1}%
-\contentsline {subsection}{\numberline {4.7.2}Diseño estadístico para probar la hipótesis}{38}{subsection.4.7.2}%
-\contentsline {paragraph}{a) Hipótesis estadísticas}{38}{paragraph*.44}%
-\contentsline {paragraph}{b) Estadístico}{38}{paragraph*.45}%
-\contentsline {paragraph}{c) Nivel de significancia}{39}{paragraph*.46}%
-\contentsline {paragraph}{d) Regla de decisión}{39}{paragraph*.47}%
-\contentsline {chapter}{\numberline {5}Administración del proyecto}{40}{chapter.5}%
-\contentsline {section}{\numberline {5.1}Cronograma de actividades de investigación}{40}{section.5.1}%
-\contentsline {paragraph}{Secuencia y requisitos previos}{43}{paragraph*.48}%
-\contentsline {paragraph}{Factibilidad y entrega}{43}{paragraph*.49}%
-\contentsline {section}{\numberline {5.2}Presupuesto}{43}{section.5.2}%
-\contentsline {chapter}{Referencias}{45}{chapter*.50}%
-\contentsline {chapter}{Anexo A. Matriz de consistencia}{50}{section*.51}%
-\contentsline {chapter}{Anexo B. Instrumentos de la variable independiente: plataforma web ERP ``VS''}{53}{section*.52}%
-\contentsline {chapter}{Anexo C. Instrumentos de la variable dependiente: gestión operativa}{57}{section*.53}%
-\contentsline {chapter}{Anexo D. Ficha de validación por juicio de expertos}{61}{section*.54}%
+\contentsline {section}{\numberline {3.4}Operacionalización de variables}{23}{section.3.4}%
+\contentsline {chapter}{\numberline {4}Metodología de la investigación}{24}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Tipo y nivel de investigación}{24}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Diseño de investigación}{24}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Población}{24}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Muestra}{24}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Procedimiento de la investigación}{24}{section.4.5}%
+\contentsline {section}{\numberline {4.6}Técnicas e instrumentos de recolección de datos}{24}{section.4.6}%
+\contentsline {section}{\numberline {4.7}Plan de tratamiento de datos}{24}{section.4.7}%
+\contentsline {subsection}{\numberline {4.7.1}Técnicas estadísticas}{24}{subsection.4.7.1}%
+\contentsline {subsection}{\numberline {4.7.2}Diseño estadístico para probar la hipótesis}{24}{subsection.4.7.2}%
+\contentsline {chapter}{\numberline {5}Administración del proyecto}{25}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Cronograma de actividades de investigación}{25}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Presupuesto}{25}{section.5.2}%
+\contentsline {chapter}{Referencias}{26}{chapter*.14}%
+\contentsline {chapter}{Anexo 1. Metodología a desarrollar}{30}{section*.15}%
+\contentsline {chapter}{Anexo 2. Matriz de consistencia}{31}{section*.16}%
+\contentsline {chapter}{Anexo 3. Estándar de medición, norma ISO u otro instrumento de medición de la variable independiente}{32}{section*.17}%
+\contentsline {chapter}{Anexo 4. Encuesta, cuestionario u otro instrumento de medición de la variable dependiente}{33}{section*.18}%
