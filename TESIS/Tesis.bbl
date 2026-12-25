@@ -337,6 +337,53 @@
       \verb https://docs.hetzner.com/cloud/technical-details/faq/
       \endverb
     \endentry
+    \entry{hietasariEtAl2024}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=d33b5ff55ee1aee756b18abef9b75d94}{%
+           family={Hietasari},
+           familyi={H\bibinitperiod},
+           given={Dwi\bibnamedelima Nurma},
+           giveni={D\bibinitperiod\bibinitdelim N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b884a34a4630fc847eda453e4ba3b769}{%
+           family={Subianto},
+           familyi={S\bibinitperiod},
+           given={Daniel\bibnamedelima Ivan},
+           giveni={D\bibinitperiod\bibinitdelim I\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a48c160de4fd2d6b4ee7c2c9fc698d88}{%
+           family={Adi},
+           familyi={A\bibinitperiod},
+           given={Tri\bibnamedelima Warcono},
+           giveni={T\bibinitperiod\bibinitdelim W\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{4181422d492aef4e6778ad7feb15be0e}
+      \strng{fullhash}{b4f2ffb42ef2dafa5d8724ea14054418}
+      \strng{fullhashraw}{b4f2ffb42ef2dafa5d8724ea14054418}
+      \strng{bibnamehash}{b4f2ffb42ef2dafa5d8724ea14054418}
+      \strng{authorbibnamehash}{b4f2ffb42ef2dafa5d8724ea14054418}
+      \strng{authornamehash}{4181422d492aef4e6778ad7feb15be0e}
+      \strng{authorfullhash}{b4f2ffb42ef2dafa5d8724ea14054418}
+      \strng{authorfullhashraw}{b4f2ffb42ef2dafa5d8724ea14054418}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{030011}
+      \field{journaltitle}{AIP Conference Proceedings}
+      \field{number}{1}
+      \field{title}{Conceptual framework of warehouse management system with auto suggesting features for {FIFO}/{FEFO} implementation towards lean warehousing}
+      \field{usera}{Hietasari, D. N., Subianto, D. I., \& Adi, T. W.}
+      \field{volume}{2951}
+      \field{year}{2024}
+      \field{dateera}{ce}
+      \verb{doi}
+      \verb 10.1063/5.0181463
+      \endverb
+    \endentry
     \entry{isoIec25010_2023}{manual}{}{}
       \name{author}{2}{}{%
         {{hash=7058e4bd76f877c52b621c942b30613c}{%
@@ -898,6 +945,58 @@
       \verb 10.17509/image.2024.018
       \endverb
     \endentry
+    \entry{suarezEtAl2024}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=6847e556d8b0f07d6ed151e90823317b}{%
+           family={Suárez},
+           familyi={S\bibinitperiod},
+           given={Carlos\bibnamedelima Aníbal},
+           giveni={C\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=921af008f8acf5f06239af2da1150364}{%
+           family={Guaño},
+           familyi={G\bibinitperiod},
+           given={Walter\bibnamedelima A.},
+           giveni={W\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b125031ab02bc9b31d717c33e8a8fc7c}{%
+           family={Pérez},
+           familyi={P\bibinitperiod},
+           given={Cinthia\bibnamedelima C.},
+           giveni={C\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=da49d07f6f1260a1fccc1b3525f198f5}{%
+           family={Roa-López},
+           familyi={R\bibinithyphendelim L\bibinitperiod},
+           given={Heydi},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{34d7ee68744b5ce7a1b30eb42f1c58be}
+      \strng{fullhash}{73fb2ec7e1f539bacaee3bf8f162175b}
+      \strng{fullhashraw}{73fb2ec7e1f539bacaee3bf8f162175b}
+      \strng{bibnamehash}{73fb2ec7e1f539bacaee3bf8f162175b}
+      \strng{authorbibnamehash}{73fb2ec7e1f539bacaee3bf8f162175b}
+      \strng{authornamehash}{34d7ee68744b5ce7a1b30eb42f1c58be}
+      \strng{authorfullhash}{73fb2ec7e1f539bacaee3bf8f162175b}
+      \strng{authorfullhashraw}{73fb2ec7e1f539bacaee3bf8f162175b}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{100304}
+      \field{journaltitle}{Operations Research Perspectives}
+      \field{title}{Multi-objective optimization for perishable product dispatch in a {FEFO} system for a food bank single warehouse}
+      \field{usera}{Suárez, C. A., Guaño, W. A., Pérez, C. C., \& Roa-López, H.}
+      \field{volume}{12}
+      \field{year}{2024}
+      \field{dateera}{ce}
+      \verb{doi}
+      \verb 10.1016/j.orp.2024.100304
+      \endverb
+    \endentry
     \entry{tang2023}{article}{}{}
       \name{author}{1}{}{%
         {{un=0,uniquepart=base,hash=aec88f15ba515f673bd58aa3ba0cf3f8}{%
@@ -1069,9 +1168,6 @@
         {{un=0,uniquepart=base,hash=32730e15a7ca0bf0686ea8d4a3a46ab9}{%
            family={{World Bank}},
            familyi={W\bibinitperiod}}}%
-      }
-      \list{organization}{1}{%
-        {World Bank}%
       }
       \strng{namehash}{32730e15a7ca0bf0686ea8d4a3a46ab9}
       \strng{fullhash}{32730e15a7ca0bf0686ea8d4a3a46ab9}

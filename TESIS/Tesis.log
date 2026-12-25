@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.12.22)  24 DEC 2026 16:17
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.12.22)  24 DEC 2026 20:03
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1721,24 +1721,19 @@ Underfull \hbox (badness 1072) in paragraph at lines 63--64
 o-cu-men-ta-rá el de-sa-rro-llo y la
  []
 
-[5]) (cap02-antecedentes.tex [6]
+) (cap02-antecedentes.tex [5] [6]
 Cap\'{\i }tulo 2.
 [7
 
-] [8] [9{C:/Users/Usuario/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/newtx/n
-tx-ot1-tlf.enc}] [10] [11] [12]
-Underfull \hbox (badness 1888) in paragraph at lines 45--46
+] [8] [9] [10{C:/Users/Usuario/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/ne
+wtx/ntx-ot1-tlf.enc}] [11] [12]
+Underfull \hbox (badness 1888) in paragraph at lines 47--48
 \T1/ntxtlf/m/n/12 dis-tin-tas pers-pec-ti-vas: fun-cio-na-mien-to, fa-ci-li-dad
  de uso, se-gu-ri-dad, dis-po-ni-bi-li-dad y
  []
 
-[13] [14] [15] [16] [17] [18] [19] [20]
-Underfull \hbox (badness 1210) in paragraph at lines 132--133
-\T1/ntxtlf/m/n/12 pro-gra-mar el des-pa-cho, tras-la-dar los pro-duc-tos, en-tr
-e-gar-los y re-gis-trar su re-cep-ción
- []
-
-[21]) (cap03-marco-teorico.tex) (cap04-hipotesis.tex [22]
+[13] [14] [15] [16] [17] [18] [19] [20] [21]) (cap03-marco-teorico.tex)
+(cap04-hipotesis.tex [22]
 Cap\'{\i }tulo 3.
 ) (cap05-metodologia.tex [23
 
@@ -1780,29 +1775,30 @@ LaTeX2e <2025-11-01>
 L3 programming layer <2020/03/25>
  ***********
 Package rerunfilecheck Info: File `Tesis.out' has not changed.
-(rerunfilecheck)             Checksum: B1F8D6803556EFB76DC40CB8D3B02F60;9634.
+(rerunfilecheck)             Checksum: 1B40E113792975843B6C6F5343B8C506;9649.
 Package logreq Info: Writing requests to 'Tesis.run.xml'.
 \openout1 = `Tesis.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 45864 strings out of 467871
- 1009243 string characters out of 5417407
- 1910051 words of memory out of 5000000
- 73896 multiletter control sequences out of 15000+600000
- 668825 words of font info for 80 fonts, out of 8000000 for 9000
+ 45875 strings out of 467871
+ 1009604 string characters out of 5417407
+ 1910180 words of memory out of 5000000
+ 73901 multiletter control sequences out of 15000+600000
+ 670187 words of font info for 84 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 99i,13n,108p,1993b,2429s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 99i,13n,108p,2017b,2429s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/Usuario/AppData/Local/Programs/MiKTeX/fonts/type1/public/newtx/NewT
 XMI.pfb><C:/Users/Usuario/AppData/Local/Programs/MiKTeX/fonts/type1/public/newt
 x/txmiaX.pfb><C:/Users/Usuario/AppData/Local/Programs/MiKTeX/fonts/type1/public
-/newtx/ztmb.pfb><C:/Users/Usuario/AppData/Local/Programs/MiKTeX/fonts/type1/pub
-lic/newtx/ztmbi.pfb><C:/Users/Usuario/AppData/Local/Programs/MiKTeX/fonts/type1
-/public/newtx/ztmr.pfb><C:/Users/Usuario/AppData/Local/Programs/MiKTeX/fonts/ty
-pe1/public/newtx/ztmri.pfb>
-Output written on Tesis.pdf (39 pages, 329569 bytes).
+/newtx/txsys.pfb><C:/Users/Usuario/AppData/Local/Programs/MiKTeX/fonts/type1/pu
+blic/newtx/ztmb.pfb><C:/Users/Usuario/AppData/Local/Programs/MiKTeX/fonts/type1
+/public/newtx/ztmbi.pfb><C:/Users/Usuario/AppData/Local/Programs/MiKTeX/fonts/t
+ype1/public/newtx/ztmr.pfb><C:/Users/Usuario/AppData/Local/Programs/MiKTeX/font
+s/type1/public/newtx/ztmri.pfb>
+Output written on Tesis.pdf (39 pages, 341493 bytes).
 PDF statistics:
- 623 PDF objects out of 1000 (max. 8388607)
- 131 named destinations out of 1000 (max. 500000)
+ 632 PDF objects out of 1000 (max. 8388607)
+ 133 named destinations out of 1000 (max. 500000)
  410 words of extra memory for PDF output out of 10000 (max. 10000000)
 
