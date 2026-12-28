@@ -301,6 +301,42 @@
       \verb 10.1109/ICIMTech63123.2024.10780784
       \endverb
     \endentry
+    \entry{hernandezMendoza2018}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=14430b76cb0a2926c90bb6f77b8e3cb3}{%
+           family={Hernández-Sampieri},
+           familyi={H\bibinithyphendelim S\bibinitperiod},
+           given={Roberto},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=734c74b1d9b92cbfd72b68543087b885}{%
+           family={Mendoza\bibnamedelima Torres},
+           familyi={M\bibinitperiod\bibinitdelim T\bibinitperiod},
+           given={Christian\bibnamedelima Paulina},
+           giveni={C\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {McGraw-Hill Education}%
+      }
+      \strng{namehash}{0bb7b39b263c5ee22275a06db66ae889}
+      \strng{fullhash}{0bb7b39b263c5ee22275a06db66ae889}
+      \strng{fullhashraw}{0bb7b39b263c5ee22275a06db66ae889}
+      \strng{bibnamehash}{0bb7b39b263c5ee22275a06db66ae889}
+      \strng{authorbibnamehash}{0bb7b39b263c5ee22275a06db66ae889}
+      \strng{authornamehash}{0bb7b39b263c5ee22275a06db66ae889}
+      \strng{authorfullhash}{0bb7b39b263c5ee22275a06db66ae889}
+      \strng{authorfullhashraw}{0bb7b39b263c5ee22275a06db66ae889}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Metodología de la investigación: Las rutas cuantitativa, cualitativa y mixta}
+      \field{year}{2018}
+      \field{dateera}{ce}
+    \endentry
     \entry{hetzner2024}{online}{}{}
       \name{author}{1}{}{%
         {{un=0,uniquepart=base,hash=c99b2528ad52ee3d32dadeeb1a6359f0}{%
@@ -384,6 +420,54 @@
       \verb 10.1063/5.0181463
       \endverb
     \endentry
+    \entry{isoIec25023_2016}{manual}{}{}
+      \name{author}{2}{}{%
+        {{hash=7058e4bd76f877c52b621c942b30613c}{%
+           family={{International Organization for Standardization}},
+           familyi={I\bibinitperiod}}}%
+        {{hash=1bfbc8812fd493bd4a6c196b196d1291}{%
+           family={{International Electrotechnical Commission}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \name{shortauthor}{2}{}{%
+        {{un=0,uniquepart=base,hash=5b512ee8a59deb284ad0a6a035ba10b1}{%
+           family={{ISO}},
+           familyi={I\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=c221291e3a0d7879b5dabb8a6b10903f}{%
+           family={{IEC}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \strng{namehash}{a2fb980f8c7286575af99b4dee18191d}
+      \strng{fullhash}{64f571336774620bb71aeea10e0e7eb7}
+      \strng{fullhashraw}{64f571336774620bb71aeea10e0e7eb7}
+      \strng{bibnamehash}{a2fb980f8c7286575af99b4dee18191d}
+      \strng{authorbibnamehash}{64f571336774620bb71aeea10e0e7eb7}
+      \strng{authornamehash}{64f571336774620bb71aeea10e0e7eb7}
+      \strng{authorfullhash}{64f571336774620bb71aeea10e0e7eb7}
+      \strng{authorfullhashraw}{64f571336774620bb71aeea10e0e7eb7}
+      \strng{shortauthorbibnamehash}{a2fb980f8c7286575af99b4dee18191d}
+      \strng{shortauthornamehash}{a2fb980f8c7286575af99b4dee18191d}
+      \strng{shortauthorfullhash}{a2fb980f8c7286575af99b4dee18191d}
+      \strng{shortauthorfullhashraw}{a2fb980f8c7286575af99b4dee18191d}
+      \field{extraname}{1}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{shortauthor}
+      \field{labeltitlesource}{title}
+      \field{number}{ISO/IEC 25023:2016}
+      \field{title}{Systems and software engineering --- Systems and software Quality Requirements and Evaluation ({SQuaRE}) --- Measurement of system and software product quality}
+      \field{usera}{International Organization for Standardization, \& International Electrotechnical Commission.}
+      \field{year}{2016}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.iso.org/standard/35747.html
+      \endverb
+      \verb{url}
+      \verb https://www.iso.org/standard/35747.html
+      \endverb
+    \endentry
     \entry{isoIec25010_2023}{manual}{}{}
       \name{author}{2}{}{%
         {{hash=7058e4bd76f877c52b621c942b30613c}{%
@@ -413,6 +497,7 @@
       \strng{shortauthornamehash}{a2fb980f8c7286575af99b4dee18191d}
       \strng{shortauthorfullhash}{a2fb980f8c7286575af99b4dee18191d}
       \strng{shortauthorfullhashraw}{a2fb980f8c7286575af99b4dee18191d}
+      \field{extraname}{2}
       \field{sortinit}{I}
       \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
       \field{extradatescope}{labelyear}
@@ -732,6 +817,54 @@
       \endverb
       \verb{url}
       \verb https://code.visualstudio.com/updates/v1_95
+      \endverb
+    \endentry
+    \entry{nianogoEtAl2023}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=cb4590776e0020297b58eeb3cd682f2f}{%
+           family={Nianogo},
+           familyi={N\bibinitperiod},
+           given={Roch\bibnamedelima A.},
+           giveni={R\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=05cca89dc3363fe0cc33e641865de9d9}{%
+           family={Benmarhnia},
+           familyi={B\bibinitperiod},
+           given={Tarik},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=362018d96354c4ad8e203fa3932c44d1}{%
+           family={O'Neill},
+           familyi={O\bibinitperiod},
+           given={Stephen},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{44fefe4b78c93afb866b7ed5b65ff693}
+      \strng{fullhash}{3c6f9b42715d03f1cd793de39d22d6f0}
+      \strng{fullhashraw}{3c6f9b42715d03f1cd793de39d22d6f0}
+      \strng{bibnamehash}{3c6f9b42715d03f1cd793de39d22d6f0}
+      \strng{authorbibnamehash}{3c6f9b42715d03f1cd793de39d22d6f0}
+      \strng{authornamehash}{44fefe4b78c93afb866b7ed5b65ff693}
+      \strng{authorfullhash}{3c6f9b42715d03f1cd793de39d22d6f0}
+      \strng{authorfullhashraw}{3c6f9b42715d03f1cd793de39d22d6f0}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{International Journal of Epidemiology}
+      \field{number}{5}
+      \field{title}{A comparison of quasi-experimental methods with data before and after an intervention: an introduction for epidemiologists and a simulation study}
+      \field{usera}{Nianogo, R. A., Benmarhnia, T., \& O'Neill, S.}
+      \field{volume}{52}
+      \field{year}{2023}
+      \field{dateera}{ce}
+      \field{pages}{1522\bibrangedash 1533}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.1093/ije/dyad032
       \endverb
     \endentry
     \entry{perezLizarme2025}{thesis}{}{}

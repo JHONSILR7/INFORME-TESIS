@@ -1,19 +1,181 @@
 \chapter{Metodología de la investigación}
 
-\section{Tipo y nivel de investigación}
+\section{Enfoque, tipo y nivel de investigación}
+
+La investigación tendrá enfoque cuantitativo porque las variables se observarán mediante tiempos, frecuencias, proporciones y resultados verificables de las operaciones logísticas. La comparación se realizará con reglas equivalentes antes y después de implementar SILOG, sin sustituir los datos operativos por opiniones de los usuarios. Este enfoque es coherente con el propósito de medir el cambio y contrastar hipótesis previamente formuladas \parencite{hernandezMendoza2018}.
+
+Será de tipo aplicada, pues empleará conocimientos de ingeniería de sistemas y gestión logística para resolver un problema concreto de Fusión San Roque mediante el desarrollo y la implementación de un sistema web integrado. El producto tecnológico será SILOG y su efecto se evaluará en la gestión de compras, la gestión de almacén, el control de inventarios y la distribución a sucursales.
+
+El nivel será explicativo, debido a que se analizará el cambio observado después de introducir SILOG como intervención. La atribución causal se formulará con cautela: al no existir un grupo de control, los resultados permitirán estimar el cambio temporal asociado con la intervención en la empresa y durante el periodo estudiado, pero no descartarán por completo acontecimientos externos, cambios de personal, variaciones de demanda u otras explicaciones concurrentes.
 
 \section{Diseño de investigación}
 
+Se empleará un diseño preexperimental longitudinal de un solo grupo con preprueba y posprueba. Su representación se presenta en la ecuación~\eqref{eq:diseno-preexperimental}:
+
+\begin{equation}
+  G \quad O_1 \quad X \quad O_2,
+  \label{eq:diseno-preexperimental}
+\end{equation}
+\equationentry{Diseño preexperimental}
+donde $G$ representa las operaciones logísticas de las sedes participantes; $O_1$, la medición previa; $X$, el desarrollo, implementación y uso estabilizado de SILOG; y $O_2$, la medición posterior. Los diseños antes-después permiten examinar cambios asociados temporalmente con una intervención, aunque ofrecen menor control de explicaciones alternativas que los diseños con un grupo comparable \parencite{nianogoEtAl2023}.
+
+La preprueba comprenderá dos semanas consecutivas. Después de la puesta en funcionamiento se concederán dos semanas de adaptación, destinadas a capacitación, acompañamiento y estabilización técnica; los registros de esa etapa no formarán parte de la comparación. La posprueba comprenderá otras dos semanas consecutivas y se programará, en lo posible, con los mismos días de la semana y condiciones operativas comparables. Se documentarán promociones, interrupciones, cambios de personal, problemas de abastecimiento y otros sucesos capaces de modificar los resultados.
+
+Las órdenes de compra, los despachos y los pedidos a sucursales observados antes y después corresponderán a operaciones distintas, por lo que formarán conjuntos temporales independientes. En el control de inventarios se evaluarán las mismas referencias activas en ambos momentos, lo cual permitirá una comparación pareada. La evaluación técnica de SILOG describirá la intervención $X$ y se realizará sobre una versión identificada; no se confundirá con el pretest y el postest de la gestión logística.
+
 \section{Población}
 
-\section{Muestra}
+La población objetivo estará constituida por las operaciones de gestión logística realizadas en las sedes participantes de Fusión San Roque durante 2027. Comprenderá las órdenes de compra, los despachos y sus líneas de preparación, las referencias activas de inventario y los pedidos distribuidos a las sucursales.
+
+La población accesible estará formada por todas las operaciones que cumplan los criterios de evaluación durante las dos semanas de la preprueba y las dos semanas de la posprueba. Las unidades de análisis se presentan en la tabla~\ref{tab:unidades-analisis}.
+
+\begin{table}[H]
+\singlespacing
+\small
+\caption{Unidades de análisis de la gestión logística}
+\label{tab:unidades-analisis}
+\begin{tabular}{@{}L{3.5cm} L{4.2cm} L{6.8cm}@{}}
+\toprule
+\multicolumn{1}{c}{\textbf{Dimensión}} & \multicolumn{1}{c}{\textbf{Unidad de análisis}} & \multicolumn{1}{c}{\textbf{Condición principal de evaluación}} \\
+\midrule
+Gestión de compras & Una orden de compra & Orden aprobada y enviada al proveedor durante el periodo de medición. \\
+Gestión de almacén & Un despacho y cada una de sus líneas & Despacho liberado para preparación y concluido durante el periodo. \\
+Control de inventarios & Una referencia activa & Mismo producto, ubicación y unidad de medida en los dos cortes. \\
+Distribución a sucursales & Un pedido enviado a una sucursal & Pedido cuya fecha comprometida de entrega haya vencido al cierre del periodo. \\
+\bottomrule
+\end{tabular}
+\notaAPA{Elaboración propia.}
+\end{table}
+
+Alrededor de 12 personas, entre administración, almacén, reparto y caja, intervendrán como usuarios de SILOG o responsables de generar y verificar registros. Estas personas no constituirán la población estadística de la variable dependiente, porque el estudio no aplicará una escala de percepción; su participación se limitará a la ejecución habitual de los procesos, la capacitación y la aclaración de evidencias cuando corresponda.
+
+\section{Muestra y muestreo}
+
+Se realizará un censo de la población accesible. En cada etapa se registrarán consecutivamente todas las operaciones elegibles producidas durante las dos semanas definidas; por ello, no se aplicará una fórmula para extraer una muestra de esas ventanas. El tamaño final se informará por dimensión, etapa y denominador efectivo, sin reemplazar registros faltantes por valores de cero.
+
+Para inventarios se incluirán todas las referencias activas que puedan identificarse con el mismo código, ubicación y unidad de medida en ambos cortes. Las referencias incorporadas después del pretest o retiradas antes del postest se describirán por separado y no ingresarán al contraste pareado principal. Esta decisión evita comparar productos distintos como si fueran la misma unidad.
+
+Se incluirán las operaciones reales del flujo logístico que cuenten con identificador y pertenezcan al periodo establecido. Se excluirán los datos de capacitación, migración, demostración y pruebas del sistema; los duplicados comprobados; y las operaciones anuladas antes de ingresar al flujo evaluable. Una operación con resultado desfavorable no se excluirá por ese motivo. La falta de una evidencia que forme parte del criterio de trazabilidad se registrará como incumplimiento; en cambio, cuando falte una marca temporal indispensable, el tiempo se declarará no calculable y el caso permanecerá reportado en el diagrama de inclusión.
 
 \section{Procedimiento de la investigación}
 
+El procedimiento se desarrollará en las siguientes etapas:
+
+\begin{enumerate}
+  \item Se solicitará la autorización de Fusión San Roque y se coordinará con los responsables de las sedes participantes el acceso a los procesos y documentos necesarios.
+  \item Se documentará el flujo vigente de compras, almacén, inventarios y distribución; luego se cerrarán las definiciones, reglas de cálculo, fuentes de evidencia y criterios de inclusión antes de iniciar el pretest.
+  \item Las fichas se someterán a juicio de expertos y a una prueba piloto. El piloto verificará la comprensión de campos, disponibilidad de evidencias, unidades de medida y concordancia entre observadores. Sus registros no se incorporarán al análisis definitivo.
+  \item Se aplicará la preprueba durante dos semanas consecutivas y se censarán las operaciones elegibles. Los registros se conservarán sin modificarlos para simular resultados favorables ni completar retrospectivamente evidencias inexistentes.
+  \item SILOG se desarrollará mediante RUP, con las fases de inicio, elaboración, construcción y transición. Los requisitos, casos de uso, arquitectura, componentes, pruebas y despliegue se revisarán de forma iterativa \parencite{prihartonoUtami2023}.
+  \item Antes del uso operativo se prepararán los datos iniciales, perfiles y permisos; se capacitará a los usuarios y se documentará la versión desplegada. Los incidentes de transición se corregirán sin mezclarlos con los datos del pretest o postest.
+  \item SILOG funcionará durante dos semanas de adaptación. Al finalizar este periodo se verificará la idoneidad funcional, la eficiencia de desempeño, la fiabilidad y la seguridad de la información con los instrumentos de la variable independiente y las medidas adaptadas de ISO/IEC 25023:2016 \parencite{isoIec25023_2016}.
+  \item Se congelará la versión evaluada para la posprueba, salvo correcciones críticas. Cualquier cambio indispensable se documentará con fecha, causa y componentes afectados.
+  \item Se aplicará la posprueba durante dos semanas consecutivas con las mismas definiciones y criterios del pretest. En inventarios se volverán a contar las mismas referencias elegibles.
+  \item Finalmente, se depurará la base de datos, se ejecutará el análisis reproducible en Python y se interpretarán los cambios junto con el contexto operativo y las limitaciones del diseño.
+\end{enumerate}
+
 \section{Técnicas e instrumentos de recolección de datos}
+
+\subsection{Técnicas}
+
+Para la variable independiente se emplearán pruebas de software, monitoreo y revisión documental. Las pruebas funcionales contrastarán resultados observados con resultados esperados; las pruebas de desempeño registrarán los tiempos de solicitudes válidas bajo un entorno y una carga definidos; el monitoreo permitirá calcular operaciones sin fallo y disponibilidad; y las pruebas de seguridad contrastarán permisos y eventos auditables con reglas aprobadas.
+
+Para la variable dependiente se aplicarán observación directa y revisión documental. La observación permitirá identificar el inicio y fin de actividades y comprobar conteos físicos. La revisión documental permitirá cotejar solicitudes, órdenes, pedidos, líneas, registros de existencias, despachos y confirmaciones de recepción. Cuando SILOG constituya la fuente del postest, se conservarán los identificadores y eventos necesarios para reconstruir cada operación.
+
+\subsection{Instrumentos}
+
+Se utilizarán ocho fichas estructuradas, una por cada dimensión de las dos variables. Las fichas de SILOG registrarán requisitos y casos de prueba, solicitudes de desempeño, periodos de monitoreo, decisiones de acceso y eventos auditables. Las fichas de gestión logística registrarán los datos originales requeridos para calcular los ocho indicadores definidos en la matriz de operacionalización. La tabla~\ref{tab:tecnicas-instrumentos} relaciona cada dimensión con su técnica y los indicadores que se registrarán.
+
+\begin{table}[H]
+\singlespacing
+\small
+\setlength{\tabcolsep}{4pt}
+\caption{Técnicas e instrumentos previstos}
+\label{tab:tecnicas-instrumentos}
+\begin{tabular}{@{}L{1.6cm} L{3.1cm} L{4.5cm} L{5.4cm}@{}}
+\toprule
+\multicolumn{1}{c}{\textbf{Código}} & \multicolumn{1}{c}{\textbf{Dimensión}} & \multicolumn{1}{c}{\textbf{Técnica principal}} & \multicolumn{1}{c}{\textbf{Indicadores}} \\
+\midrule
+VI-1 & Idoneidad funcional & Prueba funcional y revisión documental & F1 y F2. \\
+VI-2 & Eficiencia de desempeño & Prueba de desempeño & E1 y E2. \\
+VI-3 & Fiabilidad & Monitoreo y prueba de operación & R1 y R2. \\
+VI-4 & Seguridad de la información & Prueba de permisos y revisión de auditoría & S1 y S2. \\
+VD-1 & Gestión de compras & Observación y revisión documental & C1 y C2. \\
+VD-2 & Gestión de almacén & Observación y revisión documental & A1 y A2. \\
+VD-3 & Control de inventarios & Conteo físico y revisión documental & I1 e I2. \\
+VD-4 & Distribución a sucursales & Observación y revisión documental & D1 y D2. \\
+\bottomrule
+\end{tabular}
+\notaAPA{Elaboración propia.}
+\end{table}
+
+Cada ficha contendrá código de caso, etapa, sede, fechas u horas pertinentes, valores observados, resultado del criterio y referencia de la evidencia. No se registrarán nombres de trabajadores, proveedores o clientes en la base analítica. Los cálculos se efectuarán después de cerrar la recolección y no en el momento de observar, con el fin de conservar los datos originales y facilitar su auditoría.
+
+\subsection{Validez y reproducibilidad}
+
+La validez de contenido de las fichas será examinada por tres expertos con experiencia en metodología, logística o ingeniería de sistemas. Se evaluarán claridad, pertinencia y correspondencia con las dimensiones e indicadores. Las observaciones se documentarán y los campos ambiguos se corregirán antes del piloto; cuando corresponda, se informará el coeficiente V de Aiken por criterio y para el instrumento.
+
+La prueba piloto se aplicará en condiciones semejantes a las previstas, pero sus casos permanecerán separados. Debido a que las fichas registran hechos, tiempos y concordancias documentales y no forman una escala psicométrica, no se calculará alfa de Cronbach. La reproducibilidad se comprobará mediante reglas escritas, identificadores de evidencia y una segunda revisión independiente de una fracción aleatoria de registros. Las discrepancias se resolverán consultando la evidencia original y se dejará constancia de la corrección.
 
 \section{Plan de tratamiento de datos}
 
+\subsection{Preparación y control de calidad}
+
+Los datos originales se almacenarán en archivos de valores separados por comas con codificación UTF-8 y estructura definida en un diccionario de datos. Los registros exportados desde SILOG y los datos transcritos del pretest se conservarán en una carpeta de solo lectura; la limpieza generará una base derivada sin sobrescribir las fuentes.
+
+El procesamiento se realizará mediante scripts en Python. Se registrarán la versión del intérprete, las bibliotecas y los parámetros utilizados para permitir la reproducción del análisis. Los controles automáticos verificarán identificadores únicos, etapas válidas, orden cronológico de marcas temporales, unidades compatibles, denominadores positivos y valores dentro de rangos posibles. Cada exclusión producirá un motivo codificado. Los resultados de tablas y pruebas se generarán desde la base depurada, evitando cálculos manuales aislados.
+
+Para cada indicador se informarán el número de casos incluidos y excluidos. Los tiempos se describirán mediante media, desviación estándar, mediana, rango intercuartílico, mínimo y máximo. Los resultados dicotómicos se presentarán mediante numerador, denominador, porcentaje e intervalo de confianza del 95\,\%. El cambio se expresará como posprueba menos preprueba: en minutos para los tiempos y en puntos porcentuales para las proporciones.
+
 \subsection{Técnicas estadísticas}
 
+Las pruebas se seleccionarán de acuerdo con la unidad de análisis y el carácter independiente o pareado de los datos, no a partir de una elección posterior basada únicamente en una prueba de normalidad. Se emplearán procedimientos exactos o no paramétricos cuando sean apropiados para tamaños pequeños y distribuciones asimétricas. El plan principal se resume en la tabla~\ref{tab:plan-estadistico}.
+
+\begin{landscape}
+\begingroup
+\singlespacing
+\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{longtable}{@{}L{4.2cm} L{5.2cm} L{5.8cm} L{7.8cm}@{}}
+\caption{Plan estadístico para los indicadores de la gestión logística}\label{tab:plan-estadistico}\\
+\toprule
+\multicolumn{1}{c}{\textbf{Indicador}} & \multicolumn{1}{c}{\textbf{Comparación}} & \multicolumn{1}{c}{\textbf{Procedimiento previsto}} & \multicolumn{1}{c}{\textbf{Medida de cambio o efecto}} \\
+\midrule
+\endfirsthead
+\toprule
+\multicolumn{1}{c}{\textbf{Indicador}} & \multicolumn{1}{c}{\textbf{Comparación}} & \multicolumn{1}{c}{\textbf{Procedimiento previsto}} & \multicolumn{1}{c}{\textbf{Medida de cambio o efecto}} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+C1. Órdenes emitidas sin errores & Órdenes independientes entre etapas & Prueba exacta de Fisher & Diferencia de proporciones y razón de riesgos con intervalo de confianza. \\
+C2. Tiempo del ciclo de emisión & Órdenes independientes entre etapas & U de Mann--Whitney & Diferencia de medianas y correlación biserial de rangos. \\
+A1. Tiempo de preparación & Despachos independientes entre etapas & U de Mann--Whitney & Diferencia de medianas y correlación biserial de rangos. \\
+A2. Líneas preparadas correctamente & Porcentaje de líneas correctas por despacho; despachos independientes & U de Mann--Whitney; porcentaje global como resultado descriptivo & Diferencia de medianas por despacho y diferencia global en puntos porcentuales. \\
+I1. Exactitud de registros & Misma referencia antes y después & Prueba exacta de McNemar & Diferencia pareada de proporciones y tabla de cambios discordantes. \\
+I2. Tiempo de verificación & Misma referencia antes y después & Prueba de rangos con signo de Wilcoxon & Diferencia mediana pareada y correlación biserial pareada. \\
+D1. Pedidos entregados a tiempo y completos & Pedidos independientes entre etapas & Prueba exacta de Fisher & Diferencia de proporciones y razón de riesgos con intervalo de confianza. \\
+D2. Pedidos con trazabilidad completa & Pedidos independientes entre etapas & Prueba exacta de Fisher & Diferencia de proporciones y razón de riesgos con intervalo de confianza. \\
+\end{longtable}
+\notaAPA{Elaboración propia.}
+\endgroup
+\end{landscape}
+
+Antes de interpretar una prueba se examinarán duplicados, valores extremos, dependencia evidente entre registros y celdas sin observaciones. Si una prueba no fuera aplicable, se presentará el resultado descriptivo y la causa, sin sustituirla por otro procedimiento elegido para obtener significancia. Los indicadores de calidad de SILOG se analizarán descriptivamente porque caracterizan la intervención y no corresponden a una comparación pretest-postest.
+
 \subsection{Diseño estadístico para probar la hipótesis}
+
+Los indicadores confirmatorios serán C1 para gestión de compras, A2 para gestión de almacén, I1 para control de inventarios y D1 para distribución a sucursales. Para cada dimensión, la hipótesis nula establecerá que no existe mejora entre la preprueba y la posprueba; la hipótesis alterna establecerá una mejora en el sentido definido antes de recolectar los datos. Las pruebas se reportarán con valores $p$ bilaterales y la mejora solo se aceptará cuando el cambio observado tenga dirección favorable.
+
+Se empleará un nivel de significancia familiar de $\alpha=0{.}05$. Los cuatro valores $p$ principales se ajustarán con el procedimiento secuencial de Holm. Una hipótesis específica se respaldará cuando su valor $p$ ajustado sea menor que 0.05, el cambio se produzca en la dirección esperada y la evidencia cumpla las reglas de calidad. No alcanzar significancia se interpretará como evidencia insuficiente y no como demostración de igualdad.
+
+La hipótesis general se respaldará únicamente si las cuatro hipótesis específicas cumplen simultáneamente el criterio confirmatorio. No se promediarán porcentajes con denominadores distintos ni se construirá un puntaje global artificial. C2, A1, I2 y D2 tendrán función complementaria y se interpretarán con sus intervalos y tamaños de efecto; sus valores $p$, si se presentan, se identificarán como exploratorios.
+
+La significancia estadística no será el único criterio de interpretación. También se examinarán la magnitud del cambio, los intervalos de confianza, el número de operaciones, la estabilidad entre días y los eventos contextuales documentados. Las conclusiones se limitarán a Fusión San Roque, las sedes participantes y los periodos observados, de acuerdo con las restricciones del diseño preexperimental.
+
+\section{Consideraciones éticas y seguridad de la información}
+
+La recolección se realizará con autorización de la empresa. Se aplicará minimización de datos: la base analítica utilizará códigos de operación y no contendrá nombres, documentos de identidad, credenciales ni datos personales innecesarios. Las evidencias con información comercial se almacenarán con acceso restringido y solo se emplearán para verificar los indicadores.
+
+Las cuentas utilizadas en las pruebas de seguridad serán cuentas de ensayo. No se ejecutarán acciones destructivas ni pruebas que interrumpan deliberadamente la operación. Los resultados técnicos que revelen una vulnerabilidad se comunicarán primero a los responsables autorizados y se presentarán en la tesis sin detalles que faciliten su explotación. Los archivos de trabajo tendrán copias de respaldo y control de acceso; al finalizar el estudio se conservarán o eliminarán conforme a la autorización otorgada por la empresa y a las disposiciones institucionales aplicables.

@@ -24,9 +24,12 @@
 \definecolor{azulres}{HTML}{285879}
 \definecolor{ocreres}{HTML}{C38A3E}
 \usepackage{array}
+\usepackage{booktabs}
+\usepackage{caption}
 \usepackage{setspace}
 \usepackage{indentfirst}
 \usepackage{ragged2e}
+\newcolumntype{L}[1]{>{\RaggedRight\arraybackslash}p{#1}}
 \usepackage{titlesec}
 \usepackage{tocloft}
 \usepackage{chngcntr}
@@ -51,6 +54,7 @@
   mincitenames=1,
   maxbibnames=20,
   dateabbrev=false,
+  dashed=false,
   doi=true,
   isbn=false,
   url=true
@@ -73,21 +77,23 @@
 \DeclareFieldFormat[article]{journaltitle}{\mkbibemph{#1}}
 \DeclareFieldFormat[article]{volume}{\mkbibemph{#1}}
 \DeclareFieldFormat[article]{number}{\mkbibparens{#1}}
-\DeclareFieldFormat[article]{pages}{#1}
-\DeclareFieldFormat[article]{eid}{#1}
+\DeclareFieldFormat{eid}{#1}
+\DeclareFieldFormat{pages}{#1}
 \DeclareFieldFormat[inproceedings]{title}{#1\isdot}
 \DeclareFieldFormat[inproceedings]{booktitle}{\mkbibemph{#1}}
-\DeclareFieldFormat[thesis]{title}{\mkbibemph{#1}}
-\DeclareFieldFormat[online]{title}{\mkbibemph{#1}}
+\DeclareFieldFormat[thesis]{title}{\mkbibemph{#1\isdot}}
+\DeclareFieldFormat[online]{title}{\mkbibemph{#1\isdot}}
+\DeclareFieldFormat[manual]{title}{\mkbibemph{#1\isdot}}
 \DeclareListFormat{publisher}{#1\addperiod}
 \DeclareFieldFormat{doi}{\url{https://doi.org/#1}}
 \DeclareFieldFormat{url}{\url{#1}}
+\AtBeginDocument{\protected\def\bibrangedash{\textendash}}
 \urlstyle{same}
 \Urlmuskip=0mu
 \setlength{\bibhang}{1.27cm}
 \renewcommand*{\finentrypunct}{}
 \AtBeginBibliography{%
-  \justifying
+  \raggedright
   \interlinepenalty=10000%
   \exhyphenpenalty=50%
   \renewcommand*{\finalandcomma}{\addcomma}%
@@ -117,7 +123,7 @@
   \printfield{doi}%
   \usebibmacro{finentry}\par}
 
-% Ponencias: Autor. (Año). Título. En Título de actas, páginas. Editorial. DOI
+% Ponencias: Autor. (Año). Título. En Título de actas (pp. xx–xx). Editorial. DOI
 \DeclareBibliographyDriver{inproceedings}{%
   \usebibmacro{bibindex}%
   \usebibmacro{begentry}%
@@ -131,7 +137,7 @@
   \printfield{booktitle}%
   \iffieldundef{pages}
     {}
-    {\setunit{\addcomma\space}\printfield{pages}}%
+    {\setunit{\addspace}\printtext[parens]{pp.\ \printfield{pages}}}%
   \newunit\newblock
   \printlist{publisher}%
   \iffieldundef{doi}
@@ -153,12 +159,12 @@
     \printfield{type}%
     \setunit{\addcomma\space}%
     \printlist{institution}}%
-  \printtext{.}\newline
+  \newunit\newblock
   \printfield{url}%
   \usebibmacro{finentry}\par}
 
-% Recursos web: Autor. (Fecha). Título. Sitio. URL
-\DeclareBibliographyDriver{online}{%
+% Normas ISO/IEC: Organización. (Año). Título (ISO/IEC Standard No. ...). URL
+\DeclareBibliographyDriver{manual}{%
   \usebibmacro{bibindex}%
   \usebibmacro{begentry}%
   \printfield{usera}%
@@ -166,13 +172,64 @@
   \printtext[parens]{\printdate}%
   \newunit\newblock
   \printfield{title}%
-  \iflistundef{organization}
-    {\newunit\newblock}
-    {\newunit\newblock
-     \printlist{organization}%
-     \addperiod\newline}%
+  \setunit{\addspace}%
+  \printtext[parens]{ISO/IEC Standard No.\ \printfield{number}}%
+  \newunit\newblock
   \printfield{url}%
   \usebibmacro{finentry}\par}
+
+% Fecha de recursos web: (Año, día de mes) o (Año, mes)
+\newcommand*{\fechaweb}{%
+  \printfield{year}%
+  \iffieldundef{month}
+    {}
+    {\addcomma\space
+     \iffieldundef{day}
+       {}
+       {\printfield{day}\addspace de\addspace}%
+     \printfield{month}}%
+}
+
+% Recursos web: Autor. (Año, día de mes). Título. Sitio. URL
+\DeclareBibliographyDriver{online}{%
+  \usebibmacro{bibindex}%
+  \usebibmacro{begentry}%
+  \printfield{usera}%
+  \setunit{\addspace}%
+  \printtext[parens]{\fechaweb}%
+  \newunit\newblock
+  \printfield{title}%
+  \iflistundef{organization}
+    {}
+    {\newunit\newblock
+     \printlist{organization}\addperiod}%
+  \newunit\newblock
+  \printfield{url}%
+  \usebibmacro{finentry}\par}
+
+% Tablas y figuras APA 7: número en negrita, título en cursiva en una
+% línea distinta, sin dos puntos y con doble espacio.
+\DeclareCaptionLabelSeparator{apaNewline}{\par}
+\DeclareCaptionFont{apaDoubleSpacing}{\doublespacing}
+\captionsetup{
+  labelfont=bf,
+  textfont=it,
+  labelsep=apaNewline,
+  justification=raggedright,
+  singlelinecheck=false,
+  font=apaDoubleSpacing,
+  skip=0.5\baselineskip
+}
+\captionsetup[table]{position=top}
+\captionsetup[longtable]{position=top}
+\captionsetup[figure]{position=top}
+
+% Nota general APA 7 para tablas y figuras.
+\newcommand{\notaAPA}[1]{%
+  \par\vspace{0.25\baselineskip}%
+  {\footnotesize\doublespacing\raggedright
+   \noindent\textit{Nota.}\enspace #1\par}%
+}
 
 \doublespacing
 \setlength{\parindent}{1.27cm}

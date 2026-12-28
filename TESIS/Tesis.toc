@@ -1,9 +1,9 @@
 \babel@toc {spanish}{}\relax 
 \contentsline {chapter}{Carátula}{\es@scroman {i}}{Doc-Start}%
 \contentsline {chapter}{Índice de contenidos}{\es@scroman {ii}}{Doc-Start}%
-\contentsline {chapter}{Índice de tablas}{\es@scroman {iv}}{Doc-Start}%
-\contentsline {chapter}{Índice de figuras}{\es@scroman {v}}{Doc-Start}%
-\contentsline {chapter}{Índice de ecuaciones}{\es@scroman {vi}}{Doc-Start}%
+\contentsline {chapter}{Índice de tablas}{\es@scroman {v}}{Doc-Start}%
+\contentsline {chapter}{Índice de figuras}{\es@scroman {vi}}{Doc-Start}%
+\contentsline {chapter}{Índice de ecuaciones}{\es@scroman {vii}}{Doc-Start}%
 \contentsline {chapter}{\numberline {1}Planteamiento del problema}{1}{chapter.1}%
 \contentsline {section}{\numberline {1.1}Descripción del problema}{1}{section.1.1}%
 \contentsline {section}{\numberline {1.2}Formulación del problema}{3}{section.1.2}%
@@ -33,7 +33,7 @@
 \contentsline {subsection}{\numberline {2.2.4}Tecnologías y herramientas de desarrollo}{20}{subsection.2.2.4}%
 \contentsline {subsubsection}{Go}{20}{subsubsection*.8}%
 \contentsline {subsubsection}{Next.js}{20}{subsubsection*.9}%
-\contentsline {subsubsection}{PostgreSQL}{20}{subsubsection*.10}%
+\contentsline {subsubsection}{PostgreSQL}{21}{subsubsection*.10}%
 \contentsline {subsubsection}{Postman}{21}{subsubsection*.11}%
 \contentsline {subsubsection}{Visual Studio Code}{21}{subsubsection*.12}%
 \contentsline {subsubsection}{Servidor privado virtual en Hetzner}{21}{subsubsection*.13}%
@@ -42,22 +42,33 @@
 \contentsline {section}{\numberline {3.1}Hipótesis general}{24}{section.3.1}%
 \contentsline {section}{\numberline {3.2}Hipótesis específicas}{24}{section.3.2}%
 \contentsline {section}{\numberline {3.3}Definición de variables}{24}{section.3.3}%
-\contentsline {section}{\numberline {3.4}Operacionalización de variables}{24}{section.3.4}%
-\contentsline {chapter}{\numberline {4}Metodología de la investigación}{25}{chapter.4}%
-\contentsline {section}{\numberline {4.1}Tipo y nivel de investigación}{25}{section.4.1}%
-\contentsline {section}{\numberline {4.2}Diseño de investigación}{25}{section.4.2}%
-\contentsline {section}{\numberline {4.3}Población}{25}{section.4.3}%
-\contentsline {section}{\numberline {4.4}Muestra}{25}{section.4.4}%
-\contentsline {section}{\numberline {4.5}Procedimiento de la investigación}{25}{section.4.5}%
-\contentsline {section}{\numberline {4.6}Técnicas e instrumentos de recolección de datos}{25}{section.4.6}%
-\contentsline {section}{\numberline {4.7}Plan de tratamiento de datos}{25}{section.4.7}%
-\contentsline {subsection}{\numberline {4.7.1}Técnicas estadísticas}{25}{subsection.4.7.1}%
-\contentsline {subsection}{\numberline {4.7.2}Diseño estadístico para probar la hipótesis}{25}{subsection.4.7.2}%
-\contentsline {chapter}{\numberline {5}Administración del proyecto}{26}{chapter.5}%
-\contentsline {section}{\numberline {5.1}Cronograma de actividades de investigación}{26}{section.5.1}%
-\contentsline {section}{\numberline {5.2}Presupuesto}{26}{section.5.2}%
-\contentsline {chapter}{Referencias}{27}{chapter*.14}%
-\contentsline {chapter}{Anexo 1. Metodología a desarrollar}{31}{section*.15}%
-\contentsline {chapter}{Anexo 2. Matriz de consistencia}{32}{section*.16}%
-\contentsline {chapter}{Anexo 3. Estándar de medición, norma ISO u otro instrumento de medición de la variable independiente}{33}{section*.17}%
-\contentsline {chapter}{Anexo 4. Encuesta, cuestionario u otro instrumento de medición de la variable dependiente}{34}{section*.18}%
+\contentsline {subsection}{\numberline {3.3.1}Variable independiente: sistema web integrado \textquotedbl {}SILOG\textquotedbl {}}{24}{subsection.3.3.1}%
+\contentsline {subsection}{\numberline {3.3.2}Variable dependiente: gestión logística}{25}{subsection.3.3.2}%
+\contentsline {section}{\numberline {3.4}Operacionalización de variables}{25}{section.3.4}%
+\contentsline {subsection}{\numberline {3.4.1}Criterios de registro y verificación}{29}{subsection.3.4.1}%
+\contentsline {subsubsection}{Variable independiente}{29}{subsubsection*.14}%
+\contentsline {subsubsection}{Variable dependiente}{30}{subsubsection*.15}%
+\contentsline {subsection}{\numberline {3.4.2}Interpretación de los cambios}{30}{subsection.3.4.2}%
+\contentsline {chapter}{\numberline {4}Metodología de la investigación}{32}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Enfoque, tipo y nivel de investigación}{32}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Diseño de investigación}{32}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Población}{33}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Muestra y muestreo}{34}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Procedimiento de la investigación}{35}{section.4.5}%
+\contentsline {section}{\numberline {4.6}Técnicas e instrumentos de recolección de datos}{36}{section.4.6}%
+\contentsline {subsection}{\numberline {4.6.1}Técnicas}{36}{subsection.4.6.1}%
+\contentsline {subsection}{\numberline {4.6.2}Instrumentos}{36}{subsection.4.6.2}%
+\contentsline {subsection}{\numberline {4.6.3}Validez y reproducibilidad}{37}{subsection.4.6.3}%
+\contentsline {section}{\numberline {4.7}Plan de tratamiento de datos}{38}{section.4.7}%
+\contentsline {subsection}{\numberline {4.7.1}Preparación y control de calidad}{38}{subsection.4.7.1}%
+\contentsline {subsection}{\numberline {4.7.2}Técnicas estadísticas}{38}{subsection.4.7.2}%
+\contentsline {subsection}{\numberline {4.7.3}Diseño estadístico para probar la hipótesis}{40}{subsection.4.7.3}%
+\contentsline {section}{\numberline {4.8}Consideraciones éticas y seguridad de la información}{41}{section.4.8}%
+\contentsline {chapter}{\numberline {5}Administración del proyecto}{42}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Cronograma de actividades de investigación}{42}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Presupuesto}{42}{section.5.2}%
+\contentsline {chapter}{Referencias}{43}{chapter*.16}%
+\contentsline {chapter}{Anexo 1. Metodología a desarrollar}{47}{section*.17}%
+\contentsline {chapter}{Anexo 2. Matriz de consistencia}{48}{section*.18}%
+\contentsline {chapter}{Anexo 3. Estándar de medición, norma ISO u otro instrumento de medición de la variable independiente}{49}{section*.19}%
+\contentsline {chapter}{Anexo 4. Encuesta, cuestionario u otro instrumento de medición de la variable dependiente}{50}{section*.20}%
