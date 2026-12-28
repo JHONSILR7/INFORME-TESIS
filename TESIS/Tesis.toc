@@ -11,7 +11,7 @@
 \contentsline {subsection}{\numberline {1.2.2}Problemas específicos}{3}{subsection.1.2.2}%
 \contentsline {section}{\numberline {1.3}Objetivos}{3}{section.1.3}%
 \contentsline {subsection}{\numberline {1.3.1}Objetivo general}{3}{subsection.1.3.1}%
-\contentsline {subsection}{\numberline {1.3.2}Objetivos específicos}{3}{subsection.1.3.2}%
+\contentsline {subsection}{\numberline {1.3.2}Objetivos específicos}{4}{subsection.1.3.2}%
 \contentsline {section}{\numberline {1.4}Justificación}{4}{section.1.4}%
 \contentsline {section}{\numberline {1.5}Delimitación}{5}{section.1.5}%
 \contentsline {chapter}{\numberline {2}Marco teórico}{7}{chapter.2}%
@@ -21,11 +21,11 @@
 \contentsline {subsection}{\numberline {2.1.3}Antecedentes regionales}{11}{subsection.2.1.3}%
 \contentsline {section}{\numberline {2.2}Bases teóricas}{13}{section.2.2}%
 \contentsline {subsection}{\numberline {2.2.1}Base teórica de la variable independiente}{13}{subsection.2.2.1}%
-\contentsline {subsubsection}{Sistema web}{13}{subsubsection*.1}%
-\contentsline {subsubsection}{Calidad del sistema web}{13}{subsubsection*.2}%
+\contentsline {subsubsection}{Sistema web integrado SILOG}{13}{subsubsection*.1}%
+\contentsline {subsubsection}{Calidad del sistema web}{14}{subsubsection*.2}%
 \contentsline {subsubsection}{Aporte del sistema web a la logística}{14}{subsubsection*.3}%
 \contentsline {subsection}{\numberline {2.2.2}Base teórica de la variable dependiente}{15}{subsection.2.2.2}%
-\contentsline {subsubsection}{Gestión de compras}{15}{subsubsection*.4}%
+\contentsline {subsubsection}{Gestión de compras}{16}{subsubsection*.4}%
 \contentsline {subsubsection}{Gestión de almacén}{16}{subsubsection*.5}%
 \contentsline {subsubsection}{Control de inventarios}{17}{subsubsection*.6}%
 \contentsline {subsubsection}{Distribución a sucursales}{18}{subsubsection*.7}%
@@ -37,27 +37,27 @@
 \contentsline {subsubsection}{Postman}{21}{subsubsection*.11}%
 \contentsline {subsubsection}{Visual Studio Code}{21}{subsubsection*.12}%
 \contentsline {subsubsection}{Servidor privado virtual en Hetzner}{21}{subsubsection*.13}%
-\contentsline {section}{\numberline {2.3}Marco conceptual}{21}{section.2.3}%
-\contentsline {chapter}{\numberline {3}Hipótesis de investigación y definición de variables}{23}{chapter.3}%
-\contentsline {section}{\numberline {3.1}Hipótesis general}{23}{section.3.1}%
-\contentsline {section}{\numberline {3.2}Hipótesis específicas}{23}{section.3.2}%
-\contentsline {section}{\numberline {3.3}Definición de variables}{23}{section.3.3}%
-\contentsline {section}{\numberline {3.4}Operacionalización de variables}{23}{section.3.4}%
-\contentsline {chapter}{\numberline {4}Metodología de la investigación}{24}{chapter.4}%
-\contentsline {section}{\numberline {4.1}Tipo y nivel de investigación}{24}{section.4.1}%
-\contentsline {section}{\numberline {4.2}Diseño de investigación}{24}{section.4.2}%
-\contentsline {section}{\numberline {4.3}Población}{24}{section.4.3}%
-\contentsline {section}{\numberline {4.4}Muestra}{24}{section.4.4}%
-\contentsline {section}{\numberline {4.5}Procedimiento de la investigación}{24}{section.4.5}%
-\contentsline {section}{\numberline {4.6}Técnicas e instrumentos de recolección de datos}{24}{section.4.6}%
-\contentsline {section}{\numberline {4.7}Plan de tratamiento de datos}{24}{section.4.7}%
-\contentsline {subsection}{\numberline {4.7.1}Técnicas estadísticas}{24}{subsection.4.7.1}%
-\contentsline {subsection}{\numberline {4.7.2}Diseño estadístico para probar la hipótesis}{24}{subsection.4.7.2}%
-\contentsline {chapter}{\numberline {5}Administración del proyecto}{25}{chapter.5}%
-\contentsline {section}{\numberline {5.1}Cronograma de actividades de investigación}{25}{section.5.1}%
-\contentsline {section}{\numberline {5.2}Presupuesto}{25}{section.5.2}%
-\contentsline {chapter}{Referencias}{26}{chapter*.14}%
-\contentsline {chapter}{Anexo 1. Metodología a desarrollar}{30}{section*.15}%
-\contentsline {chapter}{Anexo 2. Matriz de consistencia}{31}{section*.16}%
-\contentsline {chapter}{Anexo 3. Estándar de medición, norma ISO u otro instrumento de medición de la variable independiente}{32}{section*.17}%
-\contentsline {chapter}{Anexo 4. Encuesta, cuestionario u otro instrumento de medición de la variable dependiente}{33}{section*.18}%
+\contentsline {section}{\numberline {2.3}Marco conceptual}{22}{section.2.3}%
+\contentsline {chapter}{\numberline {3}Hipótesis de investigación y definición de variables}{24}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Hipótesis general}{24}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Hipótesis específicas}{24}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Definición de variables}{24}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Operacionalización de variables}{24}{section.3.4}%
+\contentsline {chapter}{\numberline {4}Metodología de la investigación}{25}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Tipo y nivel de investigación}{25}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Diseño de investigación}{25}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Población}{25}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Muestra}{25}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Procedimiento de la investigación}{25}{section.4.5}%
+\contentsline {section}{\numberline {4.6}Técnicas e instrumentos de recolección de datos}{25}{section.4.6}%
+\contentsline {section}{\numberline {4.7}Plan de tratamiento de datos}{25}{section.4.7}%
+\contentsline {subsection}{\numberline {4.7.1}Técnicas estadísticas}{25}{subsection.4.7.1}%
+\contentsline {subsection}{\numberline {4.7.2}Diseño estadístico para probar la hipótesis}{25}{subsection.4.7.2}%
+\contentsline {chapter}{\numberline {5}Administración del proyecto}{26}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Cronograma de actividades de investigación}{26}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Presupuesto}{26}{section.5.2}%
+\contentsline {chapter}{Referencias}{27}{chapter*.14}%
+\contentsline {chapter}{Anexo 1. Metodología a desarrollar}{31}{section*.15}%
+\contentsline {chapter}{Anexo 2. Matriz de consistencia}{32}{section*.16}%
+\contentsline {chapter}{Anexo 3. Estándar de medición, norma ISO u otro instrumento de medición de la variable independiente}{33}{section*.17}%
+\contentsline {chapter}{Anexo 4. Encuesta, cuestionario u otro instrumento de medición de la variable dependiente}{34}{section*.18}%

@@ -1,6 +1,6 @@
 ---
 name: referencias-tesis-apa
-description: Gestiona referencias bibliográficas publicadas desde 2023 para la tesis sobre sistemas ERP y gestión operativa. Úsala al buscar, verificar, depurar, citar o convertir fuentes a APA 7 y BibLaTeX, y al mantener la bibliografía del proyecto LaTeX.
+description: Gestiona referencias bibliográficas publicadas desde 2023 para la tesis sobre el sistema web integrado SILOG y la gestión logística. Úsala al buscar, verificar, depurar, citar o convertir fuentes a APA 7 y BibLaTeX, y al mantener la bibliografía del proyecto LaTeX.
 ---
 
 # Referencias bibliográficas de la tesis
