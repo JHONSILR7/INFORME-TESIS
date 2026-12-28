@@ -33,47 +33,63 @@ El sistema web integrado \silog{} mejora significativamente la gestión logísti
 
 La tabla~\ref{tab:operacion-silog} distingue la condición de uso del sistema de los resultados logísticos. Los indicadores y sus reglas de cálculo se proponen para los procesos descritos en el capítulo I. Cada dimensión de la gestión logística tendrá un indicador principal para contrastar su hipótesis y otro complementario para interpretar el cambio.
 
-\begin{table}[htbp]
+\begin{landscape}
+\begin{table}[H]
 \singlespacing
 \centering
 \caption{Operacionalización del sistema web integrado \textquotedbl{}SILOG\textquotedbl{} y de la gestión logística}
 \label{tab:operacion-silog}
+\medskip
 \small
-\setlength{\tabcolsep}{4pt}
-\renewcommand{\arraystretch}{1.35}
-\begin{tabular}{@{}>{\RaggedRight}p{0.18\linewidth}>{\RaggedRight}p{0.24\linewidth}>{\RaggedRight}p{0.34\linewidth}>{\RaggedRight\arraybackslash}p{0.17\linewidth}@{}}
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.25}
+\newcolumntype{L}[1]{>{\RaggedRight\arraybackslash}p{#1}}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}L{3cm}L{4.3cm}L{4.5cm}L{2.8cm}L{4.8cm}L{3.1cm}@{}}
 \hline
-\textbf{Dimensión} & \textbf{Indicador} & \textbf{Regla de cálculo o clasificación} & \textbf{Índice y escala} \\
+\textbf{Variables} & \textbf{Definición conceptual} & \textbf{Definición operacional} & \textbf{Dimensión} & \textbf{Indicadores} & \textbf{Escala} \\
 \hline
-\multicolumn{4}{@{}l}{\textit{Variable independiente: sistema web integrado \silog}} \\
-Implementación & Uso del sistema en la operación habitual & 0: proceso previo sin el sistema. 1: proceso con el sistema en producción. & 0 o 1; nominal dicotómica \\
+\textbf{Independiente}\par Sistema web integrado \silog
+& Aplicación web que conecta operaciones mediante registros compartidos. En logística permite vincular el control de existencias con la distribución \parencite{aguedoEtAl2024,villanuevaEtAl2025}.
+& Se verificará la integración de los módulos con la lista de cotejo del anexo 3 y el uso en producción mediante el acta de puesta en marcha y los registros de operaciones reales.
+& Implementación del sistema
+& \textbf{S1.} Integración funcional de los dos recorridos logísticos.\par\medskip \textbf{S2.} Uso efectivo del sistema en los cuatro procesos.
+& \textbf{S1 y S2.} Nominal dicotómica.\par\medskip 0 = no.\par 1 = sí. \\[5pt]
 \hline
-\multicolumn{4}{@{}l}{\textit{Variable dependiente: gestión logística}} \\
-Gestión de compras & C1. Órdenes con errores & $100 \times$ órdenes con uno o más errores / órdenes verificadas. & 0 a 100\,\%; razón \\
-& C2. Tiempo medio de emisión & Minutos acumulados desde el inicio de la elaboración hasta el envío al proveedor / órdenes cronometradas. & Minutos por orden; razón \\
-Gestión de almacén & A1. Tiempo medio de preparación & Minutos acumulados desde el inicio de la preparación hasta que el despacho queda listo / despachos cronometrados. & Minutos por despacho; razón \\
-& A2. Tasa de merma & $100 \times$ unidades perdidas por deterioro o vencimiento / unidades disponibles en el periodo. & 0 a 100\,\%; razón \\
-Control de inventarios & I1. Exactitud del inventario & $100 \times$ conteos que coinciden con el registro / conteos verificados. & 0 a 100\,\%; razón \\
-& I2. Tiempo medio de conteo & Minutos empleados en contar y registrar las cantidades / referencias contadas. & Minutos por referencia; razón \\
-Distribución a sucursales & D1. Pedidos entregados correctamente & $100 \times$ pedidos recibidos sin discrepancias / pedidos despachados con fecha límite hasta el corte. & 0 a 100\,\%; razón \\
-& D2. Pedidos con trazabilidad completa & $100 \times$ pedidos con todas las etapas documentadas / pedidos despachados con fecha límite hasta el corte. & 0 a 100\,\%; razón \\
+% Las cuatro filas de resultados ocupan doce líneas de texto como mínimo.
+\multirow[t]{11}{=}{\RaggedRight\textbf{Dependiente}\par Gestión logística}
+& \multirow[t]{11}{=}{\RaggedRight Coordinación del flujo de bienes y de la información asociada desde el abastecimiento hasta la entrega en el destino previsto \parencite{matwiejczuk2024}.}
+& \multirow[t]{11}{=}{\RaggedRight Se compararán los resultados de las cuatro dimensiones antes y después de implementar \silog{}. Se registrarán tiempos, cantidades y discrepancias mediante observación directa y revisión documental con las fichas del anexo 4.}
+& Gestión de compras & \textbf{C1.} Órdenes con errores.\par \textbf{C2.} Tiempo medio de emisión de una orden.
+& \textbf{C1.} Razón (\%).\par \textbf{C2.} Razón (min por orden). \\[5pt]
+\cline{4-6}
+& & & Gestión de almacén & \textbf{A1.} Tiempo medio de preparación de un despacho.\par \textbf{A2.} Tasa de merma.
+& \textbf{A1.} Razón (min por despacho).\par \textbf{A2.} Razón (\%). \\[5pt]
+\cline{4-6}
+& & & Control de inventarios & \textbf{I1.} Exactitud del inventario.\par \textbf{I2.} Tiempo medio de conteo por referencia.
+& \textbf{I1.} Razón (\%).\par \textbf{I2.} Razón (min por referencia). \\[5pt]
+\cline{4-6}
+& & & Distribución a sucursales & \textbf{D1.} Pedidos entregados correctamente.\par \textbf{D2.} Pedidos con trazabilidad completa.
+& \textbf{D1 y D2.} Razón (\%). \\[5pt]
 \hline
-\end{tabular}
-\par\smallskip\RaggedRight
-\textit{Nota.} Los indicadores principales son C1, A1, I1 y D1. Se espera una disminución en C1, C2, A1, A2 e I2 y un aumento en I1, D1 y D2. Los códigos 0 y 1 identifican condiciones de trabajo, no niveles de calidad del sistema.
+\end{tabular*}
+\par\medskip\RaggedRight
+\textit{Nota.} S1 y S2 verifican la intervención. En cada dimensión de la gestión logística, el primer indicador es principal y el segundo es complementario. Los porcentajes varían entre 0 y 100. Se espera que disminuyan C1, C2, A1, A2 e I2 y que aumenten I1, D1 y D2.
 \end{table}
+\end{landscape}
 
 \subsection{Criterios de registro y verificación}
 
-\textbf{Implementación.} La lista de cotejo del anexo 3 permitirá verificar dos recorridos: de la solicitud de compra a la recepción y actualización de existencias, y del pedido de una sucursal a la salida de almacén y confirmación de entrega. Se conservarán los identificadores de las operaciones de prueba, el resultado esperado, el observado y la fecha de conformidad. El acta de puesta en marcha y los registros de uso acreditarán la intervención. Las interrupciones posteriores se anotarán sin reclasificarlas como observaciones previas.
+\textbf{Implementación.} La lista de cotejo del anexo 3 permitirá verificar dos recorridos: de la solicitud de compra a la recepción y actualización de existencias, y del pedido de una sucursal a la salida de almacén y confirmación de entrega. Se conservarán los identificadores de las operaciones de prueba, el resultado esperado, el observado y la fecha de conformidad. S1 tomará el valor 1 si ambos recorridos se completan con los resultados previstos y 0 en caso contrario. S2 tomará el valor 1 si el acta de puesta en marcha y las operaciones reales confirman el uso en los cuatro procesos y 0 si se verifica que alguno aún no lo utiliza. La etapa posterior requerirá que ambos indicadores valgan 1 al inicio. Las interrupciones posteriores se anotarán sin reclasificarlas como observaciones previas.
 
-\textbf{Compras.} Se contrastará la primera orden enviada con la solicitud autorizada y las condiciones acordadas con el proveedor. Una discrepancia en producto, cantidad, unidad de medida o proveedor contará como error. Una orden con varios errores se contará una sola vez en C1. Se conservará la versión inicial aunque después se corrija.
+Para calcular cada porcentaje se dividirá el número de casos que cumplen el criterio entre el total de casos evaluables del mismo periodo y se multiplicará el resultado por 100.
 
-\textbf{Almacén.} Se anotará el número de líneas de cada despacho para comparar preparaciones de tamaño similar. La merma se calculará por producto y unidad de medida. Las unidades disponibles corresponderán al saldo inicial más las entradas del periodo. Se comprobarán las bajas mediante inspección y constancia de retiro, sin contar dos veces un producto vencido que también presente deterioro. Un aumento de anotaciones por sí solo no se interpretará como un aumento de pérdidas físicas.
+\textbf{Compras.} Se contrastará la primera orden enviada con la solicitud autorizada y las condiciones acordadas con el proveedor. Una discrepancia en producto, cantidad, unidad de medida o proveedor contará como error. Una orden con varios errores se contará una sola vez en C1. Se conservará la versión inicial aunque después se corrija. C1 será el porcentaje de órdenes verificadas con al menos un error. Para C2 se dividirá el total de minutos transcurridos desde el inicio de la elaboración de cada orden hasta su envío al proveedor entre el número de órdenes cronometradas.
 
-\textbf{Inventarios.} Cada referencia corresponderá a un producto en una ubicación y fecha de corte. Se comparará el conteo físico con el saldo registrado en ese instante, antes de realizar ajustes. Los recuentos de comprobación no se sumarán como nuevas referencias. Para evitar que los movimientos posteriores alteren el resultado, se conservará una copia del saldo al corte.
+\textbf{Almacén.} Se anotará el número de líneas de cada despacho para comparar preparaciones de tamaño similar. Para A1 se dividirá la suma de los minutos desde el inicio de cada preparación hasta que el despacho quede listo entre el número de despachos cronometrados. A2 será el porcentaje de unidades disponibles que se pierdan por deterioro o vencimiento. La merma se calculará por producto y unidad de medida. Las unidades disponibles corresponderán al saldo inicial más las entradas del periodo. Se comprobarán las bajas mediante inspección y constancia de retiro, sin contar dos veces un producto vencido que también presente deterioro. Un aumento de anotaciones por sí solo no se interpretará como un aumento de pérdidas físicas.
 
-\textbf{Distribución.} Se incluirán los pedidos despachados cuya fecha límite de entrega sea igual o anterior al corte. Para D1 deberán coincidir la sucursal, los productos y las cantidades en la primera entrega. Un pedido no recibido al vencer el plazo no contará como correcto. Para D2 se deberá poder vincular la solicitud de la sucursal con la preparación, el despacho y la recepción, con fechas y responsables. Una entrega equivocada puede estar completamente documentada, por lo que ambos resultados se registrarán por separado.
+\textbf{Inventarios.} Cada referencia corresponderá a un producto en una ubicación y fecha de corte. Se comparará el conteo físico con el saldo registrado en ese instante, antes de realizar ajustes. I1 será el porcentaje de referencias verificadas cuyo saldo coincida exactamente con el conteo físico. Para I2 se dividirán los minutos de conteo y registro entre el número de referencias contadas. Los recuentos de comprobación no se sumarán como nuevas referencias. Para evitar que los movimientos posteriores alteren el resultado, se conservará una copia del saldo al corte.
+
+\textbf{Distribución.} Se incluirán los pedidos despachados cuya fecha límite de entrega sea igual o anterior al corte. D1 y D2 se calcularán como porcentajes sobre ese mismo total de pedidos. Para que una entrega se considere correcta en D1 deberán coincidir la sucursal, los productos y las cantidades en la primera entrega. Un pedido no recibido al vencer el plazo no contará como correcto. Para que un pedido cuente como trazable en D2 se deberá poder vincular la solicitud de la sucursal con la preparación, el despacho y la recepción, con fechas y responsables. Una entrega equivocada puede estar completamente documentada, por lo que ambos resultados se registrarán por separado.
 
 \subsection{Interpretación de los cambios}
 
