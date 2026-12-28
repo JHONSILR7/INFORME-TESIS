@@ -1,9 +1,82 @@
 \chapter{Hipótesis de investigación y definición de variables}
 
+\newcommand{\silog}{\mbox{\textquotedbl{}SILOG\textquotedbl{}}}
+
 \section{Hipótesis general}
+
+El sistema web integrado \silog{} mejora significativamente la gestión logística de la empresa Fusión San Roque, Andahuaylas, 2027.
 
 \section{Hipótesis específicas}
 
+\begin{enumerate}
+  \item[\textbf{HE1.}] El sistema web integrado \silog{} mejora significativamente la gestión de compras de la empresa Fusión San Roque, Andahuaylas, 2027.
+  \item[\textbf{HE2.}] El sistema web integrado \silog{} mejora significativamente la gestión de almacén de la empresa Fusión San Roque, Andahuaylas, 2027.
+  \item[\textbf{HE3.}] El sistema web integrado \silog{} mejora significativamente el control de inventarios de la empresa Fusión San Roque, Andahuaylas, 2027.
+  \item[\textbf{HE4.}] El sistema web integrado \silog{} mejora significativamente la distribución a sucursales de la empresa Fusión San Roque, Andahuaylas, 2027.
+\end{enumerate}
+
 \section{Definición de variables}
 
+\subsection{Variable independiente: sistema web integrado \textquotedbl{}SILOG\textquotedbl{}}
+
+\textbf{Definición conceptual.} Un sistema web integrado es una aplicación accesible desde un navegador que permite a distintos usuarios registrar y consultar operaciones relacionadas sobre una base de datos común. Los trabajos de \textcite{aguedoEtAl2024} y \textcite{villanuevaEtAl2025} ilustran su aplicación al control de inventarios y a la distribución, respectivamente. En Fusión San Roque, la integración implica que la recepción de una compra actualice las existencias y que el despacho de un pedido pueda vincularse con su recepción en la sucursal.
+
+\textbf{Definición operacional.} La intervención consiste en poner en uso \silog{} en los cuatro procesos logísticos. Antes de la implementación se observará el trabajo habitual con cuadernos, hojas de cálculo y mensajes. La etapa posterior comenzará cuando se haya verificado el funcionamiento integrado de los módulos y se haya documentado el inicio de su uso en las operaciones reales. Las pruebas, la capacitación y la migración de datos se identificarán como actividades de transición y se excluirán de ambas mediciones.
+
+\subsection{Variable dependiente: gestión logística}
+
+\textbf{Definición conceptual.} La gestión logística comprende las decisiones y actividades que coordinan el flujo de bienes y de información desde el abastecimiento hasta la entrega en el destino previsto \parencite{matwiejczuk2024}. En Fusión San Roque se estudiarán cuatro dimensiones: gestión de compras, gestión de almacén, control de inventarios y distribución a sucursales. El almacén se evaluará por la preparación y conservación de los productos, mientras que el control de inventarios se evaluará por la correspondencia entre las cantidades físicas y las registradas y por el tiempo que exige verificarlas.
+
+\textbf{Definición operacional.} Se observarán las órdenes de compra, los despachos, las existencias por producto y los pedidos de las sucursales antes y después de la implementación. Se emplearán fichas de observación y de revisión documental con los mismos criterios en ambas etapas. Por ejemplo, para evaluar una entrega se cotejará el pedido original con lo recibido físicamente en la sucursal, sin asumir que la emisión de una guía acredita la entrega correcta.
+
 \section{Operacionalización de variables}
+
+La tabla~\ref{tab:operacion-silog} distingue la condición de uso del sistema de los resultados logísticos. Los indicadores y sus reglas de cálculo se proponen para los procesos descritos en el capítulo I. Cada dimensión de la gestión logística tendrá un indicador principal para contrastar su hipótesis y otro complementario para interpretar el cambio.
+
+\begin{table}[htbp]
+\singlespacing
+\centering
+\caption{Operacionalización del sistema web integrado \textquotedbl{}SILOG\textquotedbl{} y de la gestión logística}
+\label{tab:operacion-silog}
+\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.35}
+\begin{tabular}{@{}>{\RaggedRight}p{0.18\linewidth}>{\RaggedRight}p{0.24\linewidth}>{\RaggedRight}p{0.34\linewidth}>{\RaggedRight\arraybackslash}p{0.17\linewidth}@{}}
+\hline
+\textbf{Dimensión} & \textbf{Indicador} & \textbf{Regla de cálculo o clasificación} & \textbf{Índice y escala} \\
+\hline
+\multicolumn{4}{@{}l}{\textit{Variable independiente: sistema web integrado \silog}} \\
+Implementación & Uso del sistema en la operación habitual & 0: proceso previo sin el sistema. 1: proceso con el sistema en producción. & 0 o 1; nominal dicotómica \\
+\hline
+\multicolumn{4}{@{}l}{\textit{Variable dependiente: gestión logística}} \\
+Gestión de compras & C1. Órdenes con errores & $100 \times$ órdenes con uno o más errores / órdenes verificadas. & 0 a 100\,\%; razón \\
+& C2. Tiempo medio de emisión & Minutos acumulados desde el inicio de la elaboración hasta el envío al proveedor / órdenes cronometradas. & Minutos por orden; razón \\
+Gestión de almacén & A1. Tiempo medio de preparación & Minutos acumulados desde el inicio de la preparación hasta que el despacho queda listo / despachos cronometrados. & Minutos por despacho; razón \\
+& A2. Tasa de merma & $100 \times$ unidades perdidas por deterioro o vencimiento / unidades disponibles en el periodo. & 0 a 100\,\%; razón \\
+Control de inventarios & I1. Exactitud del inventario & $100 \times$ conteos que coinciden con el registro / conteos verificados. & 0 a 100\,\%; razón \\
+& I2. Tiempo medio de conteo & Minutos empleados en contar y registrar las cantidades / referencias contadas. & Minutos por referencia; razón \\
+Distribución a sucursales & D1. Pedidos entregados correctamente & $100 \times$ pedidos recibidos sin discrepancias / pedidos despachados con fecha límite hasta el corte. & 0 a 100\,\%; razón \\
+& D2. Pedidos con trazabilidad completa & $100 \times$ pedidos con todas las etapas documentadas / pedidos despachados con fecha límite hasta el corte. & 0 a 100\,\%; razón \\
+\hline
+\end{tabular}
+\par\smallskip\RaggedRight
+\textit{Nota.} Los indicadores principales son C1, A1, I1 y D1. Se espera una disminución en C1, C2, A1, A2 e I2 y un aumento en I1, D1 y D2. Los códigos 0 y 1 identifican condiciones de trabajo, no niveles de calidad del sistema.
+\end{table}
+
+\subsection{Criterios de registro y verificación}
+
+\textbf{Implementación.} La lista de cotejo del anexo 3 permitirá verificar dos recorridos: de la solicitud de compra a la recepción y actualización de existencias, y del pedido de una sucursal a la salida de almacén y confirmación de entrega. Se conservarán los identificadores de las operaciones de prueba, el resultado esperado, el observado y la fecha de conformidad. El acta de puesta en marcha y los registros de uso acreditarán la intervención. Las interrupciones posteriores se anotarán sin reclasificarlas como observaciones previas.
+
+\textbf{Compras.} Se contrastará la primera orden enviada con la solicitud autorizada y las condiciones acordadas con el proveedor. Una discrepancia en producto, cantidad, unidad de medida o proveedor contará como error. Una orden con varios errores se contará una sola vez en C1. Se conservará la versión inicial aunque después se corrija.
+
+\textbf{Almacén.} Se anotará el número de líneas de cada despacho para comparar preparaciones de tamaño similar. La merma se calculará por producto y unidad de medida. Las unidades disponibles corresponderán al saldo inicial más las entradas del periodo. Se comprobarán las bajas mediante inspección y constancia de retiro, sin contar dos veces un producto vencido que también presente deterioro. Un aumento de anotaciones por sí solo no se interpretará como un aumento de pérdidas físicas.
+
+\textbf{Inventarios.} Cada referencia corresponderá a un producto en una ubicación y fecha de corte. Se comparará el conteo físico con el saldo registrado en ese instante, antes de realizar ajustes. Los recuentos de comprobación no se sumarán como nuevas referencias. Para evitar que los movimientos posteriores alteren el resultado, se conservará una copia del saldo al corte.
+
+\textbf{Distribución.} Se incluirán los pedidos despachados cuya fecha límite de entrega sea igual o anterior al corte. Para D1 deberán coincidir la sucursal, los productos y las cantidades en la primera entrega. Un pedido no recibido al vencer el plazo no contará como correcto. Para D2 se deberá poder vincular la solicitud de la sucursal con la preparación, el despacho y la recepción, con fechas y responsables. Una entrega equivocada puede estar completamente documentada, por lo que ambos resultados se registrarán por separado.
+
+\subsection{Interpretación de los cambios}
+
+Las fichas del anexo 4 conservarán los datos originales de cada periodo. Las diferencias se expresarán como valor posterior menos valor previo, en minutos para los tiempos y en puntos porcentuales para las proporciones. Si el denominador es cero, el indicador se informará como no calculable. Se reportarán por separado las observaciones sin información suficiente y las causas de exclusión.
+
+Para respaldar la hipótesis general se exigirá que los cuatro indicadores principales presenten mejoras estadísticamente significativas en el sentido previsto, conforme al procedimiento del capítulo IV. Si solo mejoran algunas dimensiones, se informará cuáles cambiaron, sin extender la conclusión al conjunto de la gestión logística. Los indicadores complementarios permitirán identificar posibles efectos adversos y no sustituirán a los principales.
