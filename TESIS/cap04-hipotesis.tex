@@ -81,17 +81,18 @@ Las dimensiones de la variable dependiente (VD) proceden de la literatura sobre 
 & \textbf{A1. Tiempo medio de preparación:} \(\sum t_i/n\).\par \textbf{A2. Líneas preparadas correctamente:} \(L_c/L_e \times 100\).
 & Razón.\par A1: min/despacho.\par A2: \%. \\
 & & & \textbf{Control de inventarios}\par \parencite{aguedoEtAl2024,yoraeniEtAl2025}
-& \textbf{I1. Exactitud de registros:} \(R_c/R_v \times 100\).\par \textbf{I2. Tiempo medio de verificación:} \(\sum t_i/R_v\).
+& \textbf{I1. Exactitud de registros:} \(R_c/R_v \times 100\).\par \textbf{I2. Tiempo medio de verificación:} \(\sum t_i/n_t\).
 & Razón.\par I1: \%.\par I2: min/referencia. \\
 & & & \textbf{Distribución a sucursales}\par \parencite{matwiejczuk2024,tang2023}
 & \textbf{D1. Pedidos entregados a tiempo y completos:} \(D_c/D_e \times 100\).\par \textbf{D2. Pedidos con trazabilidad completa:} \(D_t/D_e \times 100\).
 & Razón.\par D1 y D2: \%. \\
 \end{longtable}
-\notaAPA{\(F_i\): funciones implementadas; \(F_r\): funciones requeridas; \(P_a\): pruebas aprobadas; \(P_e\): pruebas evaluables; \(S_o\): solicitudes dentro del tiempo objetivo; \(S_v\): solicitudes válidas; \(O_s\): operaciones sin fallo; \(O_e\): operaciones evaluadas; \(T_p\): tiempo de servicio programado; \(T_i\): tiempo de indisponibilidad; \(S_c\): casos de permiso correctos; \(S_e\): casos de permiso evaluados; \(E_c\): eventos con registro completo; \(E_e\): eventos auditables evaluados; \(C_c\): órdenes correctas; \(C_e\): órdenes evaluadas; \(L_c\): líneas correctas; \(L_e\): líneas evaluadas; \(R_c\): referencias coincidentes; \(R_v\): referencias verificadas; \(D_c\): pedidos completos y a tiempo; \(D_t\): pedidos trazables; \(D_e\): pedidos evaluados; \(t_i\): tiempo de la operación o referencia \(i\); \(n\): número de operaciones. Un valor mayor en los porcentajes representa un mejor resultado. Elaboración propia; los indicadores de la variable independiente se adaptan de \textcite{isoIec25023_2016}, y las dimensiones de la variable dependiente se sustentan en las fuentes citadas en la tabla.}
+\notaAPA{\(F_i\): funciones implementadas; \(F_r\): funciones requeridas; \(P_a\): pruebas aprobadas; \(P_e\): pruebas evaluables; \(S_o\): solicitudes dentro del tiempo objetivo; \(S_v\): solicitudes válidas; \(O_s\): operaciones sin fallo; \(O_e\): operaciones evaluadas; \(T_p\): tiempo de servicio programado; \(T_i\): tiempo de indisponibilidad; \(S_c\): casos de permiso correctos; \(S_e\): casos de permiso evaluados; \(E_c\): eventos con registro completo; \(E_e\): eventos auditables evaluados; \(C_c\): órdenes correctas; \(C_e\): órdenes evaluadas; \(L_c\): líneas correctas; \(L_e\): líneas evaluadas; \(R_c\): referencias coincidentes; \(R_v\): referencias verificadas; \(n_t\): referencias con tiempo calculable; \(D_c\): pedidos completos y a tiempo; \(D_t\): pedidos trazables; \(D_e\): pedidos evaluados; \(t_i\): tiempo de la operación o referencia \(i\); \(n\): número de operaciones. Un valor mayor en los porcentajes representa un mejor resultado. Elaboración propia; los indicadores de la variable independiente se adaptan de \textcite{isoIec25023_2016}, y las dimensiones de la variable dependiente se sustentan en las fuentes citadas en la tabla.}
 \endgroup
 \end{landscape}
 
 \subsection{Criterios de registro y verificación}
+\label{sec:criterios-fichas}
 
 \subsubsection{Variable independiente}
 
@@ -109,7 +110,7 @@ Las dimensiones de la variable dependiente (VD) proceden de la literatura sobre 
 
 \textbf{Gestión de almacén.} A1 medirá desde la liberación del pedido para preparación hasta que el despacho quede listo. Se registrará el número de líneas para comparar despachos de complejidad semejante. A2 se calculará por línea: producto, cantidad, unidad y, cuando corresponda, lote o vencimiento deberán coincidir con el pedido. Así se evita atribuir al sistema una merma que también puede depender de conservación, demanda o manipulación.
 
-\textbf{Control de inventarios.} Cada referencia corresponderá a un producto, ubicación, unidad de medida y fecha de corte. I1 comparará el saldo congelado con el conteo físico antes de cualquier ajuste. Para unidades discretas se exigirá igualdad; para productos pesados o fraccionados se fijará previamente una tolerancia acorde con el instrumento de medición. I2 dividirá el tiempo de conteo y registro entre las referencias verificadas; los recuentos de comprobación no se sumarán como referencias nuevas.
+\textbf{Control de inventarios.} Cada referencia corresponderá a un producto, ubicación, unidad de medida y fecha de corte. I1 comparará el saldo congelado con el conteo físico antes de cualquier ajuste. Para unidades discretas se exigirá igualdad; para productos pesados o fraccionados se fijará previamente una tolerancia acorde con el instrumento de medición. I2 dividirá el tiempo de conteo y registro entre las referencias verificadas con tiempo calculable; los recuentos de comprobación no se sumarán como referencias nuevas.
 
 \textbf{Distribución a sucursales.} D1 exigirá simultáneamente entrega dentro del plazo, destino correcto y coincidencia de productos y cantidades en la primera entrega. D2 exigirá vínculos verificables entre solicitud, preparación, despacho, entrega y recepción, con fechas y responsables. Ambos indicadores se calcularán sobre pedidos cuya fecha comprometida haya vencido al corte. Un pedido puede ser trazable y, a la vez, incorrecto; por eso se registrarán por separado.
 

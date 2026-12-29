@@ -1,0 +1,22 @@
+% Encabezados y cuadrículas de las fichas: presentación equivalente a los anexos del informe.
+\newcolumntype{Q}{>{\RaggedRight\arraybackslash}X}
+\newcolumntype{J}[1]{>{\raggedleft\arraybackslash}p{#1}}
+
+\newcommand{\tituloFicha}[2]{%
+  \par\noindent{\raggedright\normalsize\bfseries Ficha #1.\enspace #2\par}\vspace{3pt}}
+\newcommand{\campoFicha}[2]{\textbf{#1:}\enspace\rule{#2}{0.4pt}}
+\newcommand{\contextoFichaVI}{%
+  \noindent{\footnotesize Sistema: SILOG\qquad
+    \campoFicha{Versión}{3cm}\qquad
+    \campoFicha{Fecha}{2.8cm}}\par\vspace{5pt}}
+\newcommand{\contextoFichaVD}{%
+  \noindent{\footnotesize Etapa: [\ ] Piloto\quad [\ ] Antes\quad [\ ] Después
+    \qquad\campoFicha{Sede}{2.7cm}\quad
+    \campoFicha{Fecha}{2.3cm}}\par\vspace{5pt}}
+\newcommand{\bloqueFicha}[1]{%
+  \par\medskip\noindent{\small\bfseries #1}\par\vspace{3pt}}
+
+\newcommand{\filaCuatro}[1]{\rule{0pt}{0.52cm}#1 & & & \\ \hline}
+\newcommand{\filaCinco}[1]{\rule{0pt}{0.52cm}#1 & & & & \\ \hline}
+\newcommand{\filaSeis}[1]{\rule{0pt}{0.52cm}#1 & & & & & \\ \hline}
+\newcommand{\filaSiete}[1]{\rule{0pt}{0.52cm}#1 & & & & & & \\ \hline}
