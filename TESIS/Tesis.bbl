@@ -456,8 +456,8 @@
       \field{labeldatesource}{}
       \field{labelnamesource}{shortauthor}
       \field{labeltitlesource}{title}
-      \field{number}{ISO/IEC 25023:2016}
-      \field{title}{Systems and software engineering --- Systems and software Quality Requirements and Evaluation ({SQuaRE}) --- Measurement of system and software product quality}
+      \field{number}{25023:2016}
+      \field{title}{Systems and software engineering --- Systems and software quality requirements and evaluation ({SQuaRE}) --- Measurement of system and software product quality}
       \field{usera}{International Organization for Standardization, \& International Electrotechnical Commission.}
       \field{year}{2016}
       \field{dateera}{ce}
@@ -504,9 +504,8 @@
       \field{labeldatesource}{}
       \field{labelnamesource}{shortauthor}
       \field{labeltitlesource}{title}
-      \field{edition}{2}
-      \field{number}{ISO/IEC 25010:2023}
-      \field{title}{Systems and software engineering --- Systems and software Quality Requirements and Evaluation ({SQuaRE}) --- Product quality model}
+      \field{number}{25010:2023}
+      \field{title}{Systems and software engineering --- Systems and software quality requirements and evaluation ({SQuaRE}) --- Product quality model}
       \field{usera}{International Organization for Standardization, \& International Electrotechnical Commission.}
       \field{year}{2023}
       \field{dateera}{ce}

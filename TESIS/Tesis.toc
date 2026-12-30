@@ -9,8 +9,8 @@
 \contentsline {section}{\numberline {1.2}Formulación del problema}{3}{section.1.2}%
 \contentsline {subsection}{\numberline {1.2.1}Problema general}{3}{subsection.1.2.1}%
 \contentsline {subsection}{\numberline {1.2.2}Problemas específicos}{3}{subsection.1.2.2}%
-\contentsline {section}{\numberline {1.3}Objetivos}{3}{section.1.3}%
-\contentsline {subsection}{\numberline {1.3.1}Objetivo general}{3}{subsection.1.3.1}%
+\contentsline {section}{\numberline {1.3}Objetivos}{4}{section.1.3}%
+\contentsline {subsection}{\numberline {1.3.1}Objetivo general}{4}{subsection.1.3.1}%
 \contentsline {subsection}{\numberline {1.3.2}Objetivos específicos}{4}{subsection.1.3.2}%
 \contentsline {section}{\numberline {1.4}Justificación}{4}{section.1.4}%
 \contentsline {section}{\numberline {1.5}Delimitación}{5}{section.1.5}%
@@ -22,53 +22,55 @@
 \contentsline {section}{\numberline {2.2}Bases teóricas}{13}{section.2.2}%
 \contentsline {subsection}{\numberline {2.2.1}Base teórica de la variable independiente}{13}{subsection.2.2.1}%
 \contentsline {subsubsection}{Sistema web integrado SILOG}{13}{subsubsection*.1}%
-\contentsline {subsubsection}{Calidad del sistema web}{14}{subsubsection*.2}%
-\contentsline {subsubsection}{Aporte del sistema web a la logística}{14}{subsubsection*.3}%
-\contentsline {subsection}{\numberline {2.2.2}Base teórica de la variable dependiente}{15}{subsection.2.2.2}%
-\contentsline {subsubsection}{Gestión de compras}{16}{subsubsection*.4}%
-\contentsline {subsubsection}{Gestión de almacén}{16}{subsubsection*.5}%
-\contentsline {subsubsection}{Control de inventarios}{17}{subsubsection*.6}%
-\contentsline {subsubsection}{Distribución a sucursales}{18}{subsubsection*.7}%
-\contentsline {subsection}{\numberline {2.2.3}Metodología RUP}{19}{subsection.2.2.3}%
-\contentsline {subsection}{\numberline {2.2.4}Tecnologías y herramientas de desarrollo}{20}{subsection.2.2.4}%
-\contentsline {subsubsection}{Go}{20}{subsubsection*.8}%
-\contentsline {subsubsection}{Next.js}{20}{subsubsection*.9}%
-\contentsline {subsubsection}{PostgreSQL}{21}{subsubsection*.10}%
-\contentsline {subsubsection}{Postman}{21}{subsubsection*.11}%
-\contentsline {subsubsection}{Visual Studio Code}{21}{subsubsection*.12}%
-\contentsline {subsubsection}{Servidor privado virtual en Hetzner}{21}{subsubsection*.13}%
-\contentsline {section}{\numberline {2.3}Marco conceptual}{22}{section.2.3}%
-\contentsline {chapter}{\numberline {3}Hipótesis de investigación y definición de variables}{24}{chapter.3}%
-\contentsline {section}{\numberline {3.1}Hipótesis general}{24}{section.3.1}%
-\contentsline {section}{\numberline {3.2}Hipótesis específicas}{24}{section.3.2}%
-\contentsline {section}{\numberline {3.3}Definición de variables}{24}{section.3.3}%
-\contentsline {subsection}{\numberline {3.3.1}Variable independiente: sistema web integrado \textquotedbl {}SILOG\textquotedbl {}}{24}{subsection.3.3.1}%
-\contentsline {subsection}{\numberline {3.3.2}Variable dependiente: gestión logística}{25}{subsection.3.3.2}%
-\contentsline {section}{\numberline {3.4}Operacionalización de variables}{25}{section.3.4}%
-\contentsline {subsection}{\numberline {3.4.1}Criterios de registro y verificación}{29}{subsection.3.4.1}%
-\contentsline {subsubsection}{Variable independiente}{29}{subsubsection*.14}%
-\contentsline {subsubsection}{Variable dependiente}{30}{subsubsection*.15}%
-\contentsline {subsection}{\numberline {3.4.2}Interpretación de los cambios}{30}{subsection.3.4.2}%
-\contentsline {chapter}{\numberline {4}Metodología de la investigación}{32}{chapter.4}%
-\contentsline {section}{\numberline {4.1}Enfoque, tipo y nivel de investigación}{32}{section.4.1}%
-\contentsline {section}{\numberline {4.2}Diseño de investigación}{32}{section.4.2}%
-\contentsline {section}{\numberline {4.3}Población}{33}{section.4.3}%
-\contentsline {section}{\numberline {4.4}Muestra y muestreo}{34}{section.4.4}%
-\contentsline {section}{\numberline {4.5}Procedimiento de la investigación}{35}{section.4.5}%
-\contentsline {section}{\numberline {4.6}Técnicas e instrumentos de recolección de datos}{36}{section.4.6}%
-\contentsline {subsection}{\numberline {4.6.1}Técnicas}{36}{subsection.4.6.1}%
-\contentsline {subsection}{\numberline {4.6.2}Instrumentos}{36}{subsection.4.6.2}%
-\contentsline {subsection}{\numberline {4.6.3}Validez y reproducibilidad}{37}{subsection.4.6.3}%
-\contentsline {section}{\numberline {4.7}Plan de tratamiento de datos}{38}{section.4.7}%
-\contentsline {subsection}{\numberline {4.7.1}Preparación y control de calidad}{38}{subsection.4.7.1}%
-\contentsline {subsection}{\numberline {4.7.2}Técnicas estadísticas}{38}{subsection.4.7.2}%
-\contentsline {subsection}{\numberline {4.7.3}Diseño estadístico para probar la hipótesis}{40}{subsection.4.7.3}%
-\contentsline {section}{\numberline {4.8}Consideraciones éticas y seguridad de la información}{41}{section.4.8}%
-\contentsline {chapter}{\numberline {5}Administración del proyecto}{42}{chapter.5}%
-\contentsline {section}{\numberline {5.1}Cronograma de actividades de investigación}{42}{section.5.1}%
-\contentsline {section}{\numberline {5.2}Presupuesto}{42}{section.5.2}%
-\contentsline {chapter}{Referencias}{43}{chapter*.16}%
-\contentsline {chapter}{Anexo 1. Metodología a desarrollar}{47}{section*.17}%
-\contentsline {chapter}{Anexo 2. Matriz de consistencia}{48}{section*.18}%
-\contentsline {chapter}{Anexo 3. Estándar de medición, norma ISO u otro instrumento de medición de la variable independiente}{49}{section*.19}%
-\contentsline {chapter}{Anexo 4. Encuesta, cuestionario u otro instrumento de medición de la variable dependiente}{50}{section*.20}%
+\contentsline {subsubsection}{Calidad del sistema web}{14}{subsubsection*.3}%
+\contentsline {subsubsection}{Aporte del sistema web a la logística}{15}{subsubsection*.4}%
+\contentsline {subsection}{\numberline {2.2.2}Base teórica de la variable dependiente}{16}{subsection.2.2.2}%
+\contentsline {subsubsection}{Gestión de compras}{16}{subsubsection*.5}%
+\contentsline {subsubsection}{Gestión de almacén}{17}{subsubsection*.6}%
+\contentsline {subsubsection}{Control de inventarios}{18}{subsubsection*.7}%
+\contentsline {subsubsection}{Distribución a sucursales}{19}{subsubsection*.8}%
+\contentsline {subsection}{\numberline {2.2.3}Metodología RUP}{20}{subsection.2.2.3}%
+\contentsline {subsection}{\numberline {2.2.4}Tecnologías y herramientas de desarrollo}{21}{subsection.2.2.4}%
+\contentsline {subsubsection}{Go}{21}{subsubsection*.10}%
+\contentsline {subsubsection}{Next.js}{22}{subsubsection*.11}%
+\contentsline {subsubsection}{PostgreSQL}{22}{subsubsection*.12}%
+\contentsline {subsubsection}{Postman}{22}{subsubsection*.13}%
+\contentsline {subsubsection}{Visual Studio Code}{22}{subsubsection*.14}%
+\contentsline {subsubsection}{Servidor privado virtual en Hetzner}{22}{subsubsection*.15}%
+\contentsline {section}{\numberline {2.3}Marco conceptual}{23}{section.2.3}%
+\contentsline {chapter}{\numberline {3}Hipótesis de investigación y definición de variables}{25}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Hipótesis general}{25}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Hipótesis específicas}{25}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Definición de variables}{25}{section.3.3}%
+\contentsline {subsection}{\numberline {3.3.1}Variable independiente: sistema web integrado \textquotedbl {}SILOG\textquotedbl {}}{25}{subsection.3.3.1}%
+\contentsline {subsubsection}{Definición operacional por dimensión}{26}{subsubsection*.16}%
+\contentsline {subsection}{\numberline {3.3.2}Variable dependiente: gestión logística}{27}{subsection.3.3.2}%
+\contentsline {subsubsection}{Definición operacional por dimensión}{28}{subsubsection*.17}%
+\contentsline {section}{\numberline {3.4}Operacionalización de variables}{29}{section.3.4}%
+\contentsline {subsection}{\numberline {3.4.1}Criterios de registro y verificación}{31}{subsection.3.4.1}%
+\contentsline {subsubsection}{Variable independiente}{31}{subsubsection*.18}%
+\contentsline {subsubsection}{Variable dependiente}{32}{subsubsection*.19}%
+\contentsline {subsection}{\numberline {3.4.2}Interpretación de los cambios}{33}{subsection.3.4.2}%
+\contentsline {chapter}{\numberline {4}Metodología de la investigación}{35}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Enfoque, tipo y nivel de investigación}{35}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Diseño de investigación}{35}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Objeto de estudio y unidad de análisis}{36}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Población}{37}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Muestra y muestreo}{38}{section.4.5}%
+\contentsline {section}{\numberline {4.6}Procedimiento de la investigación}{39}{section.4.6}%
+\contentsline {section}{\numberline {4.7}Técnicas e instrumentos de recolección de datos}{40}{section.4.7}%
+\contentsline {subsection}{\numberline {4.7.1}Técnicas}{40}{subsection.4.7.1}%
+\contentsline {subsection}{\numberline {4.7.2}Instrumentos}{41}{subsection.4.7.2}%
+\contentsline {subsection}{\numberline {4.7.3}Validez y reproducibilidad}{43}{subsection.4.7.3}%
+\contentsline {section}{\numberline {4.8}Plan de tratamiento de datos}{43}{section.4.8}%
+\contentsline {subsection}{\numberline {4.8.1}Preparación y control de calidad}{43}{subsection.4.8.1}%
+\contentsline {subsection}{\numberline {4.8.2}Técnicas estadísticas}{44}{subsection.4.8.2}%
+\contentsline {subsection}{\numberline {4.8.3}Diseño estadístico para probar la hipótesis}{46}{subsection.4.8.3}%
+\contentsline {section}{\numberline {4.9}Consideraciones éticas y seguridad de la información}{47}{section.4.9}%
+\contentsline {chapter}{\numberline {5}Administración del proyecto}{48}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Cronograma de actividades de investigación}{48}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Presupuesto}{50}{section.5.2}%
+\contentsline {chapter}{Referencias}{51}{chapter*.24}%
+\contentsline {chapter}{Anexo 1. Matriz de consistencia}{55}{section*.25}%
+\contentsline {chapter}{Anexo 2. Instrumentos de medición de la variable independiente}{57}{section*.26}%
+\contentsline {chapter}{Anexo 3. Fichas de observación de la variable dependiente}{61}{section*.27}%

@@ -1,0 +1,61 @@
+﻿\begin{landscape}
+\begingroup
+\singlespacing
+\fontsize{9}{10.8}\selectfont
+\setlength{\tabcolsep}{2.5pt}
+\renewcommand{\arraystretch}{1.05}
+\begin{longtable}{@{}L{2.0cm} L{4.2cm} L{4.4cm} L{3.2cm} L{7.0cm} L{2.6cm}@{}}
+\caption{Matriz de operacionalización del sistema web integrado \textquotedbl{}SILOG\textquotedbl{} y la gestión logística}\label{tab:operacion-silog}\\
+\toprule
+\textbf{Variable} & \textbf{Definición conceptual} & \textbf{Definición operacional} & \textbf{Dimensión} & \textbf{Indicadores y regla de cálculo} & \textbf{Escala} \\
+\midrule
+\endfirsthead
+\multicolumn{6}{@{}l}{\textbf{Tabla \thetable\ (continuación)}}\\
+\toprule
+\textbf{Variable} & \textbf{Definición conceptual} & \textbf{Definición operacional} & \textbf{Dimensión} & \textbf{Indicadores y regla de cálculo} & \textbf{Escala} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+
+\multirow[c]{4}[20]{=}{\raggedright \textbf{VI:} Sistema web integrado SILOG}
+& \multirow[c]{4}[20]{=}{\raggedright Aplicación web que integra módulos con datos comunes para registrar y consultar operaciones logísticas; su calidad es el grado en que satisface necesidades explícitas e implícitas bajo condiciones determinadas \parencite{villanuevaEtAl2025,isoIec25010_2023}.}
+& \multirow[c]{4}[20]{=}{\raggedright Versión identificada evaluada con pruebas funcionales, de desempeño, monitoreo y seguridad; indicadores adaptados de las medidas de calidad \parencite{isoIec25010_2023,isoIec25023_2016}.}
+& Idoneidad funcional \parencite{isoIec25010_2023}
+& F1. Funciones requeridas implementadas: \(F_i/F_r \times 100\).\par F2. Pruebas funcionales aprobadas: \(P_a/P_e \times 100\).
+& Razón.\par \%.\\
+\addlinespace[5pt]
+& & & Eficiencia de desempeño \parencite{isoIec25010_2023}
+& E1. Percentil 95 de respuestas medibles: \(P_{95}(t_i)\).\par E2. Respuestas dentro del objetivo: \(S_o/S_v \times 100\).
+& Razón.\par ms; \%.\\
+\addlinespace[5pt]
+& & & Fiabilidad \parencite{isoIec25010_2023}
+& R1. Operaciones sin fallo: \(O_s/O_e \times 100\).\par R2. Disponibilidad: \((T_p-T_i)/T_p \times 100\).
+& Razón.\par \%.\\
+\addlinespace[5pt]
+& & & Seguridad de la información \parencite{isoIec25010_2023}
+& S1. Permisos correctos: \(S_c/S_e \times 100\).\par S2. Eventos esperados con registro completo: \(E_c/E_e \times 100\).
+& Razón.\par \%.\\
+\midrule
+\multirow[c]{4}[20]{=}{\raggedright \textbf{VD:} Gestión logística}
+& \multirow[c]{4}[20]{=}{\raggedright Decisiones y actividades que coordinan el flujo de bienes e información desde el abastecimiento hasta la entrega en el destino previsto \parencite{jodlbauerEtAl2023,matwiejczuk2024}.}
+& \multirow[c]{4}[20]{=}{\raggedright Comparación pretest--postest de órdenes, despachos, referencias y pedidos de sucursal con las mismas fichas, unidades y criterios, como en estudios previos de sistemas web logísticos \parencite{aguedoEtAl2024,mejia2025,yoraeniEtAl2025}.}
+& Gestión de compras \parencite{karttunenEtAl2023,mejia2025}
+& C1. Primeras órdenes correctas: \(C_c/C_e \times 100\).\par C2. Tiempo mediano de elaboración y envío: \(\operatorname{Med}(t_i)\).
+& Razón.\par \%; min/orden.\\
+\addlinespace[5pt]
+& & & Gestión de almacén \parencite{tikwayoMathaba2023,rahmanKirby2024}
+& A1. Tiempo mediano de preparación: \(\operatorname{Med}(t_i)\).\par A2. Despachos sin errores: \(A_c/A_e \times 100\).
+& Razón.\par min/despacho; \%.\\
+\addlinespace[5pt]
+& & & Control de inventarios \parencite{aguedoEtAl2024,yoraeniEtAl2025}
+& I1. Referencias coincidentes: \(R_c/R_v \times 100\).\par I2. Tiempo mediano de verificación: \(\operatorname{Med}(t_i)\).
+& Razón.\par \%; min/referencia.\\
+\addlinespace[5pt]
+& & & Distribución a sucursales \parencite{matwiejczuk2024,tang2023}
+& D1. Pedidos oportunos, completos y al destino correcto: \(D_c/D_e \times 100\).\par D2. Pedidos trazables: \(D_t/D_e \times 100\).
+& Razón.\par \%.\\
+\end{longtable}
+\notaAPA{Numerador/denominador: \(F_i/F_r\) implementadas/requeridas; \(P_a/P_e\) aprobadas/evaluables; \(S_o/S_v\) oportunas/solicitudes válidas (con fallos); \(O_s/O_e\) sin fallo/evaluadas; \(S_c/S_e\) permisos correctos/evaluados; \(E_c/E_e\) eventos completos/esperados; \(C_c/C_e\) órdenes correctas/evaluadas; \(A_c/A_e\) despachos correctos/evaluados; \(R_c/R_v\) referencias coincidentes/verificadas; \(D_c/D_e\) pedidos oportunos y completos/evaluados; \(D_t/D_e\) trazables/evaluados. \(T_p\): tiempo monitoreado; \(T_i\): caídas; \(t_i\): duración; Med: mediana. Fuente: ISO/IEC 25010:2023 y 25023:2016 (VI); autores citados (VD). Elaboración propia.}
+\endgroup
+\end{landscape}
